@@ -18,6 +18,10 @@
     },
     {
       "family": "jazz",
+      "slug": "chamber-jazz"
+    },
+    {
+      "family": "jazz",
       "slug": "contemporary"
     },
     {
@@ -42,6 +46,10 @@
     },
     {
       "family": "jazz",
+      "slug": "gypsy-jazz"
+    },
+    {
+      "family": "jazz",
       "slug": "hard-bop"
     },
     {
@@ -62,11 +70,23 @@
     },
     {
       "family": "jazz",
+      "slug": "nujazz"
+    },
+    {
+      "family": "jazz",
       "slug": "post-bop"
     },
     {
       "family": "jazz",
+      "slug": "spiritual-jazz"
+    },
+    {
+      "family": "jazz",
       "slug": "straight-ahead"
+    },
+    {
+      "family": "jazz",
+      "slug": "stride"
     },
     {
       "family": "jazz",
@@ -75,6 +95,10 @@
     {
       "family": "jazz",
       "slug": "third-stream"
+    },
+    {
+      "family": "jazz",
+      "slug": "trad-jazz"
     },
     {
       "family": "jazz",
@@ -90,6 +114,10 @@
     },
     {
       "family": "kindred",
+      "slug": "caribbean"
+    },
+    {
+      "family": "kindred",
       "slug": "electronic"
     },
     {
@@ -102,11 +130,19 @@
     },
     {
       "family": "kindred",
+      "slug": "hip-hop"
+    },
+    {
+      "family": "kindred",
       "slug": "klezmer"
     },
     {
       "family": "kindred",
       "slug": "latin"
+    },
+    {
+      "family": "kindred",
+      "slug": "neo-soul"
     },
     {
       "family": "kindred",
@@ -139,10 +175,6 @@
     {
       "family": "other",
       "slug": "rock"
-    },
-    {
-      "family": "instrument",
-      "slug": "accordion"
     },
     {
       "family": "instrument",
@@ -199,6 +231,10 @@
     {
       "family": "instrument",
       "slug": "harmonica"
+    },
+    {
+      "family": "instrument",
+      "slug": "keyboards"
     },
     {
       "family": "instrument",
@@ -699,12 +735,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz"
+          ],
+          "headliner": true,
+          "name": "Stephane Wrembel",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-06",
       "doors": "6:00 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "guitar"
+      ],
       "id": "show-barbes-2722",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 6",
       "particulars": [
         "$44"
@@ -712,7 +763,7 @@
       "tickets": "https://www.viewcy.com/event/stephane_wrembel_dja_1",
       "title": "Stephane Wrembel: Django L'impressionniste",
       "venue": "barbes",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -781,22 +832,30 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
-            "post-bop",
-            "third-stream"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Aaron Diehl",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Peter Washington",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-06",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
-        "post-bop",
-        "third-stream",
+        "straight-ahead",
+        "double-bass",
         "piano"
       ],
       "id": "show-pocket-475",
@@ -981,16 +1040,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -1032,16 +1086,13 @@
       "date": "2026-12-06",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "alto-sax",
         "bass",
         "double-bass",
         "drums",
-        "guitar",
         "saxophone",
         "tenor-sax"
       ],
@@ -1119,13 +1170,11 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -1153,12 +1202,27 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz"
+          ],
+          "headliner": true,
+          "name": "Stephane Wrembel",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-06",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "guitar"
+      ],
       "id": "show-barbes-3675",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 6",
       "particulars": [
         "$22.90"
@@ -1166,7 +1230,7 @@
       "tickets": "https://www.viewcy.com/event/stephane_wrembel_126",
       "title": "Stephane Wrembel & Band",
       "venue": "barbes",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -2108,12 +2172,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -2195,6 +2258,7 @@
       "date": "2026-12-07",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -2708,12 +2772,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
           "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -2768,6 +2832,7 @@
       "date": "2026-12-08",
       "doors": "7:00 PM",
       "genres": [
+        "afro-cuban",
         "big-band",
         "jazz",
         "latin-jazz",
@@ -2812,12 +2877,43 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Emmet Cohen",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "post-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Ron Carter",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-08",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "post-bop",
+        "straight-ahead",
+        "swing",
+        "double-bass",
+        "piano"
+      ],
       "id": "show-birdland-3086",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, December 8",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -2826,7 +2922,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/emmet-cohen-trio-11/",
       "title": "Emmet Cohen Trio feat. Ron Carter",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -2915,16 +3011,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -2972,24 +3063,21 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-08",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
         "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "swing",
         "funk",
         "salsa",
@@ -2999,7 +3087,6 @@
         "double-bass",
         "drums",
         "flute",
-        "guitar",
         "piano",
         "saxophone",
         "vibraphone"
@@ -3359,12 +3446,43 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Emmet Cohen",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "post-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Ron Carter",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-09",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "post-bop",
+        "straight-ahead",
+        "swing",
+        "double-bass",
+        "piano"
+      ],
       "id": "show-birdland-3091",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, December 9",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -3373,7 +3491,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/emmet-cohen-trio-13/",
       "title": "Emmet Cohen Trio feat. Ron Carter",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -3569,16 +3687,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -3626,24 +3739,21 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-09",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
         "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "swing",
         "funk",
         "salsa",
@@ -3653,7 +3763,6 @@
         "double-bass",
         "drums",
         "flute",
-        "guitar",
         "piano",
         "saxophone",
         "vibraphone"
@@ -3670,12 +3779,31 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "hip-hop",
+            "neo-soul",
+            "nujazz"
+          ],
+          "headliner": true,
+          "name": "Chris Dave",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-09",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "nujazz",
+        "hip-hop",
+        "neo-soul",
+        "drums"
+      ],
       "id": "show-blue-note-2993",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, December 9",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
@@ -3684,7 +3812,7 @@
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/mach-hommy-featuring-sam-gendel-chris-dave-sam-wilkes-benny-bock/",
       "title": "Mach-Hommy featuring Sam Gendel, Chris Dave, Sam Wilkes & Benny Bock",
       "venue": "blue-note",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -3735,12 +3863,29 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-09",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3092",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, December 9",
       "particulars": [
         "Birdland Theater"
@@ -3748,7 +3893,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-3/",
       "title": "Frank Vignola's Guitar Night with Ed Cherry",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -4099,12 +4244,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Cécile McLorin Salvant",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-10",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-pocket-442",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, December 10",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
@@ -4112,15 +4272,46 @@
       "tickets": "https://thepocketnyc.com/event/cecile-mclorin-salvant/",
       "title": "Cécile McLorin Salvant",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Emmet Cohen",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "post-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Ron Carter",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-10",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "post-bop",
+        "straight-ahead",
+        "swing",
+        "double-bass",
+        "piano"
+      ],
       "id": "show-birdland-3096",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, December 10",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -4129,7 +4320,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/emmet-cohen-trio-15/",
       "title": "Emmet Cohen Trio feat. Ron Carter",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -4344,16 +4535,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -4401,24 +4587,21 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-10",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
         "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "swing",
         "funk",
         "salsa",
@@ -4428,7 +4611,6 @@
         "double-bass",
         "drums",
         "flute",
-        "guitar",
         "piano",
         "saxophone",
         "vibraphone"
@@ -4773,12 +4955,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-316",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 11",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -4786,15 +4985,34 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2026-12-11T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "vocals",
+            "swing",
+            "trad-jazz"
+          ],
+          "headliner": true,
+          "name": "Bria Skonberg",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "swing",
+        "trad-jazz",
+        "trumpet",
+        "vocals"
+      ],
       "id": "show-birdland-148",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 11",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -4803,7 +5021,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bria-skonberg/",
       "title": "Bria Skonberg",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -4823,12 +5041,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Cécile McLorin Salvant",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-pocket-443",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 11",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
@@ -4836,7 +5069,7 @@
       "tickets": "https://thepocketnyc.com/event/cecile-mclorin-salvant/",
       "title": "Cécile McLorin Salvant",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -5006,16 +5239,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -5063,24 +5291,21 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-11",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
         "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "swing",
         "funk",
         "salsa",
@@ -5090,7 +5315,6 @@
         "double-bass",
         "drums",
         "flute",
-        "guitar",
         "piano",
         "saxophone",
         "vibraphone"
@@ -5199,12 +5423,43 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Emmet Cohen",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "post-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Ron Carter",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-11",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "post-bop",
+        "straight-ahead",
+        "swing",
+        "double-bass",
+        "piano"
+      ],
       "id": "show-birdland-3101",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 11",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -5213,7 +5468,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/emmet-cohen-trio-17/",
       "title": "Emmet Cohen Trio feat. Ron Carter",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -5629,12 +5884,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-12",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-317",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 12",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -5642,15 +5914,34 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2026-12-12T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "vocals",
+            "swing",
+            "trad-jazz"
+          ],
+          "headliner": true,
+          "name": "Bria Skonberg",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-12",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "swing",
+        "trad-jazz",
+        "trumpet",
+        "vocals"
+      ],
       "id": "show-birdland-153",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 12",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -5659,7 +5950,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bria-skonberg-3/",
       "title": "Bria Skonberg",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -5679,12 +5970,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Cécile McLorin Salvant",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-12",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-pocket-444",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 12",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
@@ -5692,7 +5998,7 @@
       "tickets": "https://thepocketnyc.com/event/cecile-mclorin-salvant/",
       "title": "Cécile McLorin Salvant",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -5959,16 +6265,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -6016,24 +6317,21 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-12",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
         "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "swing",
         "funk",
         "salsa",
@@ -6043,7 +6341,6 @@
         "double-bass",
         "drums",
         "flute",
-        "guitar",
         "piano",
         "saxophone",
         "vibraphone"
@@ -6268,12 +6565,43 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Emmet Cohen",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "post-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Ron Carter",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-12",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "post-bop",
+        "straight-ahead",
+        "swing",
+        "double-bass",
+        "piano"
+      ],
       "id": "show-birdland-3106",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 12",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -6282,7 +6610,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/emmet-cohen-trio-19/",
       "title": "Emmet Cohen Trio feat. Ron Carter",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -6667,12 +6995,31 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "vocals",
+            "swing",
+            "trad-jazz"
+          ],
+          "headliner": true,
+          "name": "Bria Skonberg",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-13",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "swing",
+        "trad-jazz",
+        "trumpet",
+        "vocals"
+      ],
       "id": "show-birdland-159",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 13",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -6681,15 +7028,30 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bria-skonberg-5/",
       "title": "Bria Skonberg",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Cécile McLorin Salvant",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-13",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-pocket-445",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 13",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
@@ -6697,7 +7059,7 @@
       "tickets": "https://thepocketnyc.com/event/cecile-mclorin-salvant/",
       "title": "Cécile McLorin Salvant",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -6770,16 +7132,11 @@
           "genres": [
             "bass",
             "double-bass",
-            "guitar",
-            "big-band",
-            "fusion",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Christian McBride",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -6827,24 +7184,21 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Carl Allen",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-13",
       "doors": "8:00 PM",
       "genres": [
-        "big-band",
-        "fusion",
         "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "swing",
         "funk",
         "salsa",
@@ -6854,7 +7208,6 @@
         "double-bass",
         "drums",
         "flute",
-        "guitar",
         "piano",
         "saxophone",
         "vibraphone"
@@ -6871,12 +7224,27 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz"
+          ],
+          "headliner": true,
+          "name": "Stephane Wrembel",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-13",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "guitar"
+      ],
       "id": "show-barbes-2731",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 13",
       "particulars": [
         "$22.90"
@@ -6884,7 +7252,7 @@
       "tickets": "https://www.viewcy.com/event/stephane_wrembel_127",
       "title": "Stephane Wrembel",
       "venue": "barbes",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -7084,12 +7452,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "stride",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Ehud Asherie",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-14",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "stride",
+        "swing",
+        "piano"
+      ],
       "id": "show-cellar-dog-3436",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Monday, December 14",
       "particulars": [
         "$5"
@@ -7097,7 +7482,7 @@
       "tickets": "https://www.cellardog.net/calendar-link/72m2c6kkxm85nh3zwg8rj9n2gk4zp9",
       "title": "Ehud Asherie Trio",
       "venue": "cellar-dog",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -7301,12 +7686,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -7388,6 +7772,7 @@
       "date": "2026-12-14",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -7688,12 +8073,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
           "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -7748,6 +8133,7 @@
       "date": "2026-12-15",
       "doors": "7:00 PM",
       "genres": [
+        "afro-cuban",
         "big-band",
         "jazz",
         "latin-jazz",
@@ -7842,12 +8228,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Stacey Kent",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-15",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-birdland-171",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, December 15",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -7856,7 +8257,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/stacey-kent/",
       "title": "Stacey Kent",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -7945,24 +8346,25 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "saxophone",
-            "jazz"
+            "alto-sax",
+            "contemporary",
+            "spiritual-jazz"
           ],
           "headliner": false,
           "name": "Immanuel Wilkins",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -8011,9 +8413,12 @@
       "date": "2026-12-15",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
+        "contemporary",
         "jazz",
         "post-bop",
+        "spiritual-jazz",
+        "straight-ahead",
+        "alto-sax",
         "bass",
         "drums",
         "flute",
@@ -8310,12 +8715,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "caribbean",
+            "latin-jazz"
+          ],
+          "headliner": true,
+          "name": "Etienne Charles",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-16",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "latin-jazz",
+        "caribbean",
+        "trumpet"
+      ],
       "id": "show-pocket-480",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, December 16",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
@@ -8324,7 +8746,7 @@
       "tickets": "https://thepocketnyc.com/event/etienne-charles-creole-christmas/",
       "title": "Etienne Charles: Creole Christmas",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -8343,12 +8765,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Stacey Kent",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-16",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-birdland-176",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, December 16",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -8357,7 +8794,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/stacey-kent-3/",
       "title": "Stacey Kent",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -8365,14 +8802,12 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "piano",
-            "experimental",
-            "free-jazz",
-            "jazz"
+            "avant-garde",
+            "modern-creative"
           ],
           "headliner": true,
           "name": "Tyshawn Sorey",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -8412,14 +8847,13 @@
       "date": "2026-12-16",
       "doors": "7:00 PM",
       "genres": [
-        "experimental",
-        "free-jazz",
+        "avant-garde",
         "jazz",
+        "modern-creative",
         "post-bop",
         "bass",
         "drums",
         "guitar",
-        "piano",
         "saxophone"
       ],
       "id": "show-jazz-gallery-279",
@@ -8499,24 +8933,25 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "saxophone",
-            "jazz"
+            "alto-sax",
+            "contemporary",
+            "spiritual-jazz"
           ],
           "headliner": false,
           "name": "Immanuel Wilkins",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -8565,9 +9000,12 @@
       "date": "2026-12-16",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
+        "contemporary",
         "jazz",
         "post-bop",
+        "spiritual-jazz",
+        "straight-ahead",
+        "alto-sax",
         "bass",
         "drums",
         "flute",
@@ -8679,12 +9117,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-16",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3128",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, December 16",
       "particulars": [
         "Birdland Theater"
@@ -8692,7 +9147,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-4/",
       "title": "Frank Vignola's Guitar Night with Ed Cherry",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -8848,12 +9303,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "caribbean",
+            "latin-jazz"
+          ],
+          "headliner": true,
+          "name": "Etienne Charles",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-17",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "latin-jazz",
+        "caribbean",
+        "trumpet"
+      ],
       "id": "show-pocket-481",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, December 17",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
@@ -8862,7 +9334,7 @@
       "tickets": "https://thepocketnyc.com/event/etienne-charles-creole-christmas/",
       "title": "Etienne Charles: Creole Christmas",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -8879,12 +9351,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Stacey Kent",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-17",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-birdland-181",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, December 17",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -8893,7 +9380,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/stacey-kent-5/",
       "title": "Stacey Kent",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -8901,14 +9388,12 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "piano",
-            "experimental",
-            "free-jazz",
-            "jazz"
+            "avant-garde",
+            "modern-creative"
           ],
           "headliner": true,
           "name": "Tyshawn Sorey",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -8948,14 +9433,13 @@
       "date": "2026-12-17",
       "doors": "7:00 PM",
       "genres": [
-        "experimental",
-        "free-jazz",
+        "avant-garde",
         "jazz",
+        "modern-creative",
         "post-bop",
         "bass",
         "drums",
         "guitar",
-        "piano",
         "saxophone"
       ],
       "id": "show-jazz-gallery-280",
@@ -9132,24 +9616,25 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "saxophone",
-            "jazz"
+            "alto-sax",
+            "contemporary",
+            "spiritual-jazz"
           ],
           "headliner": false,
           "name": "Immanuel Wilkins",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -9198,9 +9683,12 @@
       "date": "2026-12-17",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
+        "contemporary",
         "jazz",
         "post-bop",
+        "spiritual-jazz",
+        "straight-ahead",
+        "alto-sax",
         "bass",
         "drums",
         "flute",
@@ -9412,12 +9900,29 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-18",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-318",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 18",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -9425,7 +9930,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2026-12-18T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -9499,14 +10004,12 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "piano",
-            "experimental",
-            "free-jazz",
-            "jazz"
+            "avant-garde",
+            "modern-creative"
           ],
           "headliner": true,
           "name": "Tyshawn Sorey",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -9546,14 +10049,13 @@
       "date": "2026-12-18",
       "doors": "7:00 PM",
       "genres": [
-        "experimental",
-        "free-jazz",
+        "avant-garde",
         "jazz",
+        "modern-creative",
         "post-bop",
         "bass",
         "drums",
         "guitar",
-        "piano",
         "saxophone"
       ],
       "id": "show-jazz-gallery-281",
@@ -9669,24 +10171,25 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "saxophone",
-            "jazz"
+            "alto-sax",
+            "contemporary",
+            "spiritual-jazz"
           ],
           "headliner": false,
           "name": "Immanuel Wilkins",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -9735,9 +10238,12 @@
       "date": "2026-12-18",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
+        "contemporary",
         "jazz",
         "post-bop",
+        "spiritual-jazz",
+        "straight-ahead",
+        "alto-sax",
         "bass",
         "drums",
         "flute",
@@ -9854,12 +10360,11 @@
           "filing": "strong",
           "genres": [
             "trombone",
-            "accordion",
-            "jazz"
+            "post-bop"
           ],
           "headliner": false,
           "name": "Jacob Garchik",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -9900,7 +10405,6 @@
       "genres": [
         "jazz",
         "post-bop",
-        "accordion",
         "bass",
         "clarinet",
         "double-bass",
@@ -9921,12 +10425,27 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Stacey Kent",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-18",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-birdland-186",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 18",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -9935,7 +10454,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/stacey-kent-7/",
       "title": "Stacey Kent",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -10211,12 +10730,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-19",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-319",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 19",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -10224,7 +10760,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2026-12-19T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -10299,14 +10835,12 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "piano",
-            "experimental",
-            "free-jazz",
-            "jazz"
+            "avant-garde",
+            "modern-creative"
           ],
           "headliner": true,
           "name": "Tyshawn Sorey",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -10346,14 +10880,13 @@
       "date": "2026-12-19",
       "doors": "7:00 PM",
       "genres": [
-        "experimental",
-        "free-jazz",
+        "avant-garde",
         "jazz",
+        "modern-creative",
         "post-bop",
         "bass",
         "drums",
         "guitar",
-        "piano",
         "saxophone"
       ],
       "id": "show-jazz-gallery-282",
@@ -10420,24 +10953,25 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "saxophone",
-            "jazz"
+            "alto-sax",
+            "contemporary",
+            "spiritual-jazz"
           ],
           "headliner": false,
           "name": "Immanuel Wilkins",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -10486,9 +11020,12 @@
       "date": "2026-12-19",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
+        "contemporary",
         "jazz",
         "post-bop",
+        "spiritual-jazz",
+        "straight-ahead",
+        "alto-sax",
         "bass",
         "drums",
         "flute",
@@ -10574,12 +11111,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Stacey Kent",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-19",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-birdland-190",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 19",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -10588,7 +11140,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/stacey-kent-9/",
       "title": "Stacey Kent",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -11026,24 +11578,25 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "saxophone",
-            "jazz"
+            "alto-sax",
+            "contemporary",
+            "spiritual-jazz"
           ],
           "headliner": false,
           "name": "Immanuel Wilkins",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -11092,9 +11645,12 @@
       "date": "2026-12-20",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
+        "contemporary",
         "jazz",
         "post-bop",
+        "spiritual-jazz",
+        "straight-ahead",
+        "alto-sax",
         "bass",
         "drums",
         "flute",
@@ -11114,12 +11670,27 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz"
+          ],
+          "headliner": true,
+          "name": "Stephane Wrembel",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-20",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "guitar"
+      ],
       "id": "show-barbes-2740",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 20",
       "particulars": [
         "$22.90"
@@ -11127,7 +11698,7 @@
       "tickets": "https://www.viewcy.com/event/stephane_wrembel_128",
       "title": "Stephane Wrembel",
       "venue": "barbes",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -11538,12 +12109,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -11625,6 +12195,7 @@
       "date": "2026-12-21",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -11775,19 +12346,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-22",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -12016,13 +12587,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -12052,9 +12622,9 @@
       "date": "2026-12-22",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "bass",
         "double-bass",
         "drums",
@@ -12136,24 +12706,22 @@
         {
           "filing": "strong",
           "genres": [
-            "piano",
-            "contemporary",
+            "keyboards",
             "fusion",
-            "jazz"
+            "nujazz"
           ],
           "headliner": true,
           "name": "Jason Lindner",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-22",
       "doors": "9:00 PM",
       "genres": [
-        "contemporary",
         "fusion",
-        "jazz",
-        "piano"
+        "nujazz",
+        "keyboards"
       ],
       "id": "show-bar-lunatico-3730",
       "label": "JAZZ",
@@ -12629,13 +13197,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -12665,9 +13232,9 @@
       "date": "2026-12-23",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "bass",
         "double-bass",
         "drums",
@@ -12908,13 +13475,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -12944,9 +13510,9 @@
       "date": "2026-12-24",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "bass",
         "double-bass",
         "drums",
@@ -13042,12 +13608,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-25",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-320",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, December 25",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -13055,7 +13638,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2026-12-25T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -13138,13 +13721,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -13174,9 +13756,9 @@
       "date": "2026-12-25",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "bass",
         "double-bass",
         "drums",
@@ -13382,12 +13964,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-26",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-321",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, December 26",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -13395,7 +13994,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2026-12-26T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -13509,13 +14108,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -13545,9 +14143,9 @@
       "date": "2026-12-26",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "bass",
         "double-bass",
         "drums",
@@ -13853,13 +14451,12 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "hard-bop",
-            "jazz",
-            "post-bop"
+            "post-bop",
+            "straight-ahead"
           ],
           "headliner": true,
           "name": "Kenny Barron",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -13889,9 +14486,9 @@
       "date": "2026-12-27",
       "doors": "8:00 PM",
       "genres": [
-        "hard-bop",
         "jazz",
         "post-bop",
+        "straight-ahead",
         "bass",
         "double-bass",
         "drums",
@@ -13910,12 +14507,27 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz"
+          ],
+          "headliner": true,
+          "name": "Stephane Wrembel",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2026-12-27",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "guitar"
+      ],
       "id": "show-barbes-2746",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 27",
       "particulars": [
         "$22.90"
@@ -13923,7 +14535,7 @@
       "tickets": "https://www.viewcy.com/event/stephane_wrembel_129",
       "title": "Stephane Wrembel",
       "venue": "barbes",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -14237,12 +14849,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -14324,6 +14935,7 @@
       "date": "2026-12-28",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -14474,19 +15086,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2026-12-29",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -14667,15 +15279,12 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "clarinet",
-            "flute",
-            "free-jazz",
-            "jazz",
+            "tenor-sax",
             "post-bop"
           ],
           "headliner": true,
           "name": "Chris Potter",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -14719,17 +15328,15 @@
       "date": "2026-12-29",
       "doors": "8:00 PM",
       "genres": [
-        "free-jazz",
         "hard-bop",
         "jazz",
         "post-bop",
         "bass",
-        "clarinet",
         "double-bass",
         "drums",
-        "flute",
         "piano",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-village-vanguard-2847",
       "label": "JAZZ",
@@ -14964,15 +15571,12 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "clarinet",
-            "flute",
-            "free-jazz",
-            "jazz",
+            "tenor-sax",
             "post-bop"
           ],
           "headliner": true,
           "name": "Chris Potter",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -15016,17 +15620,15 @@
       "date": "2026-12-30",
       "doors": "8:00 PM",
       "genres": [
-        "free-jazz",
         "hard-bop",
         "jazz",
         "post-bop",
         "bass",
-        "clarinet",
         "double-bass",
         "drums",
-        "flute",
         "piano",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-village-vanguard-2848",
       "label": "JAZZ",
@@ -15266,15 +15868,12 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "clarinet",
-            "flute",
-            "free-jazz",
-            "jazz",
+            "tenor-sax",
             "post-bop"
           ],
           "headliner": true,
           "name": "Chris Potter",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -15318,17 +15917,15 @@
       "date": "2026-12-31",
       "doors": "8:00 PM",
       "genres": [
-        "free-jazz",
         "hard-bop",
         "jazz",
         "post-bop",
         "bass",
-        "clarinet",
         "double-bass",
         "drums",
-        "flute",
         "piano",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-village-vanguard-2849",
       "label": "JAZZ",
@@ -15435,12 +16032,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-01",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3291",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 1",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -15448,7 +16062,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-01T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -15490,15 +16104,12 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "clarinet",
-            "flute",
-            "free-jazz",
-            "jazz",
+            "tenor-sax",
             "post-bop"
           ],
           "headliner": true,
           "name": "Chris Potter",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -15542,17 +16153,15 @@
       "date": "2027-01-01",
       "doors": "8:00 PM",
       "genres": [
-        "free-jazz",
         "hard-bop",
         "jazz",
         "post-bop",
         "bass",
-        "clarinet",
         "double-bass",
         "drums",
-        "flute",
         "piano",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-village-vanguard-2850",
       "label": "JAZZ",
@@ -15583,13 +16192,13 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "fusion",
-            "jazz",
-            "post-bop"
+            "tenor-sax",
+            "contemporary",
+            "fusion"
           ],
           "headliner": true,
           "name": "Donny McCaslin",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -15619,6 +16228,7 @@
       "date": "2027-01-01",
       "doors": "10:00 PM",
       "genres": [
+        "contemporary",
         "fusion",
         "jazz",
         "post-bop",
@@ -15626,7 +16236,8 @@
         "double-bass",
         "drums",
         "guitar",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-pocket-3393",
       "label": "JAZZ",
@@ -15675,12 +16286,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-02",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3292",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 2",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -15688,7 +16316,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-02T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -15798,15 +16426,12 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "clarinet",
-            "flute",
-            "free-jazz",
-            "jazz",
+            "tenor-sax",
             "post-bop"
           ],
           "headliner": true,
           "name": "Chris Potter",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -15850,17 +16475,15 @@
       "date": "2027-01-02",
       "doors": "8:00 PM",
       "genres": [
-        "free-jazz",
         "hard-bop",
         "jazz",
         "post-bop",
         "bass",
-        "clarinet",
         "double-bass",
         "drums",
-        "flute",
         "piano",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-village-vanguard-2851",
       "label": "JAZZ",
@@ -16022,15 +16645,12 @@
           "filing": "strong",
           "genres": [
             "saxophone",
-            "clarinet",
-            "flute",
-            "free-jazz",
-            "jazz",
+            "tenor-sax",
             "post-bop"
           ],
           "headliner": true,
           "name": "Chris Potter",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -16074,17 +16694,15 @@
       "date": "2027-01-03",
       "doors": "8:00 PM",
       "genres": [
-        "free-jazz",
         "hard-bop",
         "jazz",
         "post-bop",
         "bass",
-        "clarinet",
         "double-bass",
         "drums",
-        "flute",
         "piano",
-        "saxophone"
+        "saxophone",
+        "tenor-sax"
       ],
       "id": "show-village-vanguard-2852",
       "label": "JAZZ",
@@ -16287,12 +16905,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -16374,6 +16991,7 @@
       "date": "2027-01-04",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -16447,19 +17065,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-05",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -16476,12 +17094,27 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Charlap",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-05",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "straight-ahead",
+        "piano"
+      ],
       "id": "show-birdland-3070",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, January 5",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -16490,7 +17123,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bill-charlap-quartet/",
       "title": "Bill Charlap Quartet",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -16542,12 +17175,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Charlap",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-06",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "straight-ahead",
+        "piano"
+      ],
       "id": "show-birdland-3072",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 6",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -16556,7 +17204,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bill-charlap-quartet-3/",
       "title": "Bill Charlap Quartet",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -16592,12 +17240,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-06",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3073",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 6",
       "particulars": [
         "Birdland Theater"
@@ -16605,7 +17270,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-5/",
       "title": "Frank Vignola's Guitar Night with Mike Stern",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -16654,12 +17319,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Charlap",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-07",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "straight-ahead",
+        "piano"
+      ],
       "id": "show-birdland-3078",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, January 7",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -16668,7 +17348,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bill-charlap-quartet-5/",
       "title": "Bill Charlap Quartet",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -16828,12 +17508,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-08",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3293",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 8",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -16841,7 +17538,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-08T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -16894,12 +17591,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Charlap",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-08",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "straight-ahead",
+        "piano"
+      ],
       "id": "show-birdland-3084",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 8",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -16908,7 +17620,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bill-charlap-quartet-7/",
       "title": "Bill Charlap Quartet",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -16973,12 +17685,27 @@
       "verdict": "kindred"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Charlap",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-09",
       "doors": "5:30 PM",
-      "genres": [],
+      "genres": [
+        "straight-ahead",
+        "piano"
+      ],
       "id": "show-birdland-3087",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 9",
       "particulars": [
         "Birdland Jazz Club"
@@ -16986,15 +17713,32 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bill-charlap-solo/",
       "title": "Bill Charlap Solo",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-09",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3294",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 9",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -17002,7 +17746,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-09T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -17070,12 +17814,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Charlap",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-09",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "straight-ahead",
+        "piano"
+      ],
       "id": "show-birdland-3089",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 9",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -17084,7 +17843,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/bill-charlap-quartet-9/",
       "title": "Bill Charlap Quartet",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -17168,16 +17927,11 @@
             "saxophone",
             "alto-sax",
             "avant-garde",
-            "electronic",
-            "experimental",
-            "free-improv",
-            "free-jazz",
-            "jazz",
-            "klezmer"
+            "free-jazz"
           ],
           "headliner": false,
           "name": "John Zorn",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -17190,7 +17944,6 @@
         "free-jazz",
         "jazz",
         "electronic",
-        "klezmer",
         "soul",
         "alto-sax",
         "drums",
@@ -17448,12 +18201,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -17535,6 +18287,7 @@
       "date": "2027-01-11",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -17624,19 +18377,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-12",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -17957,12 +18710,29 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-13",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3109",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 13",
       "particulars": [
         "Birdland Theater"
@@ -17970,7 +18740,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-6/",
       "title": "Frank Vignola's Guitar Night with Mike Stern",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -17990,16 +18760,11 @@
           "filing": "strong",
           "genres": [
             "guitar",
-            "avant-garde",
-            "free-improv",
-            "free-jazz",
-            "jazz",
-            "third-stream",
-            "vocal-jazz"
+            "avant-garde"
           ],
           "headliner": false,
           "name": "Mary Halvorson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -18007,11 +18772,8 @@
       "doors": "TBA",
       "genres": [
         "avant-garde",
-        "free-improv",
         "free-jazz",
         "jazz",
-        "third-stream",
-        "vocal-jazz",
         "guitar"
       ],
       "id": "show-the-stone-3612",
@@ -18041,12 +18803,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "spiritual-jazz"
+          ],
+          "headliner": true,
+          "name": "Lakecia Benjamin",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-14",
       "doors": "6:30 PM",
-      "genres": [],
+      "genres": [
+        "spiritual-jazz",
+        "alto-sax"
+      ],
       "id": "show-lpr-2657",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, January 14",
       "particulars": [
         "Main Space"
@@ -18054,7 +18831,7 @@
       "tickets": "https://lpr.com/lpr_events/wjz27nyc/",
       "title": "Lakecia Benjamin, Sullivan Fortner, Tyreek McDole, Davell Crawford + Georgia Heers",
       "venue": "lpr",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -18203,16 +18980,11 @@
           "filing": "strong",
           "genres": [
             "guitar",
-            "avant-garde",
-            "free-improv",
-            "free-jazz",
-            "jazz",
-            "third-stream",
-            "vocal-jazz"
+            "avant-garde"
           ],
           "headliner": false,
           "name": "Mary Halvorson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -18224,8 +18996,6 @@
         "free-improv",
         "free-jazz",
         "jazz",
-        "third-stream",
-        "vocal-jazz",
         "guitar"
       ],
       "id": "show-the-stone-3613",
@@ -18286,12 +19056,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-15",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3295",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 15",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -18299,7 +19086,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-15T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -18335,18 +19122,37 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "vocals",
+            "swing",
+            "trad-jazz"
+          ],
+          "headliner": true,
+          "name": "Bria Skonberg",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-15",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "swing",
+        "trad-jazz",
+        "trumpet",
+        "vocals"
+      ],
       "id": "show-iridium-2669",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 15",
       "particulars": [],
       "tickets": "https://www.ticketweb.com/event/bria-skonberg-celebrating-iridium-tickets/14404544",
       "title": "Bria Skonberg",
       "venue": "iridium",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -18381,16 +19187,11 @@
           "filing": "strong",
           "genres": [
             "guitar",
-            "avant-garde",
-            "free-improv",
-            "free-jazz",
-            "jazz",
-            "third-stream",
-            "vocal-jazz"
+            "avant-garde"
           ],
           "headliner": false,
           "name": "Mary Halvorson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -18398,11 +19199,6 @@
       "doors": "TBA",
       "genres": [
         "avant-garde",
-        "free-improv",
-        "free-jazz",
-        "jazz",
-        "third-stream",
-        "vocal-jazz",
         "guitar"
       ],
       "id": "show-the-stone-3614",
@@ -18447,12 +19243,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-16",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3296",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 16",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -18460,7 +19273,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-16T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -18563,16 +19376,11 @@
           "filing": "strong",
           "genres": [
             "guitar",
-            "avant-garde",
-            "free-improv",
-            "free-jazz",
-            "jazz",
-            "third-stream",
-            "vocal-jazz"
+            "avant-garde"
           ],
           "headliner": false,
           "name": "Mary Halvorson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -18581,13 +19389,9 @@
       "genres": [
         "avant-garde",
         "contemporary",
-        "free-improv",
-        "free-jazz",
         "fusion",
         "jazz",
         "post-bop",
-        "third-stream",
-        "vocal-jazz",
         "folk",
         "guitar"
       ],
@@ -18710,12 +19514,27 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "modern-creative"
+          ],
+          "headliner": true,
+          "name": "Vijay Iyer",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-17",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "modern-creative",
+        "piano"
+      ],
       "id": "show-pocket-3398",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, January 17",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
@@ -18724,7 +19543,7 @@
       "tickets": "https://thepocketnyc.com/event/vijay-iyer-quartet/",
       "title": "Vijay Iyer quartet",
       "venue": "pocket",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -18899,12 +19718,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -18986,6 +19804,7 @@
       "date": "2027-01-18",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -19043,19 +19862,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-19",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -19361,12 +20180,29 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-20",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3144",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 20",
       "particulars": [
         "Birdland Theater"
@@ -19374,7 +20210,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-7/",
       "title": "Frank Vignola's Guitar Night with Scott Robinson",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -19524,23 +20360,20 @@
           "filing": "strong",
           "genres": [
             "soprano-sax",
-            "saxophone",
-            "jazz",
-            "post-bop"
+            "avant-garde"
           ],
           "headliner": false,
           "name": "Sam Newsome",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-21",
       "doors": "7:00 PM",
       "genres": [
+        "avant-garde",
         "jazz",
-        "post-bop",
         "piano",
-        "saxophone",
         "soprano-sax",
         "violin"
       ],
@@ -19652,12 +20485,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-22",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3297",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 22",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -19665,7 +20515,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-22T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -19708,14 +20558,13 @@
         {
           "filing": "strong",
           "genres": [
-            "piano",
-            "contemporary",
+            "keyboards",
             "fusion",
-            "jazz"
+            "nujazz"
           ],
           "headliner": false,
           "name": "Jason Lindner",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -19761,9 +20610,9 @@
       "doors": "7:00 PM",
       "genres": [
         "big-band",
-        "contemporary",
         "fusion",
         "jazz",
+        "nujazz",
         "post-bop",
         "electronic",
         "rock",
@@ -19771,6 +20620,7 @@
         "drums",
         "flugelhorn",
         "guitar",
+        "keyboards",
         "piano",
         "saxophone",
         "trumpet",
@@ -20061,12 +20911,29 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-23",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3298",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 23",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -20074,7 +20941,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-23T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -20513,12 +21380,11 @@
           "filing": "strong",
           "genres": [
             "trumpet",
-            "jazz",
-            "post-bop"
+            "hard-bop"
           ],
           "headliner": false,
           "name": "Terell Stafford",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         },
         {
@@ -20600,6 +21466,7 @@
       "date": "2027-01-25",
       "doors": "8:00 PM",
       "genres": [
+        "hard-bop",
         "jazz",
         "post-bop",
         "swing",
@@ -20687,19 +21554,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-26",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -20737,6 +21604,18 @@
         {
           "filing": "strong",
           "genres": [
+            "piano",
+            "chamber-jazz",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Fred Hersch",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
             "cello",
             "avant-garde",
             "free-improv",
@@ -20765,12 +21644,15 @@
       "doors": "8:00 PM",
       "genres": [
         "avant-garde",
+        "chamber-jazz",
+        "contemporary",
         "free-improv",
         "free-jazz",
         "jazz",
         "post-bop",
         "cello",
-        "drums"
+        "drums",
+        "piano"
       ],
       "id": "show-village-vanguard-2872",
       "label": "JAZZ",
@@ -20886,6 +21768,18 @@
         {
           "filing": "strong",
           "genres": [
+            "piano",
+            "chamber-jazz",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Fred Hersch",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
             "cello",
             "avant-garde",
             "free-improv",
@@ -20914,12 +21808,15 @@
       "doors": "8:00 PM",
       "genres": [
         "avant-garde",
+        "chamber-jazz",
+        "contemporary",
         "free-improv",
         "free-jazz",
         "jazz",
         "post-bop",
         "cello",
-        "drums"
+        "drums",
+        "piano"
       ],
       "id": "show-village-vanguard-2873",
       "label": "JAZZ",
@@ -20949,12 +21846,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-27",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3177",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 27",
       "particulars": [
         "Birdland Theater"
@@ -20962,7 +21876,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-8/",
       "title": "Frank Vignola's Guitar Night with Bill Wurtzel",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -21128,6 +22042,18 @@
         {
           "filing": "strong",
           "genres": [
+            "piano",
+            "chamber-jazz",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Fred Hersch",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
             "cello",
             "avant-garde",
             "free-improv",
@@ -21156,12 +22082,15 @@
       "doors": "8:00 PM",
       "genres": [
         "avant-garde",
+        "chamber-jazz",
+        "contemporary",
         "free-improv",
         "free-jazz",
         "jazz",
         "post-bop",
         "cello",
-        "drums"
+        "drums",
+        "piano"
       ],
       "id": "show-village-vanguard-2874",
       "label": "JAZZ",
@@ -21266,12 +22195,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-29",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3299",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 29",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -21279,7 +22225,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-29T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -21287,23 +22233,17 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "avant-garde",
-            "free-jazz",
-            "jazz",
             "post-bop"
           ],
           "headliner": true,
           "name": "Ethan Iverson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-29",
       "doors": "7:00 PM",
       "genres": [
-        "avant-garde",
-        "free-jazz",
-        "jazz",
         "post-bop",
         "piano"
       ],
@@ -21344,45 +22284,38 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "bass",
             "double-bass",
-            "percussion",
-            "jazz"
+            "post-bop"
           ],
           "headliner": false,
           "name": "Ben Street",
-          "note": "Name-only match: an artist of this name is filed this way",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "drums",
-            "avant-garde",
-            "bebop",
-            "free-jazz",
-            "jazz"
+            "post-bop"
           ],
           "headliner": false,
           "name": "Nasheet Waits",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-29",
       "doors": "7:00 PM",
       "genres": [
-        "avant-garde",
-        "bebop",
-        "free-jazz",
         "jazz",
+        "post-bop",
         "alto-sax",
         "bass",
         "double-bass",
         "drums",
-        "percussion",
         "saxophone",
         "trumpet"
       ],
@@ -21453,6 +22386,18 @@
         {
           "filing": "strong",
           "genres": [
+            "piano",
+            "chamber-jazz",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Fred Hersch",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
             "cello",
             "avant-garde",
             "free-improv",
@@ -21481,12 +22426,15 @@
       "doors": "8:00 PM",
       "genres": [
         "avant-garde",
+        "chamber-jazz",
+        "contemporary",
         "free-improv",
         "free-jazz",
         "jazz",
         "post-bop",
         "cello",
-        "drums"
+        "drums",
+        "piano"
       ],
       "id": "show-village-vanguard-2875",
       "label": "JAZZ",
@@ -21547,12 +22495,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-01-30",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
       "id": "show-bills-place-3300",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 30",
       "particulars": [
         "sets 7:00 PM · 9:30 PM"
@@ -21560,7 +22525,7 @@
       "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-01-01T00:00&select=2027-01-30T19:00",
       "title": "Bill Saxton & The Harlem All-Stars",
       "venue": "bills-place",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -21568,23 +22533,17 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "avant-garde",
-            "free-jazz",
-            "jazz",
             "post-bop"
           ],
           "headliner": true,
           "name": "Ethan Iverson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-30",
       "doors": "7:00 PM",
       "genres": [
-        "avant-garde",
-        "free-jazz",
-        "jazz",
         "post-bop",
         "piano"
       ],
@@ -21625,45 +22584,38 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "bass",
             "double-bass",
-            "percussion",
-            "jazz"
+            "post-bop"
           ],
           "headliner": false,
           "name": "Ben Street",
-          "note": "Name-only match: an artist of this name is filed this way",
+          "note": "Classified by hand",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
             "drums",
-            "avant-garde",
-            "bebop",
-            "free-jazz",
-            "jazz"
+            "post-bop"
           ],
           "headliner": false,
           "name": "Nasheet Waits",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-30",
       "doors": "7:00 PM",
       "genres": [
-        "avant-garde",
-        "bebop",
-        "free-jazz",
         "jazz",
+        "post-bop",
         "alto-sax",
         "bass",
         "double-bass",
         "drums",
-        "percussion",
         "saxophone",
         "trumpet"
       ],
@@ -21680,6 +22632,18 @@
     },
     {
       "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "chamber-jazz",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Fred Hersch",
+          "note": "Classified by hand",
+          "time": null
+        },
         {
           "filing": "strong",
           "genres": [
@@ -21711,12 +22675,15 @@
       "doors": "8:00 PM",
       "genres": [
         "avant-garde",
+        "chamber-jazz",
+        "contemporary",
         "free-improv",
         "free-jazz",
         "jazz",
         "post-bop",
         "cello",
-        "drums"
+        "drums",
+        "piano"
       ],
       "id": "show-village-vanguard-2876",
       "label": "JAZZ",
@@ -21880,23 +22847,17 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "avant-garde",
-            "free-jazz",
-            "jazz",
             "post-bop"
           ],
           "headliner": true,
           "name": "Ethan Iverson",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-01-31",
       "doors": "7:00 PM",
       "genres": [
-        "avant-garde",
-        "free-jazz",
-        "jazz",
         "post-bop",
         "piano"
       ],
@@ -21914,6 +22875,18 @@
     },
     {
       "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "chamber-jazz",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Fred Hersch",
+          "note": "Classified by hand",
+          "time": null
+        },
         {
           "filing": "strong",
           "genres": [
@@ -21945,12 +22918,15 @@
       "doors": "8:00 PM",
       "genres": [
         "avant-garde",
+        "chamber-jazz",
+        "contemporary",
         "free-improv",
         "free-jazz",
         "jazz",
         "post-bop",
         "cello",
-        "drums"
+        "drums",
+        "piano"
       ],
       "id": "show-village-vanguard-2877",
       "label": "JAZZ",
@@ -22079,19 +23055,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-02-02",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -22190,12 +23166,29 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "gypsy-jazz",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Frank Vignola",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
       "date": "2027-02-03",
       "doors": "8:30 PM",
-      "genres": [],
+      "genres": [
+        "gypsy-jazz",
+        "swing",
+        "guitar"
+      ],
       "id": "show-birdland-3065",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, February 3",
       "particulars": [
         "Birdland Theater"
@@ -22203,7 +23196,7 @@
       "tickets": "https://www.birdlandjazz.com/tm-event/frank-vignolas-guitar-night-9/",
       "title": "Frank Vignola's Guitar Night",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -22649,19 +23642,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-02-09",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -23261,19 +24254,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-02-16",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -23679,19 +24672,19 @@
           "filing": "strong",
           "genres": [
             "piano",
-            "jazz",
+            "afro-cuban",
             "latin-jazz"
           ],
           "headliner": true,
-          "name": "Arturo O’Farrill",
-          "note": "Looked up and matched to this player",
+          "name": "Arturo O'Farrill",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-02-23",
       "doors": "7:00 PM",
       "genres": [
-        "jazz",
+        "afro-cuban",
         "latin-jazz",
         "piano"
       ],
@@ -23904,27 +24897,24 @@
           "filing": "strong",
           "genres": [
             "drums",
-            "piano",
-            "experimental",
-            "free-jazz",
-            "jazz"
+            "avant-garde",
+            "modern-creative"
           ],
           "headliner": false,
           "name": "Tyshawn Sorey",
-          "note": "Looked up and matched to this player",
+          "note": "Classified by hand",
           "time": null
         }
       ],
       "date": "2027-02-26",
       "doors": "7:00 PM",
       "genres": [
-        "experimental",
-        "free-jazz",
+        "avant-garde",
         "jazz",
+        "modern-creative",
         "bass",
         "double-bass",
-        "drums",
-        "piano"
+        "drums"
       ],
       "id": "show-jazz-gallery-3265",
       "label": "JAZZ",
