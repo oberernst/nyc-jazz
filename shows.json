@@ -1,4 +1,22 @@
 {
+  "families": [
+    {
+      "family": "jazz",
+      "name": "Jazz"
+    },
+    {
+      "family": "kindred",
+      "name": "Soul, funk & Latin"
+    },
+    {
+      "family": "other",
+      "name": "Everything else"
+    },
+    {
+      "family": "instrument",
+      "name": "Instruments"
+    }
+  ],
   "genres": [
     {
       "family": "jazz",
