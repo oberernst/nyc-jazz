@@ -611,14 +611,6 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Tom Oren",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "weak",
           "genres": [
             "trombone"
@@ -636,6 +628,14 @@
           "headliner": false,
           "name": "Peter Lin",
           "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tom Oren",
+          "note": "Not classified yet",
           "time": null
         },
         {
@@ -1627,12 +1627,23 @@
           "name": "Yago Vazquez",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Steven Bowman",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2026-12-08",
       "doors": "10:15 PM",
       "ends": "2026-12-08T23:45:00-05:00",
       "genres": [
+        "bass",
         "piano"
       ],
       "id": "show-smalls-5831",
@@ -6179,6 +6190,26 @@
     {
       "acts": [],
       "date": "2026-12-12",
+      "doors": "8:30 PM",
+      "ends": "2026-12-13T00:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10111",
+      "label": "UNFILED",
+      "night": "Saturday, December 12",
+      "particulars": [
+        "sets 8:30 PM · 10:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-12T20:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/moneco-chicha-peruana-first-set-8",
+      "title": "Moneco",
+      "uid": "10111@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-12",
       "doors": "9:00 PM",
       "ends": "2026-12-12T23:45:00-05:00",
       "genres": [],
@@ -8036,6 +8067,26 @@
       "title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
       "uid": "3218@nycjazz",
       "venue": "dizzys",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-15",
+      "doors": "7:30 PM",
+      "ends": "2026-12-15T23:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10114",
+      "label": "UNFILED",
+      "night": "Tuesday, December 15",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-15T19:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/eric-sterns-cuban-jazz-project-first-set-15",
+      "title": "",
+      "uid": "10114@nycjazz",
+      "venue": "terraza-7",
       "verdict": "unknown"
     },
     {
@@ -11053,6 +11104,25 @@
       "verdict": "jazz"
     },
     {
+      "acts": [],
+      "date": "2026-12-19",
+      "doors": "8:00 PM",
+      "ends": "2026-12-19T21:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10117",
+      "label": "UNFILED",
+      "night": "Saturday, December 19",
+      "particulars": [
+        "$20.50"
+      ],
+      "starts": "2026-12-19T20:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/cristina-candela-flamenco-first-set-3",
+      "title": "Cristina Candela",
+      "uid": "10117@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -12273,6 +12343,25 @@
       "title": "Blue Monday",
       "uid": "3567@nycjazz",
       "venue": "lowlands",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-21",
+      "doors": "8:00 PM",
+      "ends": "2026-12-21T21:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10119",
+      "label": "UNFILED",
+      "night": "Monday, December 21",
+      "particulars": [
+        "$20.50"
+      ],
+      "starts": "2026-12-21T20:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-3",
+      "title": "Maestro Román Díaz & La Rumba de los Lunes",
+      "uid": "10119@nycjazz",
+      "venue": "terraza-7",
       "verdict": "unknown"
     },
     {
@@ -13741,25 +13830,6 @@
       "acts": [],
       "date": "2026-12-24",
       "doors": "7:00 PM",
-      "ends": "2026-12-24T20:30:00-05:00",
-      "genres": [],
-      "id": "show-barbes-2744",
-      "label": "UNFILED",
-      "night": "Thursday, December 24",
-      "particulars": [
-        "$22.50"
-      ],
-      "starts": "2026-12-24T19:00:00-05:00",
-      "tickets": "https://www.viewcy.com/event/baklava_express_60",
-      "title": "Baklava Express",
-      "uid": "2744@nycjazz",
-      "venue": "barbes",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-24",
-      "doors": "7:00 PM",
       "ends": "2026-12-24T23:00:00-05:00",
       "genres": [],
       "id": "show-blue-note-3008",
@@ -14225,6 +14295,26 @@
       "title": "Mamady & Mamady - Christmas Edition",
       "uid": "3674@nycjazz",
       "venue": "barbes",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-25",
+      "doors": "8:30 PM",
+      "ends": "2026-12-26T00:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10120",
+      "label": "UNFILED",
+      "night": "Friday, December 25",
+      "particulars": [
+        "sets 8:30 PM · 10:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-25T20:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-first-set-4",
+      "title": "Maria Raquel Quintet -Salsa",
+      "uid": "10120@nycjazz",
+      "venue": "terraza-7",
       "verdict": "unknown"
     },
     {
@@ -18309,6 +18399,41 @@
       "verdict": "jazz"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Roni Ben-Hur",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "7:00 PM",
+      "ends": "2027-01-07T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
+      "id": "show-pocket-10302",
+      "label": "JAZZ",
+      "night": "Thursday, January 7",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$10"
+      ],
+      "starts": "2027-01-07T19:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/roberta-gambarini-with-the-roni-ben-hur-quartet/",
+      "title": "ROBERTA GAMBARINI with The Roni Ben-Hur Quartet",
+      "uid": "10302@nycjazz",
+      "venue": "pocket",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2027-01-07",
       "doors": "7:00 PM",
@@ -20632,6 +20757,60 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "saxophone"
+          ],
+          "headliner": false,
+          "name": "Abdias Armenteros",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Sebastian Rios",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "TJ Reddick",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "7:00 PM",
+      "ends": "2027-01-16T20:30:00-05:00",
+      "genres": [
+        "bass",
+        "drums",
+        "saxophone"
+      ],
+      "id": "show-pocket-10274",
+      "label": "UNFILED",
+      "night": "Saturday, January 16",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-16T19:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/new-jazz-underground-2/",
+      "title": "New Jazz Underground",
+      "uid": "10274@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "piano",
@@ -20745,6 +20924,25 @@
       "title": "Kurt Elling",
       "uid": "3125@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-16",
+      "doors": "9:00 PM",
+      "ends": "2027-01-16T22:30:00-05:00",
+      "genres": [],
+      "id": "show-pocket-10306",
+      "label": "UNFILED",
+      "night": "Saturday, January 16",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-16T21:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/the-baylor-project/",
+      "title": "The Baylor Project",
+      "uid": "10306@nycjazz",
+      "venue": "pocket",
       "verdict": "unknown"
     },
     {
@@ -28547,7 +28745,7 @@
       "ahead": "62 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -28555,7 +28753,7 @@
       "ahead": "16 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -28563,15 +28761,15 @@
       "ahead": "14 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
     {
-      "ahead": "49 shows ahead",
+      "ahead": "48 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -28579,7 +28777,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -28587,7 +28785,7 @@
       "ahead": "149 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -28595,7 +28793,7 @@
       "ahead": "68 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -28603,7 +28801,7 @@
       "ahead": "27 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -28611,7 +28809,7 @@
       "ahead": "31 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -28619,7 +28817,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -28627,7 +28825,7 @@
       "ahead": "9 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -28635,7 +28833,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -28643,7 +28841,7 @@
       "ahead": "8 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -28651,7 +28849,7 @@
       "ahead": "5 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -28667,7 +28865,7 @@
       "ahead": "18 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -28675,7 +28873,7 @@
       "ahead": "18 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -28683,7 +28881,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -28691,7 +28889,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -28699,7 +28897,7 @@
       "ahead": "4 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -28707,15 +28905,15 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
     {
-      "ahead": "9 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -28723,7 +28921,7 @@
       "ahead": "36 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -28731,7 +28929,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -28739,15 +28937,15 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
     {
-      "ahead": "49 shows ahead",
+      "ahead": "52 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -28755,7 +28953,7 @@
       "ahead": "38 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -28763,7 +28961,7 @@
       "ahead": "81 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -28771,7 +28969,7 @@
       "ahead": "4 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -28779,7 +28977,7 @@
       "ahead": "25 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 7:00 AM",
+      "read": "read Dec 8, 1:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
