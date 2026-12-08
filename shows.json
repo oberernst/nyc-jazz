@@ -328,12 +328,34 @@
           "name": "Kate Curran",
           "note": "Looked up and matched to this player",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": false,
+          "name": "Javier Madrazo",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Yuma Takagi",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2026-12-07",
       "doors": "4:00 PM",
       "ends": "2026-12-07T17:30:00-05:00",
       "genres": [
+        "bass",
+        "guitar",
         "vocals"
       ],
       "id": "show-smalls-3276",
@@ -1133,6 +1155,17 @@
           "time": null
         },
         {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Eden Ladin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
           "filing": "strong",
           "genres": [
             "bass"
@@ -1149,17 +1182,6 @@
           ],
           "headliner": false,
           "name": "Adam Arruda",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Eden Ladin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         }
@@ -1384,16 +1406,65 @@
           "name": "Mike Boone",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Stacy Dillard",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Duane Eubanks",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Jordan Williams",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Wayne Smith Jr",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2026-12-07",
       "doors": "11:55 PM",
       "ends": "2026-12-08T01:25:00-05:00",
       "genres": [
-        "bass"
+        "jazz",
+        "bass",
+        "drums",
+        "piano",
+        "saxophone",
+        "tenor-sax",
+        "trumpet"
       ],
       "id": "show-smalls-3284",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Monday, December 7",
       "particulars": [
         "Smalls"
@@ -1403,7 +1474,7 @@
       "title": "Jam Session Hosted By Mike Boone",
       "uid": "3284@nycjazz",
       "venue": "smalls",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -1633,6 +1704,122 @@
       "uid": "5832@nycjazz",
       "venue": "smalls",
       "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Giuseppe Cucchiara",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone"
+          ],
+          "headliner": false,
+          "name": "David Milazzo",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax"
+          ],
+          "headliner": false,
+          "name": "Ben Sherman",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "baritone-sax"
+          ],
+          "headliner": false,
+          "name": "Saul Dautch",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jason Charos",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Daniel Sky",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tom Oren",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "trombone"
+          ],
+          "headliner": false,
+          "name": "Gaspard Moglia",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "trombone"
+          ],
+          "headliner": false,
+          "name": "Peter Lin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "David Hawkins",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-08",
+      "doors": "6:30 PM",
+      "ends": "2026-12-08T20:00:00-05:00",
+      "genres": [
+        "baritone-sax",
+        "drums",
+        "saxophone",
+        "tenor-sax",
+        "trombone"
+      ],
+      "id": "show-ornithology-7518",
+      "label": "UNFILED",
+      "night": "Tuesday, December 8",
+      "particulars": [],
+      "starts": "2026-12-08T18:30:00-05:00",
+      "tickets": null,
+      "title": "Ornithology Big Band",
+      "uid": "7518@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -2464,6 +2651,60 @@
       "uid": "5828@nycjazz",
       "venue": "smalls",
       "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Kazu Yokoshima",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Steve Kirsty",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "vibraphone"
+          ],
+          "headliner": false,
+          "name": "Steve Nelson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Mike Camacho",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-08",
+      "doors": "9:00 PM",
+      "ends": "2026-12-08T22:30:00-05:00",
+      "genres": [
+        "vibraphone"
+      ],
+      "id": "show-ornithology-7517",
+      "label": "UNFILED",
+      "night": "Tuesday, December 8",
+      "particulars": [],
+      "starts": "2026-12-08T21:00:00-05:00",
+      "tickets": null,
+      "title": "Kazu Yokoshima Quartet",
+      "uid": "7517@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -3370,6 +3611,60 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ilya Lushtak",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Isaac Byrd",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "John Webber",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ocie Davis",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "9:00 PM",
+      "ends": "2026-12-09T22:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-ornithology-7519",
+      "label": "UNFILED",
+      "night": "Wednesday, December 9",
+      "particulars": [],
+      "starts": "2026-12-09T21:00:00-05:00",
+      "tickets": null,
+      "title": "Ilya Lushtak Quartet",
+      "uid": "7519@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "bass"
@@ -3624,6 +3919,48 @@
       "uid": "2814@nycjazz",
       "venue": "smoke",
       "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jamale Davis",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jinjoo Yoo",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Isaac LaVigne",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-10",
+      "doors": "6:30 PM",
+      "ends": "2026-12-10T20:00:00-05:00",
+      "genres": [],
+      "id": "show-ornithology-7522",
+      "label": "UNFILED",
+      "night": "Thursday, December 10",
+      "particulars": [],
+      "starts": "2026-12-10T18:30:00-05:00",
+      "tickets": null,
+      "title": "Jamale Davis Trio",
+      "uid": "7522@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -4244,6 +4581,63 @@
       "verdict": "jazz"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trombone"
+          ],
+          "headliner": true,
+          "name": "Ben Barnett",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Ray Gallon",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Clovis Nicolas",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Chris Latona",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-10",
+      "doors": "9:00 PM",
+      "ends": "2026-12-10T22:30:00-05:00",
+      "genres": [
+        "piano",
+        "trombone"
+      ],
+      "id": "show-ornithology-7521",
+      "label": "UNFILED",
+      "night": "Thursday, December 10",
+      "particulars": [],
+      "starts": "2026-12-10T21:00:00-05:00",
+      "tickets": null,
+      "title": "Ben Barnett Quartet",
+      "uid": "7521@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
+    },
+    {
       "acts": [],
       "date": "2026-12-10",
       "doors": "9:00 PM",
@@ -4474,7 +4868,7 @@
       ],
       "date": "2026-12-11",
       "doors": "6:00 PM",
-      "ends": "2026-12-11T21:30:00-05:00",
+      "ends": "2026-12-11T23:30:00-05:00",
       "genres": [
         "jazz",
         "post-bop",
@@ -4490,7 +4884,7 @@
       "label": "JAZZ",
       "night": "Friday, December 11",
       "particulars": [
-        "sets 6:00 PM · 8:00 PM"
+        "sets 6:00 PM · 8:00 PM · 10:00 PM"
       ],
       "starts": "2026-12-11T18:00:00-05:00",
       "tickets": "https://tickets.smokejazz.com/shows/13818/2026-12-11",
@@ -8909,6 +9303,26 @@
       "verdict": "unknown"
     },
     {
+      "acts": [],
+      "date": "2026-12-16",
+      "doors": "7:30 PM",
+      "ends": "2026-12-16T23:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-7662",
+      "label": "UNFILED",
+      "night": "Wednesday, December 16",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-16T19:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/the-royale-tango-trio-contemporary-tango-first-set",
+      "title": "The Royale Tango Trio",
+      "uid": "7662@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -10874,6 +11288,72 @@
       "title": "Duet Set(s) w/Glenn Zaleski and Adam Kolker",
       "uid": "3550@nycjazz",
       "venue": "bar-bayeux",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ned Goold",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz",
+            "latin"
+          ],
+          "headliner": false,
+          "name": "Lolivone De La Rosa",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Reid Taylor",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jason Tiemann",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-19",
+      "doors": "6:30 PM",
+      "ends": "2026-12-19T20:00:00-05:00",
+      "genres": [
+        "jazz",
+        "latin",
+        "drums",
+        "guitar",
+        "saxophone"
+      ],
+      "id": "show-ornithology-7528",
+      "label": "JAZZ",
+      "night": "Saturday, December 19",
+      "particulars": [],
+      "starts": "2026-12-19T18:30:00-05:00",
+      "tickets": null,
+      "title": "Ned Goold Quartet",
+      "uid": "7528@nycjazz",
+      "venue": "ornithology",
       "verdict": "jazz"
     },
     {
@@ -14974,13 +15454,28 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ned Goold",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2026-12-27",
       "doors": "7:00 PM",
       "ends": "2026-12-27T20:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "saxophone"
+      ],
       "id": "show-cellar-dog-3450",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, December 27",
       "particulars": [
         "$5"
@@ -14990,7 +15485,7 @@
       "title": "Ned Goold Trio",
       "uid": "3450@nycjazz",
       "venue": "cellar-dog",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -15279,6 +15774,58 @@
       "title": "Vince Giordano and the Nighthawks",
       "uid": "232@nycjazz",
       "venue": "birdland",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ronen Itzik",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "latin-jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Helio Alves",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Peter Slavov",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-28",
+      "doors": "6:30 PM",
+      "ends": "2026-12-28T20:00:00-05:00",
+      "genres": [
+        "jazz",
+        "latin-jazz",
+        "post-bop",
+        "piano"
+      ],
+      "id": "show-ornithology-7531",
+      "label": "JAZZ",
+      "night": "Monday, December 28",
+      "particulars": [],
+      "starts": "2026-12-28T18:30:00-05:00",
+      "tickets": null,
+      "title": "Ronen Itzik Trio",
+      "uid": "7531@nycjazz",
+      "venue": "ornithology",
       "verdict": "jazz"
     },
     {
@@ -16067,6 +16614,25 @@
     },
     {
       "acts": [],
+      "date": "2026-12-29",
+      "doors": "10:15 PM",
+      "ends": "2026-12-30T01:00:00-05:00",
+      "genres": [],
+      "id": "show-django-7431",
+      "label": "UNFILED",
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "starts": "2026-12-29T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/itai-kriss-11/?selected_date=2026-12-29",
+      "title": "Itai Kriss Quintet",
+      "uid": "7431@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
       "date": "2026-12-30",
       "doors": "7:00 AM",
       "ends": "2026-12-30T08:30:00-05:00",
@@ -16236,6 +16802,25 @@
       "title": "Emily King",
       "uid": "3391@nycjazz",
       "venue": "pocket",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-30",
+      "doors": "7:00 PM",
+      "ends": "2026-12-30T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-7430",
+      "label": "UNFILED",
+      "night": "Wednesday, December 30",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "starts": "2026-12-30T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/fima-ephron-19/?selected_date=2026-12-30",
+      "title": "Fima Ephron Band",
+      "uid": "7430@nycjazz",
+      "venue": "django",
       "verdict": "unknown"
     },
     {
@@ -19489,23 +20074,66 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Kris Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Robert Hurst",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Johnathan Blake",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-12",
       "doors": "8:00 PM",
       "ends": "2027-01-12T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "piano"
+      ],
       "id": "show-village-vanguard-2860",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, January 12",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-12T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/kris-davis-trio",
       "title": "Kris Davis Trio",
       "uid": "2860@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -19677,23 +20305,66 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Kris Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Robert Hurst",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Johnathan Blake",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-13",
       "doors": "8:00 PM",
       "ends": "2027-01-13T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "piano"
+      ],
       "id": "show-village-vanguard-2861",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 13",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-13T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/kris-davis-trio",
       "title": "Kris Davis Trio",
       "uid": "2861@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -19986,23 +20657,66 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Kris Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Robert Hurst",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Johnathan Blake",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-14",
       "doors": "8:00 PM",
       "ends": "2027-01-14T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "piano"
+      ],
       "id": "show-village-vanguard-2862",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, January 14",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-14T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/kris-davis-trio",
       "title": "Kris Davis Trio",
       "uid": "2862@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -20208,23 +20922,66 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Kris Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Robert Hurst",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Johnathan Blake",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-15",
       "doors": "8:00 PM",
       "ends": "2027-01-15T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "piano"
+      ],
       "id": "show-village-vanguard-2863",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 15",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-15T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/kris-davis-trio",
       "title": "Kris Davis Trio",
       "uid": "2863@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -20419,23 +21176,66 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Kris Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Robert Hurst",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Johnathan Blake",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-16",
       "doors": "8:00 PM",
       "ends": "2027-01-16T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "piano"
+      ],
       "id": "show-village-vanguard-2864",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 16",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-16T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/kris-davis-trio",
       "title": "Kris Davis Trio",
       "uid": "2864@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -20705,23 +21505,66 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Kris Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Robert Hurst",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Johnathan Blake",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-17",
       "doors": "8:00 PM",
       "ends": "2027-01-17T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "piano"
+      ],
       "id": "show-village-vanguard-2865",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, January 17",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-17T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/kris-davis-trio",
       "title": "Kris Davis Trio",
       "uid": "2865@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -21105,25 +21948,80 @@
           "name": "Joe Martin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Kevin Hays",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-19",
       "doors": "8:00 PM",
       "ends": "2027-01-19T23:30:00-05:00",
       "genres": [
+        "fusion",
         "jazz",
-        "bass"
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
       ],
-      "id": "show-village-vanguard-2866",
+      "id": "show-village-vanguard-7335",
       "label": "JAZZ",
       "night": "Tuesday, January 19",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-19T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Joe Martin",
-      "uid": "2866@nycjazz",
+      "tickets": "https://vv.squadup.com/artists/joe-martin-quartet",
+      "title": "Joe Martin Quartet",
+      "uid": "7335@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
     },
@@ -21367,25 +22265,80 @@
           "name": "Joe Martin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Kevin Hays",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-20",
       "doors": "8:00 PM",
       "ends": "2027-01-20T23:30:00-05:00",
       "genres": [
+        "fusion",
         "jazz",
-        "bass"
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
       ],
-      "id": "show-village-vanguard-2867",
+      "id": "show-village-vanguard-7299",
       "label": "JAZZ",
       "night": "Wednesday, January 20",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-20T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Joe Martin",
-      "uid": "2867@nycjazz",
+      "tickets": "https://vv.squadup.com/artists/joe-martin-quartet",
+      "title": "Joe Martin Quartet",
+      "uid": "7299@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
     },
@@ -21666,25 +22619,80 @@
           "name": "Joe Martin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Kevin Hays",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-21",
       "doors": "8:00 PM",
       "ends": "2027-01-21T23:30:00-05:00",
       "genres": [
+        "fusion",
         "jazz",
-        "bass"
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
       ],
-      "id": "show-village-vanguard-2868",
+      "id": "show-village-vanguard-7295",
       "label": "JAZZ",
       "night": "Thursday, January 21",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-21T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Joe Martin",
-      "uid": "2868@nycjazz",
+      "tickets": "https://vv.squadup.com/artists/joe-martin-quartet",
+      "title": "Joe Martin Quartet",
+      "uid": "7295@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
     },
@@ -21934,25 +22942,80 @@
           "name": "Joe Martin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Kevin Hays",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-22",
       "doors": "8:00 PM",
       "ends": "2027-01-22T23:30:00-05:00",
       "genres": [
+        "fusion",
         "jazz",
-        "bass"
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
       ],
-      "id": "show-village-vanguard-2869",
+      "id": "show-village-vanguard-7327",
       "label": "JAZZ",
       "night": "Friday, January 22",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-22T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Joe Martin",
-      "uid": "2869@nycjazz",
+      "tickets": "https://vv.squadup.com/artists/joe-martin-quartet",
+      "title": "Joe Martin Quartet",
+      "uid": "7327@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
     },
@@ -22270,25 +23333,80 @@
           "name": "Joe Martin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Kevin Hays",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-23",
       "doors": "8:00 PM",
       "ends": "2027-01-23T23:30:00-05:00",
       "genres": [
+        "fusion",
         "jazz",
-        "bass"
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
       ],
-      "id": "show-village-vanguard-2870",
+      "id": "show-village-vanguard-7338",
       "label": "JAZZ",
       "night": "Saturday, January 23",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-23T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Joe Martin",
-      "uid": "2870@nycjazz",
+      "tickets": "https://vv.squadup.com/artists/joe-martin-quartet",
+      "title": "Joe Martin Quartet",
+      "uid": "7338@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
     },
@@ -22512,25 +23630,80 @@
           "name": "Joe Martin",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Kevin Hays",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-24",
       "doors": "8:00 PM",
       "ends": "2027-01-24T23:30:00-05:00",
       "genres": [
+        "fusion",
         "jazz",
-        "bass"
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
       ],
-      "id": "show-village-vanguard-2871",
+      "id": "show-village-vanguard-7311",
       "label": "JAZZ",
       "night": "Sunday, January 24",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-24T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Joe Martin",
-      "uid": "2871@nycjazz",
+      "tickets": "https://vv.squadup.com/artists/joe-martin-quartet",
+      "title": "Joe Martin Quartet",
+      "uid": "7311@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
     },
@@ -22997,6 +24170,7 @@
         {
           "filing": "strong",
           "genres": [
+            "bass",
             "cello",
             "avant-garde",
             "free-improv",
@@ -23032,6 +24206,7 @@
         "free-jazz",
         "jazz",
         "post-bop",
+        "bass",
         "cello",
         "drums",
         "piano"
@@ -23043,7 +24218,7 @@
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-26T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blake",
       "title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
       "uid": "2872@nycjazz",
       "venue": "village-vanguard",
@@ -23173,6 +24348,7 @@
         {
           "filing": "strong",
           "genres": [
+            "bass",
             "cello",
             "avant-garde",
             "free-improv",
@@ -23208,6 +24384,7 @@
         "free-jazz",
         "jazz",
         "post-bop",
+        "bass",
         "cello",
         "drums",
         "piano"
@@ -23219,7 +24396,7 @@
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-27T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blake",
       "title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
       "uid": "2873@nycjazz",
       "venue": "village-vanguard",
@@ -23468,6 +24645,7 @@
         {
           "filing": "strong",
           "genres": [
+            "bass",
             "cello",
             "avant-garde",
             "free-improv",
@@ -23503,6 +24681,7 @@
         "free-jazz",
         "jazz",
         "post-bop",
+        "bass",
         "cello",
         "drums",
         "piano"
@@ -23514,7 +24693,7 @@
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-28T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blake",
       "title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
       "uid": "2874@nycjazz",
       "venue": "village-vanguard",
@@ -23836,6 +25015,7 @@
         {
           "filing": "strong",
           "genres": [
+            "bass",
             "cello",
             "avant-garde",
             "free-improv",
@@ -23871,6 +25051,7 @@
         "free-jazz",
         "jazz",
         "post-bop",
+        "bass",
         "cello",
         "drums",
         "piano"
@@ -23882,7 +25063,7 @@
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-29T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blake",
       "title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
       "uid": "2875@nycjazz",
       "venue": "village-vanguard",
@@ -24106,6 +25287,7 @@
         {
           "filing": "strong",
           "genres": [
+            "bass",
             "cello",
             "avant-garde",
             "free-improv",
@@ -24141,6 +25323,7 @@
         "free-jazz",
         "jazz",
         "post-bop",
+        "bass",
         "cello",
         "drums",
         "piano"
@@ -24152,7 +25335,7 @@
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-30T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blake",
       "title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
       "uid": "2876@nycjazz",
       "venue": "village-vanguard",
@@ -24373,6 +25556,7 @@
         {
           "filing": "strong",
           "genres": [
+            "bass",
             "cello",
             "avant-garde",
             "free-improv",
@@ -24408,6 +25592,7 @@
         "free-jazz",
         "jazz",
         "post-bop",
+        "bass",
         "cello",
         "drums",
         "piano"
@@ -24419,7 +25604,7 @@
         "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2027-01-31T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
+      "tickets": "https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blake",
       "title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
       "uid": "2877@nycjazz",
       "venue": "village-vanguard",
@@ -26404,13 +27589,46 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-23",
       "doors": "8:00 PM",
       "ends": "2027-02-23T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass-clarinet",
+        "clarinet",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
       "id": "show-village-vanguard-2896",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, February 23",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26420,7 +27638,7 @@
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2896@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -26442,13 +27660,46 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-24",
       "doors": "8:00 PM",
       "ends": "2027-02-24T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass-clarinet",
+        "clarinet",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
       "id": "show-village-vanguard-2897",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, February 24",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26458,7 +27709,7 @@
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2897@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26545,13 +27796,46 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-25",
       "doors": "8:00 PM",
       "ends": "2027-02-25T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass-clarinet",
+        "clarinet",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
       "id": "show-village-vanguard-2898",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, February 25",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26561,7 +27845,7 @@
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2898@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26655,13 +27939,46 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-26",
       "doors": "8:00 PM",
       "ends": "2027-02-26T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass-clarinet",
+        "clarinet",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
       "id": "show-village-vanguard-2899",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, February 26",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26671,7 +27988,7 @@
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2899@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26736,13 +28053,46 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-27",
       "doors": "8:00 PM",
       "ends": "2027-02-27T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass-clarinet",
+        "clarinet",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
       "id": "show-village-vanguard-2900",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, February 27",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26752,7 +28102,7 @@
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2900@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26812,13 +28162,46 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "tenor-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-28",
       "doors": "8:00 PM",
       "ends": "2027-02-28T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass-clarinet",
+        "clarinet",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
       "id": "show-village-vanguard-2901",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, February 28",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26828,7 +28211,7 @@
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2901@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -27217,7 +28600,7 @@
       "ahead": "65 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -27225,7 +28608,7 @@
       "ahead": "16 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -27233,7 +28616,7 @@
       "ahead": "15 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -27241,7 +28624,7 @@
       "ahead": "49 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -27249,7 +28632,7 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -27257,7 +28640,7 @@
       "ahead": "149 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -27265,7 +28648,7 @@
       "ahead": "63 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -27273,7 +28656,7 @@
       "ahead": "28 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -27281,7 +28664,7 @@
       "ahead": "32 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -27289,7 +28672,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -27297,7 +28680,7 @@
       "ahead": "9 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -27305,7 +28688,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -27313,7 +28696,7 @@
       "ahead": "9 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -27321,7 +28704,7 @@
       "ahead": "6 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -27334,10 +28717,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "20 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -27345,7 +28728,7 @@
       "ahead": "18 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -27353,7 +28736,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -27361,7 +28744,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -27369,7 +28752,7 @@
       "ahead": "3 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -27377,23 +28760,23 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
     {
-      "ahead": "9 shows ahead",
+      "ahead": "10 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "35 shows ahead",
+      "ahead": "37 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -27401,7 +28784,7 @@
       "ahead": "11 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -27409,7 +28792,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -27417,7 +28800,7 @@
       "ahead": "50 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -27425,7 +28808,7 @@
       "ahead": "38 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -27433,7 +28816,7 @@
       "ahead": "81 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -27441,7 +28824,7 @@
       "ahead": "4 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -27449,7 +28832,7 @@
       "ahead": "26 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 7, 1:00 PM",
+      "read": "read Dec 7, 7:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
