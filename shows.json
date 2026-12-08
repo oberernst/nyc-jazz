@@ -84,6 +84,10 @@
     },
     {
       "family": "jazz",
+      "slug": "soul-jazz"
+    },
+    {
+      "family": "jazz",
       "slug": "spiritual-jazz"
     },
     {
@@ -181,6 +185,10 @@
     {
       "family": "other",
       "slug": "rock"
+    },
+    {
+      "family": "instrument",
+      "slug": "accordion"
     },
     {
       "family": "instrument",
@@ -1692,6 +1700,66 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "vibraphone"
+          ],
+          "headliner": true,
+          "name": "Steve Nelson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz",
+            "vocal-jazz"
+          ],
+          "headliner": false,
+          "name": "Julia Danielle",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Tony Lannen",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "4:00 PM",
+      "ends": "2026-12-09T17:30:00-05:00",
+      "genres": [
+        "jazz",
+        "vocal-jazz",
+        "bass",
+        "guitar",
+        "vibraphone",
+        "vocals"
+      ],
+      "id": "show-smalls-9110",
+      "label": "JAZZ",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "Jazzcultural"
+      ],
+      "starts": "2026-12-09T16:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34793-in-the-cafe-with-steve-nelson/",
+      "title": "In the Cafe with Steve Nelson",
+      "uid": "9110@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2026-12-09",
       "doors": "5:00 PM",
@@ -1817,6 +1885,169 @@
       "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Melissa Aldana Quintet feat. Walter Smith III, Glenn Zaleski, Matt Brewer & Kendrick Scott",
       "uid": "2813@nycjazz",
       "venue": "smoke",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "clarinet",
+            "flute",
+            "saxophone",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Marty Ehrlich",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "avant-garde",
+            "contemporary"
+          ],
+          "headliner": false,
+          "name": "Ralph Alessi",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "John Hebert",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Nasheet Waits",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "6:00 PM",
+      "ends": "2026-12-09T21:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "contemporary",
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "clarinet",
+        "drums",
+        "flute",
+        "saxophone",
+        "trumpet"
+      ],
+      "id": "show-smalls-9113",
+      "label": "JAZZ",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "sets 6:00 PM · 7:30 PM",
+        "Smalls"
+      ],
+      "starts": "2026-12-09T18:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34541-marty-ehrlich-trio-exaltation/",
+      "title": "Marty Ehrlich Trio Exaltation",
+      "uid": "9113@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Melissa Stylianou",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "accordion",
+            "organ",
+            "free-jazz",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Gary Versace",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Pete McCann",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Gary Wang",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "6:00 PM",
+      "ends": "2026-12-09T21:00:00-05:00",
+      "genres": [
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "accordion",
+        "bass",
+        "guitar",
+        "organ",
+        "piano",
+        "vocals"
+      ],
+      "id": "show-smalls-9114",
+      "label": "JAZZ",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "sets 6:00 PM · 7:30 PM",
+        "Mezzrow"
+      ],
+      "starts": "2026-12-09T18:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34561-melissa-stylianou-quartet/",
+      "title": "Melissa Stylianou Quartet",
+      "uid": "9114@nycjazz",
+      "venue": "smalls",
       "verdict": "jazz"
     },
     {
@@ -2122,6 +2353,72 @@
       "uid": "3464@nycjazz",
       "venue": "arthurs-tavern",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "organ",
+            "piano",
+            "hard-bop",
+            "jazz",
+            "post-bop",
+            "soul-jazz"
+          ],
+          "headliner": true,
+          "name": "Bill Heid",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Michael Petrosino",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "7:30 PM",
+      "ends": "2026-12-09T22:30:00-05:00",
+      "genres": [
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "soul-jazz",
+        "drums",
+        "guitar",
+        "organ",
+        "piano"
+      ],
+      "id": "show-smalls-9109",
+      "label": "JAZZ",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "sets 7:30 PM · 9:00 PM",
+        "Jazzcultural"
+      ],
+      "starts": "2026-12-09T19:30:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34649-bill-heid-trio/",
+      "title": "Bill Heid Trio",
+      "uid": "9109@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -2452,6 +2749,77 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "alto-sax",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Alex LoRe",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "experimental",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Yvonne Rogers",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Des White",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Allan Mednard",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "9:00 PM",
+      "ends": "2026-12-10T00:00:00-05:00",
+      "genres": [
+        "experimental",
+        "jazz",
+        "alto-sax",
+        "bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-9108",
+      "label": "JAZZ",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "sets 9:00 PM · 10:30 PM",
+        "Smalls"
+      ],
+      "starts": "2026-12-09T21:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34542-alex-lore-quartet/",
+      "title": "Alex LoRe Quartet",
+      "uid": "9108@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -2548,6 +2916,61 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Tom Pietrycha",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Steve Einerson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Joe Strasser",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "9:00 PM",
+      "ends": "2026-12-10T00:00:00-05:00",
+      "genres": [
+        "bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-9115",
+      "label": "UNFILED",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "sets 9:00 PM · 10:30 PM",
+        "Mezzrow"
+      ],
+      "starts": "2026-12-09T21:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34562-tom-pietrycha-trio/",
+      "title": "Tom Pietrycha Trio",
+      "uid": "9115@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown"
+    },
+    {
       "acts": [],
       "date": "2026-12-09",
       "doors": "10:00 PM",
@@ -2598,6 +3021,89 @@
       "title": "Pete Rodriguez",
       "uid": "3465@nycjazz",
       "venue": "arthurs-tavern",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "John Webber",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "10:15 PM",
+      "ends": "2026-12-09T23:45:00-05:00",
+      "genres": [
+        "bass"
+      ],
+      "id": "show-smalls-9112",
+      "label": "UNFILED",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "Jazzcultural"
+      ],
+      "starts": "2026-12-09T22:15:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34817-jam-in-the-cafe-with-john-webber/",
+      "title": "Jam in the Cafe with John Webber",
+      "uid": "9112@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-09",
+      "doors": "11:30 PM",
+      "ends": "2026-12-10T01:00:00-05:00",
+      "genres": [],
+      "id": "show-smalls-9116",
+      "label": "UNFILED",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "Mezzrow"
+      ],
+      "starts": "2026-12-09T23:30:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34468-vinyl-after-hours/",
+      "title": "VINYL AFTER HOURS",
+      "uid": "9116@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": false,
+          "name": "Carlos Abadie",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-09",
+      "doors": "11:55 PM",
+      "ends": "2026-12-10T01:25:00-05:00",
+      "genres": [
+        "trumpet"
+      ],
+      "id": "show-smalls-9111",
+      "label": "UNFILED",
+      "night": "Wednesday, December 9",
+      "particulars": [
+        "Smalls"
+      ],
+      "starts": "2026-12-09T23:55:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34514-jam-session-hosted-by-carlos-abadie/",
+      "title": "Jam Session Hosted By Carlos Abadie",
+      "uid": "9111@nycjazz",
+      "venue": "smalls",
       "verdict": "unknown"
     },
     {
@@ -15170,13 +15676,30 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Julia Danielle",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2026-12-28",
       "doors": "10:15 PM",
       "ends": "2026-12-29T01:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "vocal-jazz",
+        "vocals"
+      ],
       "id": "show-django-3335",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Monday, December 28",
       "particulars": [
         "sets 10:15 PM · 11:30 PM"
@@ -15186,7 +15709,7 @@
       "title": "Julia Danielle Quartet",
       "uid": "3335@nycjazz",
       "venue": "django",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -26476,13 +26999,28 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-16",
       "doors": "8:00 PM",
       "ends": "2027-02-16T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
       "id": "show-village-vanguard-2890",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, February 16",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26492,16 +27030,31 @@
       "title": "Peter Bernstein Quartet",
       "uid": "2890@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-17",
       "doors": "8:00 PM",
       "ends": "2027-02-17T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
       "id": "show-village-vanguard-2891",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, February 17",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26511,7 +27064,7 @@
       "title": "Peter Bernstein Quartet",
       "uid": "2891@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26573,13 +27126,28 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-18",
       "doors": "8:00 PM",
       "ends": "2027-02-18T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
       "id": "show-village-vanguard-2892",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, February 18",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26589,7 +27157,7 @@
       "title": "Peter Bernstein Quartet",
       "uid": "2892@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26682,13 +27250,28 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-19",
       "doors": "8:00 PM",
       "ends": "2027-02-19T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
       "id": "show-village-vanguard-2893",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, February 19",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26698,7 +27281,7 @@
       "title": "Peter Bernstein Quartet",
       "uid": "2893@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26796,13 +27379,28 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-20",
       "doors": "8:00 PM",
       "ends": "2027-02-20T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
       "id": "show-village-vanguard-2894",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, February 20",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26812,7 +27410,7 @@
       "title": "Peter Bernstein Quartet",
       "uid": "2894@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26847,13 +27445,28 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Peter Bernstein",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-21",
       "doors": "8:00 PM",
       "ends": "2027-02-21T23:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
       "id": "show-village-vanguard-2895",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Sunday, February 21",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
@@ -26863,7 +27476,7 @@
       "title": "Peter Bernstein Quartet",
       "uid": "2895@nycjazz",
       "venue": "village-vanguard",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -27934,7 +28547,7 @@
       "ahead": "62 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -27942,7 +28555,7 @@
       "ahead": "16 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -27950,7 +28563,7 @@
       "ahead": "14 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -27958,7 +28571,7 @@
       "ahead": "49 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -27966,7 +28579,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -27974,7 +28587,7 @@
       "ahead": "149 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -27982,7 +28595,7 @@
       "ahead": "68 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -27990,7 +28603,7 @@
       "ahead": "27 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -27998,7 +28611,7 @@
       "ahead": "31 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -28006,7 +28619,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -28014,7 +28627,7 @@
       "ahead": "9 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -28022,7 +28635,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -28030,7 +28643,7 @@
       "ahead": "8 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -28038,7 +28651,7 @@
       "ahead": "5 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -28054,7 +28667,7 @@
       "ahead": "18 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -28062,7 +28675,7 @@
       "ahead": "18 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -28070,15 +28683,15 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
     {
-      "ahead": "9 shows ahead",
+      "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -28086,7 +28699,7 @@
       "ahead": "4 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -28094,7 +28707,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -28102,7 +28715,7 @@
       "ahead": "9 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -28110,7 +28723,7 @@
       "ahead": "36 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -28118,7 +28731,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -28126,7 +28739,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -28134,7 +28747,7 @@
       "ahead": "49 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -28142,7 +28755,7 @@
       "ahead": "38 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -28150,7 +28763,7 @@
       "ahead": "81 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -28158,7 +28771,7 @@
       "ahead": "4 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -28166,7 +28779,7 @@
       "ahead": "25 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 AM",
+      "read": "read Dec 8, 7:00 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
