@@ -1016,14 +1016,13 @@
       "acts": [],
       "date": "2026-12-08",
       "doors": "7:00 PM",
-      "ends": "2026-12-08T22:00:00-05:00",
+      "ends": "2026-12-09T18:30:00-05:00",
       "genres": [],
       "id": "show-zinc-bar-3341",
       "label": "UNFILED",
       "night": "Tuesday, December 8",
       "particulars": [
-        "sets 7:00 PM · 8:30 PM",
-        "$35"
+        "sets 7:00 PM · 8:30 PM · 5:00 PM"
       ],
       "starts": "2026-12-08T19:00:00-05:00",
       "tickets": "https://www.zincbar.com/event/willerm-delisfort-and-jason-marshall-dec8/",
@@ -12561,7 +12560,9 @@
       "id": "show-bar-lunatico-3729",
       "label": "UNFILED",
       "night": "Monday, December 21",
-      "particulars": [],
+      "particulars": [
+        "$20"
+      ],
       "starts": "2026-12-21T21:00:00-05:00",
       "tickets": "https://www.barlunatico.com/calendar/2025/1/15/shai-maestro-guesthouse-quartet-cerwf-kc5kp",
       "title": "Shai Maestro | Guesthouse Quartet",
@@ -13549,6 +13550,26 @@
       "uid": "3248@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-23",
+      "doors": "7:00 PM",
+      "ends": "2026-12-23T22:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10925",
+      "label": "UNFILED",
+      "night": "Wednesday, December 23",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-23T19:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/xianix-barrera-nueva-york-flamenco-city-flamenco-first-set-3",
+      "title": "Xianix Barrera & Nueva York Flamenco City",
+      "uid": "10925@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -14657,6 +14678,26 @@
       "title": "David Gibson Quartet",
       "uid": "3330@nycjazz",
       "venue": "django",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-26",
+      "doors": "7:30 PM",
+      "ends": "2026-12-26T23:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10927",
+      "label": "UNFILED",
+      "night": "Saturday, December 26",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-26T19:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/ricardo-osorio-el-nino-flamenco-first-set-4",
+      "title": "Ricardo Osorio “El Niño”",
+      "uid": "10927@nycjazz",
+      "venue": "terraza-7",
       "verdict": "unknown"
     },
     {
@@ -16078,6 +16119,26 @@
       "verdict": "jazz"
     },
     {
+      "acts": [],
+      "date": "2026-12-29",
+      "doors": "7:30 PM",
+      "ends": "2026-12-29T23:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10928",
+      "label": "UNFILED",
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-29T19:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/fredy-guzman-chacra-blues-peruvian-folk-rock-first-set-1",
+      "title": "Fredy Guzmán & Chacra Blues",
+      "uid": "10928@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -16422,6 +16483,26 @@
       "title": "Xiomara Laugart",
       "uid": "3520@nycjazz",
       "venue": "arthurs-tavern",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-30",
+      "doors": "7:30 PM",
+      "ends": "2026-12-30T23:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-10929",
+      "label": "UNFILED",
+      "night": "Wednesday, December 30",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$20.50"
+      ],
+      "starts": "2026-12-30T19:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/transoceanic-music-radio-live-set-first-set-4",
+      "title": "",
+      "uid": "10929@nycjazz",
+      "venue": "terraza-7",
       "verdict": "unknown"
     },
     {
@@ -16846,16 +16927,38 @@
       "acts": [],
       "date": "2026-12-31",
       "doors": "9:00 PM",
-      "ends": "2026-12-31T22:30:00-05:00",
+      "ends": "2027-01-01T00:30:00-05:00",
       "genres": [],
-      "id": "show-bar-lunatico-3733",
+      "id": "show-terraza-7-10930",
       "label": "UNFILED",
       "night": "Thursday, December 31",
-      "particulars": [],
+      "particulars": [
+        "sets 9:00 PM · 11:00 PM",
+        "$25.63"
+      ],
+      "starts": "2026-12-31T21:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/guachinangos-nyc-son-jarocho-cumbia-a-new-years-eve-celebration",
+      "title": "Guachinangos",
+      "uid": "10930@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-31",
+      "doors": "9:00 PM",
+      "ends": "2026-12-31T22:30:00-05:00",
+      "genres": [],
+      "id": "show-bar-lunatico-11077",
+      "label": "UNFILED",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "$35"
+      ],
       "starts": "2026-12-31T21:00:00-05:00",
       "tickets": "https://www.barlunatico.com/calendar/2022/8/6/maalem-hassan-benjaafar-amp-innov-gnawa-daniel-freedman-jason-lindner-davi-viera-7lrle-y9axx-b3wae-5ta62-zletx-zzzkx-maexb-tacd5-6crfk-trwgs-4zea6-mjrs9-yxlb5",
-      "title": "Saha Gnawa",
-      "uid": "3733@nycjazz",
+      "title": "New Year's Eve w/Saha Gnawa",
+      "uid": "11077@nycjazz",
       "venue": "bar-lunatico",
       "verdict": "unknown"
     },
@@ -20932,7 +21035,7 @@
       "doors": "9:00 PM",
       "ends": "2027-01-16T22:30:00-05:00",
       "genres": [],
-      "id": "show-pocket-10306",
+      "id": "show-pocket-11136",
       "label": "UNFILED",
       "night": "Saturday, January 16",
       "particulars": [
@@ -20940,8 +21043,8 @@
       ],
       "starts": "2027-01-16T21:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/the-baylor-project/",
-      "title": "The Baylor Project",
-      "uid": "10306@nycjazz",
+      "title": "9x GRAMMY Nominees & NAACP Image Award Winners: The Baylor Project",
+      "uid": "11136@nycjazz",
       "venue": "pocket",
       "verdict": "unknown"
     },
@@ -21569,13 +21672,34 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Orrin Evans",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-19",
       "doors": "7:00 PM",
       "ends": "2027-01-19T23:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
       "id": "show-birdland-3138",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Tuesday, January 19",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -21586,7 +21710,7 @@
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3138@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -21886,13 +22010,34 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Orrin Evans",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-20",
       "doors": "7:00 PM",
       "ends": "2027-01-20T23:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
       "id": "show-birdland-3143",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Wednesday, January 20",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -21903,7 +22048,7 @@
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3143@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -22144,13 +22289,34 @@
       "verdict": "jazz"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Orrin Evans",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-21",
       "doors": "7:00 PM",
       "ends": "2027-01-21T23:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
       "id": "show-birdland-3148",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, January 21",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
@@ -22161,7 +22327,7 @@
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3148@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -22692,13 +22858,34 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Orrin Evans",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-22",
       "doors": "8:30 PM",
       "ends": "2027-01-23T00:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
       "id": "show-birdland-3153",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Friday, January 22",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -22709,7 +22896,7 @@
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3153@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -23102,13 +23289,34 @@
       "verdict": "unknown"
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Orrin Evans",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-23",
       "doors": "8:30 PM",
       "ends": "2027-01-24T00:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
       "id": "show-birdland-3158",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Saturday, January 23",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
@@ -23119,7 +23327,7 @@
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3158@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -25791,6 +25999,85 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Domo Branch",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop",
+            "straight-ahead"
+          ],
+          "headliner": false,
+          "name": "Buster Williams",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "fusion",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Orrin Evans",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "saxophone"
+          ],
+          "headliner": false,
+          "name": "Abdias Armenteros",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-03",
+      "doors": "7:00 PM",
+      "ends": "2027-02-03T22:30:00-05:00",
+      "genres": [
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "straight-ahead",
+        "bass",
+        "double-bass",
+        "piano",
+        "saxophone"
+      ],
+      "id": "show-pocket-11118",
+      "label": "JAZZ",
+      "night": "Wednesday, February 3",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$25"
+      ],
+      "starts": "2027-02-03T19:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/domo-branch-quartet/",
+      "title": "Domo Branch Quartet",
+      "uid": "11118@nycjazz",
+      "venue": "pocket",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2027-02-03",
       "doors": "7:00 PM",
@@ -26738,13 +27025,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "percussion"
+            "soprano-sax",
+            "avant-garde"
           ],
           "headliner": false,
-          "name": "Shakoor Hakeem",
-          "note": "Name-only match: an artist of this name is filed this way",
+          "name": "Sam Newsome",
+          "note": "Classified by hand",
           "time": null
         }
       ],
@@ -26752,12 +27040,13 @@
       "doors": "8:30 PM",
       "ends": "2027-02-11T22:00:00-05:00",
       "genres": [
-        "percussion",
+        "avant-garde",
         "saxophone",
+        "soprano-sax",
         "tenor-sax"
       ],
       "id": "show-the-stone-3596",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "night": "Thursday, February 11",
       "particulars": [],
       "starts": "2027-02-11T20:30:00-05:00",
@@ -26765,7 +27054,7 @@
       "title": "Duo",
       "uid": "3596@nycjazz",
       "venue": "the-stone",
-      "verdict": "unknown"
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -26958,14 +27247,31 @@
           "name": "Miguel Russell",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "avant-garde",
+            "fusion",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Stephan Crump",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2027-02-12",
       "doors": "8:30 PM",
       "ends": "2027-02-12T22:00:00-05:00",
       "genres": [
+        "avant-garde",
+        "fusion",
         "jazz",
         "bass",
+        "double-bass",
         "drums",
         "percussion",
         "saxophone"
@@ -28745,7 +29051,7 @@
       "ahead": "62 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -28753,7 +29059,7 @@
       "ahead": "16 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -28761,7 +29067,7 @@
       "ahead": "14 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -28769,7 +29075,7 @@
       "ahead": "48 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -28777,7 +29083,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -28785,7 +29091,7 @@
       "ahead": "149 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -28793,7 +29099,7 @@
       "ahead": "68 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -28801,7 +29107,7 @@
       "ahead": "27 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -28809,7 +29115,7 @@
       "ahead": "31 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -28817,7 +29123,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -28825,7 +29131,7 @@
       "ahead": "9 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -28833,7 +29139,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -28841,7 +29147,7 @@
       "ahead": "8 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -28849,7 +29155,7 @@
       "ahead": "5 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -28865,7 +29171,7 @@
       "ahead": "18 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -28873,7 +29179,7 @@
       "ahead": "18 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -28881,7 +29187,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -28889,7 +29195,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -28897,7 +29203,7 @@
       "ahead": "4 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -28905,15 +29211,15 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "19 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -28921,7 +29227,7 @@
       "ahead": "36 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -28929,7 +29235,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -28937,15 +29243,15 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
     {
-      "ahead": "52 shows ahead",
+      "ahead": "53 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -28953,7 +29259,7 @@
       "ahead": "38 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -28961,7 +29267,7 @@
       "ahead": "81 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -28969,7 +29275,7 @@
       "ahead": "4 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -28977,7 +29283,7 @@
       "ahead": "25 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 1:00 PM",
+      "read": "read Dec 8, 7:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
