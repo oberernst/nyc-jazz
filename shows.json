@@ -415,96 +415,21 @@
       "verdict": "jazz"
     },
     {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": true,
-          "name": "Melissa Aldana",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": true,
-          "name": "Walter Smith III",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": true,
-          "name": "Glenn Zaleski",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass",
-            "double-bass",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Matt Brewer",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums",
-            "jazz",
-            "post-bop",
-            "soul"
-          ],
-          "headliner": true,
-          "name": "Kendrick Scott",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
+      "acts": [],
       "date": "2026-12-10",
       "doors": "6:00 PM",
-      "ends": "2026-12-10T21:30:00-05:00",
-      "genres": [
-        "jazz",
-        "post-bop",
-        "soul",
-        "bass",
-        "double-bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "tenor-sax"
-      ],
-      "id": "show-smoke-2814",
-      "label": "JAZZ",
+      "ends": "2026-12-10T19:30:00-05:00",
+      "genres": [],
+      "id": "show-arthurs-tavern-17520",
+      "label": "UNFILED",
       "night": "Thursday, December 10",
-      "particulars": [
-        "sets 6:00 PM · 8:00 PM"
-      ],
+      "particulars": [],
       "starts": "2026-12-10T18:00:00-05:00",
-      "tickets": "https://tickets.smokejazz.com/shows/13818/2026-12-10",
-      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Melissa Aldana Quintet feat. Walter Smith III, Glenn Zaleski, Matt Brewer & Kendrick Scott",
-      "uid": "2814@nycjazz",
-      "venue": "smoke",
-      "verdict": "jazz"
+      "tickets": "https://arthurstavern.nyc/events/private-event-arthurs/?id=9386&date=2026-12-10&begin=21:00:00&endtime=01:00:00",
+      "title": "Closed For a Private Event.",
+      "uid": "17520@nycjazz",
+      "venue": "arthurs-tavern",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -915,23 +840,6 @@
       "acts": [],
       "date": "2026-12-10",
       "doors": "7:00 PM",
-      "ends": "2026-12-10T20:30:00-05:00",
-      "genres": [],
-      "id": "show-arthurs-tavern-3467",
-      "label": "UNFILED",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://arthurstavern.nyc/events/jacob-khalil/?id=9443&date=2026-12-10&begin=22:00:00&endtime=00:30:00",
-      "title": "Jacob Khalil",
-      "uid": "3467@nycjazz",
-      "venue": "arthurs-tavern",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
       "ends": "2026-12-10T22:30:00-05:00",
       "genres": [],
       "id": "show-terraza-7-3585",
@@ -1234,6 +1142,96 @@
       "title": "CHRISTIAN McBRIDE & INSIDE STRAIGHT",
       "uid": "2831@nycjazz",
       "venue": "village-vanguard",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Melissa Aldana",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "saxophone",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Walter Smith III",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Glenn Zaleski",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Matt Brewer",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz",
+            "post-bop",
+            "soul"
+          ],
+          "headliner": true,
+          "name": "Kendrick Scott",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-10",
+      "doors": "8:00 PM",
+      "ends": "2026-12-10T21:30:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "soul",
+        "bass",
+        "double-bass",
+        "drums",
+        "piano",
+        "saxophone",
+        "tenor-sax"
+      ],
+      "id": "show-smoke-2814",
+      "label": "JAZZ",
+      "night": "Thursday, December 10",
+      "particulars": [],
+      "starts": "2026-12-10T20:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13818/2026-12-10",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Melissa Aldana Quintet feat. Walter Smith III, Glenn Zaleski, Matt Brewer & Kendrick Scott",
+      "uid": "2814@nycjazz",
+      "venue": "smoke",
       "verdict": "jazz"
     },
     {
@@ -1662,24 +1660,23 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "piano",
-            "jazz"
+            "piano"
           ],
           "headliner": false,
-          "name": "Mathis Picard",
-          "note": "Looked up and matched to this player",
+          "name": "William Hill III",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "unfiled",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Philip Norris",
-          "note": "Looked up and matched to this player",
+          "name": "Charlie Lincoln",
+          "note": "Not classified yet",
           "time": null
         },
         {
@@ -3602,7 +3599,7 @@
       ],
       "date": "2026-12-12",
       "doors": "6:00 PM",
-      "ends": "2026-12-12T19:30:00-05:00",
+      "ends": "2026-12-12T21:30:00-05:00",
       "genres": [
         "jazz",
         "post-bop",
@@ -3617,7 +3614,9 @@
       "id": "show-smoke-7869",
       "label": "JAZZ",
       "night": "Saturday, December 12",
-      "particulars": [],
+      "particulars": [
+        "sets 6:00 PM · 8:00 PM"
+      ],
       "starts": "2026-12-12T18:00:00-05:00",
       "tickets": "https://tickets.smokejazz.com/shows/13818/2026-12-12",
       "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Melissa Aldana Quintet feat. Walter Smith III, Glenn Zaleski, Matt Brewer & Kendrick Scott",
@@ -5073,6 +5072,52 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Samuel Lerner",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tony Golden",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Fukushi Tainaka",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-13",
+      "doors": "6:30 PM",
+      "ends": "2026-12-13T20:00:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-ornithology-17549",
+      "label": "UNFILED",
+      "night": "Sunday, December 13",
+      "particulars": [],
+      "starts": "2026-12-13T18:30:00-05:00",
+      "tickets": null,
+      "title": "Samuel Lerner Trio",
+      "uid": "17549@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "trumpet",
@@ -6083,6 +6128,68 @@
       "title": "Vince Giordano and the Nighthawks",
       "uid": "170@nycjazz",
       "venue": "birdland",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "David Sirkis",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Kevin Sun",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "experimental",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Yvonne Rogers",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dan Montgomery",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-15",
+      "doors": "6:30 PM",
+      "ends": "2026-12-15T20:00:00-05:00",
+      "genres": [
+        "experimental",
+        "jazz",
+        "piano",
+        "tenor-sax"
+      ],
+      "id": "show-ornithology-17551",
+      "label": "JAZZ",
+      "night": "Tuesday, December 15",
+      "particulars": [],
+      "starts": "2026-12-15T18:30:00-05:00",
+      "tickets": null,
+      "title": "David Sirkis Quartet",
+      "uid": "17551@nycjazz",
+      "venue": "ornithology",
       "verdict": "jazz"
     },
     {
@@ -8918,6 +9025,79 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Andrew Wagner",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Alex De Lazzari",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Jordan Williams",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "guitar",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Lonnie Plaxico",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Willie Bowman",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-18",
+      "doors": "9:30 PM",
+      "ends": "2026-12-18T23:00:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "double-bass",
+        "guitar",
+        "piano"
+      ],
+      "id": "show-ornithology-17553",
+      "label": "JAZZ",
+      "night": "Friday, December 18",
+      "particulars": [],
+      "starts": "2026-12-18T21:30:00-05:00",
+      "tickets": null,
+      "title": "Andrew Wagner Quintet",
+      "uid": "17553@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "piano",
@@ -9007,6 +9187,25 @@
     {
       "acts": [],
       "date": "2026-12-18",
+      "doors": "11:00 PM",
+      "ends": "2026-12-19T00:30:00-05:00",
+      "genres": [],
+      "id": "show-pocket-17785",
+      "label": "UNFILED",
+      "night": "Friday, December 18",
+      "particulars": [
+        "$20"
+      ],
+      "starts": "2026-12-18T23:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/vgm-kingdom-hearts-christmas/",
+      "title": "VGM: Kingdom Hearts Christmas",
+      "uid": "17785@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-18",
       "doors": "11:30 PM",
       "ends": "2026-12-19T01:00:00-05:00",
       "genres": [],
@@ -9056,7 +9255,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-19T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3021@nycjazz",
       "venue": "blue-note",
@@ -9066,19 +9265,18 @@
       "acts": [],
       "date": "2026-12-19",
       "doors": "2:00 PM",
-      "ends": "2026-12-19T21:00:00-05:00",
+      "ends": "2026-12-19T15:30:00-05:00",
       "genres": [],
-      "id": "show-lincoln-center-3423",
+      "id": "show-lincoln-center-17454",
       "label": "UNFILED",
       "night": "Saturday, December 19",
       "particulars": [
-        "sets 2:00 PM · 7:30 PM",
         "Rose Theater"
       ],
       "starts": "2026-12-19T14:00:00-05:00",
-      "tickets": "https://ticketing.jazz.org/20667/20677",
-      "title": "Big Band Holidays The Jazz at Lincoln Center Orchestra with vocalists Catherine Russell and Georgia Heers",
-      "uid": "3423@nycjazz",
+      "tickets": "https://jazz.org/concert/big-band-holidays-the-jazz-at-lincoln-center-orchestra-with-vocalists-catherine-russell-and-georgia-heers/",
+      "title": "Big Band Holidays The Jazz at Lincoln Center Orchestra",
+      "uid": "17454@nycjazz",
       "venue": "lincoln-center",
       "verdict": "unknown"
     },
@@ -9502,6 +9700,25 @@
       "title": "Wayne Tucker Quintet",
       "uid": "3442@nycjazz",
       "venue": "cellar-dog",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-19",
+      "doors": "7:30 PM",
+      "ends": "2026-12-19T21:00:00-05:00",
+      "genres": [],
+      "id": "show-lincoln-center-3423",
+      "label": "UNFILED",
+      "night": "Saturday, December 19",
+      "particulars": [
+        "Rose Theater"
+      ],
+      "starts": "2026-12-19T19:30:00-05:00",
+      "tickets": "https://ticketing.jazz.org/20667/20678",
+      "title": "Big Band Holidays The Jazz at Lincoln Center Orchestra with vocalists Catherine Russell and Georgia Heers",
+      "uid": "3423@nycjazz",
+      "venue": "lincoln-center",
       "verdict": "unknown"
     },
     {
@@ -9941,7 +10158,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-20T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3022@nycjazz",
       "venue": "blue-note",
@@ -10498,7 +10715,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-21T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3023@nycjazz",
       "venue": "blue-note",
@@ -10777,6 +10994,35 @@
       "uid": "200@nycjazz",
       "venue": "birdland",
       "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "A Steel Pan Christmas with Garvin Blake",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-21",
+      "doors": "8:00 PM",
+      "ends": "2026-12-21T23:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-17589",
+      "label": "UNFILED",
+      "night": "Monday, December 21",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "starts": "2026-12-21T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-lrwsl",
+      "title": "A Steel Pan Christmas with Garvin Blake",
+      "uid": "17589@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -11089,7 +11335,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-22T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3024@nycjazz",
       "venue": "blue-note",
@@ -11699,7 +11945,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-23T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3025@nycjazz",
       "venue": "blue-note",
@@ -12268,7 +12514,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-24T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3026@nycjazz",
       "venue": "blue-note",
@@ -12533,7 +12779,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-25T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3027@nycjazz",
       "venue": "blue-note",
@@ -12903,7 +13149,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-26T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3028@nycjazz",
       "venue": "blue-note",
@@ -13364,7 +13610,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-27T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3029@nycjazz",
       "venue": "blue-note",
@@ -13752,7 +13998,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-28T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3030@nycjazz",
       "venue": "blue-note",
@@ -14319,7 +14565,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-29T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3031@nycjazz",
       "venue": "blue-note",
@@ -14732,7 +14978,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-30T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3032@nycjazz",
       "venue": "blue-note",
@@ -15152,7 +15398,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-31T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3033@nycjazz",
       "venue": "blue-note",
@@ -15511,7 +15757,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-01T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3034@nycjazz",
       "venue": "blue-note",
@@ -16150,7 +16396,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-03T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3035@nycjazz",
       "venue": "blue-note",
@@ -17026,6 +17272,25 @@
       "uid": "3072@nycjazz",
       "venue": "birdland",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-06",
+      "doors": "7:00 PM",
+      "ends": "2027-01-06T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-17422",
+      "label": "UNFILED",
+      "night": "Wednesday, January 6",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "starts": "2027-01-06T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/david-zheng-13/?selected_date=2027-01-06",
+      "title": "David Zheng Band",
+      "uid": "17422@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -18088,7 +18353,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-10T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-80/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3042@nycjazz",
       "venue": "blue-note",
@@ -18146,6 +18411,42 @@
       "uid": "3093@nycjazz",
       "venue": "birdland",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Roberta Piket",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-10",
+      "doors": "6:30 PM",
+      "ends": "2027-01-10T21:30:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
+      "id": "show-django-17420",
+      "label": "JAZZ",
+      "night": "Sunday, January 10",
+      "particulars": [
+        "sets 6:30 PM · 8:00 PM"
+      ],
+      "starts": "2027-01-10T18:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/roberta-piket-10/?selected_date=2027-01-10",
+      "title": "Roberta Piket Quartet",
+      "uid": "17420@nycjazz",
+      "venue": "django",
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -18224,6 +18525,25 @@
       "title": "The Birdland Latin Jazz Orchestra",
       "uid": "3095@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-10",
+      "doors": "9:30 PM",
+      "ends": "2027-01-11T00:30:00-05:00",
+      "genres": [],
+      "id": "show-django-17441",
+      "label": "UNFILED",
+      "night": "Sunday, January 10",
+      "particulars": [
+        "sets 9:30 PM · 11:00 PM"
+      ],
+      "starts": "2027-01-10T21:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/conrad-korsch-18/?selected_date=2027-01-10",
+      "title": "Conrad Korsch Trio",
+      "uid": "17441@nycjazz",
+      "venue": "django",
       "verdict": "unknown"
     },
     {
@@ -19194,6 +19514,25 @@
       "verdict": "unknown"
     },
     {
+      "acts": [],
+      "date": "2027-01-14",
+      "doors": "6:00 PM",
+      "ends": "2027-01-14T19:30:00-05:00",
+      "genres": [],
+      "id": "show-pocket-17758",
+      "label": "UNFILED",
+      "night": "Thursday, January 14",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-14T18:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/six-great-acts-gail-boyd-artist-showcase/",
+      "title": "Six Great Acts: Gail Boyd Artist Showcase",
+      "uid": "17758@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -20144,7 +20483,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-17T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-81/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3046@nycjazz",
       "venue": "blue-note",
@@ -20423,6 +20762,25 @@
       "title": "Mingus Big Band",
       "uid": "3399@nycjazz",
       "venue": "pocket",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-18",
+      "doors": "7:00 PM",
+      "ends": "2027-01-18T20:30:00-05:00",
+      "genres": [],
+      "id": "show-birdland-17035",
+      "label": "UNFILED",
+      "night": "Monday, January 18",
+      "particulars": [
+        "Birdland Jazz Club"
+      ],
+      "starts": "2027-01-18T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/rene-marie-experiment-in-truth-jump-in-the-line-a-musical-celebration-of-harry-belafonte/",
+      "title": "René Marie & Experiment in Truth “Jump In The Line!” A Musical Celebration of Harry Belafonté",
+      "uid": "17035@nycjazz",
+      "venue": "birdland",
       "verdict": "unknown"
     },
     {
@@ -22447,7 +22805,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-24T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-82/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "4651@nycjazz",
       "venue": "blue-note",
@@ -24554,7 +24912,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-31T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-83/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "14499@nycjazz",
       "venue": "blue-note",
@@ -25149,6 +25507,65 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Marcos Varela",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Nathan Eklund",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Paul Bollenback",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Adam Arruda",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-02",
+      "doors": "9:00 PM",
+      "ends": "2027-02-02T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "drums",
+        "guitar"
+      ],
+      "id": "show-ornithology-17541",
+      "label": "JAZZ",
+      "night": "Tuesday, February 2",
+      "particulars": [],
+      "starts": "2027-02-02T21:00:00-05:00",
+      "tickets": null,
+      "title": "Marcos Varela Quartet",
+      "uid": "17541@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2027-02-03",
       "doors": "5:30 PM",
@@ -25676,6 +26093,26 @@
       "acts": [],
       "date": "2027-02-05",
       "doors": "8:00 PM",
+      "ends": "2027-02-06T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17161",
+      "label": "UNFILED",
+      "night": "Friday, February 5",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-05T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "17161@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-05",
+      "doors": "8:00 PM",
       "ends": "2027-02-05T23:30:00-05:00",
       "genres": [],
       "id": "show-village-vanguard-2881",
@@ -25862,6 +26299,26 @@
       "acts": [],
       "date": "2027-02-06",
       "doors": "8:00 PM",
+      "ends": "2027-02-07T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17137",
+      "label": "UNFILED",
+      "night": "Saturday, February 6",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-06T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "17137@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-06",
+      "doors": "8:00 PM",
       "ends": "2027-02-06T23:30:00-05:00",
       "genres": [],
       "id": "show-village-vanguard-2882",
@@ -25986,6 +26443,25 @@
     {
       "acts": [],
       "date": "2027-02-07",
+      "doors": "1:30 PM",
+      "ends": "2027-02-07T15:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17099",
+      "label": "UNFILED",
+      "night": "Sunday, February 7",
+      "particulars": [
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-07T13:30:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "title": "The World Famous Harlem Gospel Choir",
+      "uid": "17099@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-07",
       "doors": "5:30 PM",
       "ends": "2027-02-07T19:00:00-05:00",
       "genres": [],
@@ -26020,6 +26496,26 @@
       "title": "The Lovestruck Balladeers",
       "uid": "14582@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-07",
+      "doors": "8:00 PM",
+      "ends": "2027-02-08T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17160",
+      "label": "UNFILED",
+      "night": "Sunday, February 7",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-07T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "17160@nycjazz",
+      "venue": "blue-note",
       "verdict": "unknown"
     },
     {
@@ -26086,6 +26582,45 @@
         {
           "filing": "strong",
           "genres": [
+            "drums",
+            "fusion",
+            "jazz",
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Ben Perowsky",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-08",
+      "doors": "8:00 PM",
+      "ends": "2027-02-09T00:00:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "pop",
+        "drums"
+      ],
+      "id": "show-blue-note-17147",
+      "label": "JAZZ",
+      "night": "Monday, February 8",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-08T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/darryl-jenifer-the-dub-explorers-featuring-john-medeski-ben-perowsky-karma-chogyi-marco-special-guests/",
+      "title": "Darryl Jenifer & The Dub Explorers featuring John Medeski, Ben Perowsky, Karma Chogyi Marco & Special Guests",
+      "uid": "17147@nycjazz",
+      "venue": "blue-note",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "piano",
             "afro-cuban",
             "latin-jazz"
@@ -26141,6 +26676,26 @@
       "acts": [],
       "date": "2027-02-09",
       "doors": "8:00 PM",
+      "ends": "2027-02-10T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17139",
+      "label": "UNFILED",
+      "night": "Tuesday, February 9",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-09T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/mohini-dey-9/",
+      "title": "Mohini Dey",
+      "uid": "17139@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-09",
+      "doors": "8:00 PM",
       "ends": "2027-02-09T23:30:00-05:00",
       "genres": [],
       "id": "show-village-vanguard-2884",
@@ -26154,6 +26709,26 @@
       "title": "Wycliffe Gordon & his International All Stars",
       "uid": "2884@nycjazz",
       "venue": "village-vanguard",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-10",
+      "doors": "8:00 PM",
+      "ends": "2027-02-11T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17121",
+      "label": "UNFILED",
+      "night": "Wednesday, February 10",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-10T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/mohini-dey-9/",
+      "title": "Mohini Dey",
+      "uid": "17121@nycjazz",
+      "venue": "blue-note",
       "verdict": "unknown"
     },
     {
@@ -26319,6 +26894,26 @@
       "acts": [],
       "date": "2027-02-11",
       "doors": "8:00 PM",
+      "ends": "2027-02-12T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17164",
+      "label": "UNFILED",
+      "night": "Thursday, February 11",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-11T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/mohini-dey-9/",
+      "title": "Mohini Dey",
+      "uid": "17164@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-11",
+      "doors": "8:00 PM",
       "ends": "2027-02-11T23:30:00-05:00",
       "genres": [],
       "id": "show-village-vanguard-2886",
@@ -26378,6 +26973,26 @@
       "uid": "3596@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-12",
+      "doors": "8:00 PM",
+      "ends": "2027-02-13T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17168",
+      "label": "UNFILED",
+      "night": "Friday, February 12",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-12T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "17168@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -26613,6 +27228,46 @@
     {
       "acts": [],
       "date": "2027-02-13",
+      "doors": "12:30 PM",
+      "ends": "2027-02-13T16:30:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17132",
+      "label": "UNFILED",
+      "night": "Saturday, February 13",
+      "particulars": [
+        "sets 12:30 PM · 3:00 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-13T12:30:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/john-violinist-live/",
+      "title": "John Violinist Live!",
+      "uid": "17132@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-13",
+      "doors": "8:00 PM",
+      "ends": "2027-02-14T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17144",
+      "label": "UNFILED",
+      "night": "Saturday, February 13",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-13T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "17144@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-13",
       "doors": "8:00 PM",
       "ends": "2027-02-13T23:30:00-05:00",
       "genres": [],
@@ -26697,6 +27352,25 @@
     {
       "acts": [],
       "date": "2027-02-14",
+      "doors": "1:30 PM",
+      "ends": "2027-02-14T15:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17110",
+      "label": "UNFILED",
+      "night": "Sunday, February 14",
+      "particulars": [
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-14T13:30:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-valentines-day-brunch/",
+      "title": "The World Famous Harlem Gospel Choir: Valentines Day Brunch",
+      "uid": "17110@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-14",
       "doors": "3:00 PM",
       "ends": "2027-02-14T16:30:00-05:00",
       "genres": [],
@@ -26709,6 +27383,26 @@
       "title": "Ari's Sunday Salon: Cello-Piano Recital in G minor with Andrew Briggs",
       "uid": "3560@nycjazz",
       "venue": "soapbox",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-14",
+      "doors": "8:00 PM",
+      "ends": "2027-02-15T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-17159",
+      "label": "UNFILED",
+      "night": "Sunday, February 14",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-14T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "17159@nycjazz",
+      "venue": "blue-note",
       "verdict": "unknown"
     },
     {
@@ -26860,6 +27554,26 @@
       "verdict": "jazz"
     },
     {
+      "acts": [],
+      "date": "2027-02-17",
+      "doors": "7:00 PM",
+      "ends": "2027-02-17T22:30:00-05:00",
+      "genres": [],
+      "id": "show-pocket-17801",
+      "label": "UNFILED",
+      "night": "Wednesday, February 17",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$35"
+      ],
+      "starts": "2027-02-17T19:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/dave-douglas/",
+      "title": "Dave Douglas",
+      "uid": "17801@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -26932,6 +27646,26 @@
       "uid": "3599@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-18",
+      "doors": "7:00 PM",
+      "ends": "2027-02-18T22:30:00-05:00",
+      "genres": [],
+      "id": "show-pocket-17800",
+      "label": "UNFILED",
+      "night": "Thursday, February 18",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$35"
+      ],
+      "starts": "2027-02-18T19:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/dave-douglas/",
+      "title": "Dave Douglas",
+      "uid": "17800@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -28374,15 +29108,15 @@
       "ahead": "57 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -28390,7 +29124,7 @@
       "ahead": "13 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -28398,7 +29132,7 @@
       "ahead": "46 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -28406,23 +29140,23 @@
       "ahead": "18 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
     {
-      "ahead": "150 shows ahead",
+      "ahead": "151 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
     {
-      "ahead": "68 shows ahead",
+      "ahead": "81 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -28430,7 +29164,7 @@
       "ahead": "25 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -28438,7 +29172,7 @@
       "ahead": "29 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -28446,7 +29180,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -28454,7 +29188,7 @@
       "ahead": "9 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -28462,15 +29196,15 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
     {
-      "ahead": "8 shows ahead",
+      "ahead": "9 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -28478,7 +29212,7 @@
       "ahead": "4 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -28491,10 +29225,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "15 shows ahead",
+      "ahead": "19 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -28502,7 +29236,7 @@
       "ahead": "18 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -28510,7 +29244,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -28518,7 +29252,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -28526,7 +29260,7 @@
       "ahead": "3 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -28534,7 +29268,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -28542,15 +29276,15 @@
       "ahead": "17 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "46 shows ahead",
+      "ahead": "49 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -28558,7 +29292,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -28566,15 +29300,15 @@
       "ahead": "27 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
     {
-      "ahead": "52 shows ahead",
+      "ahead": "56 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -28582,7 +29316,7 @@
       "ahead": "36 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -28590,7 +29324,7 @@
       "ahead": "79 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -28598,7 +29332,7 @@
       "ahead": "4 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -28606,7 +29340,7 @@
       "ahead": "42 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 10, 1:00 PM",
+      "read": "read Dec 10, 7:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
