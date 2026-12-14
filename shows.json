@@ -653,7 +653,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "2998@nycjazz",
       "venue": "blue-note",
@@ -1885,7 +1885,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-15T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "2999@nycjazz",
       "venue": "blue-note",
@@ -2644,7 +2644,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-16T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3000@nycjazz",
       "venue": "blue-note",
@@ -3454,7 +3454,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-17T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3001@nycjazz",
       "venue": "blue-note",
@@ -4148,6 +4148,83 @@
         {
           "filing": "strong",
           "genres": [
+            "clarinet",
+            "saxophone",
+            "tenor-sax",
+            "free-jazz",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Ravi Coltrane",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jonathan Finlayson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Gadi Lehavi",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Elé Howell",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-18",
+      "doors": "6:00 PM",
+      "ends": "2026-12-18T21:30:00-05:00",
+      "genres": [
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "clarinet",
+        "drums",
+        "piano",
+        "saxophone",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smoke-24621",
+      "label": "JAZZ",
+      "night": "Friday, December 18",
+      "particulars": [
+        "sets 6:00 PM · 8:00 PM"
+      ],
+      "starts": "2026-12-18T18:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13819/2026-12-18",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Ravi Coltrane Quartet",
+      "uid": "24621@nycjazz",
+      "venue": "smoke",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "vocals",
             "jazz"
           ],
@@ -4265,7 +4342,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-18T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3002@nycjazz",
       "venue": "blue-note",
@@ -5070,7 +5147,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-19T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3021@nycjazz",
       "venue": "blue-note",
@@ -5373,7 +5450,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-19T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3003@nycjazz",
       "venue": "blue-note",
@@ -5586,6 +5663,25 @@
       "verdict": "jazz"
     },
     {
+      "acts": [],
+      "date": "2026-12-19",
+      "doors": "8:00 PM",
+      "ends": "2026-12-19T23:00:00-05:00",
+      "genres": [],
+      "id": "show-sistas-place-25153",
+      "label": "UNFILED",
+      "night": "Saturday, December 19",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM"
+      ],
+      "starts": "2026-12-19T20:00:00-05:00",
+      "tickets": "https://sistasplace.org/camille-gainer-jones-band/",
+      "title": "Camille Gainer Jones Band",
+      "uid": "25153@nycjazz",
+      "venue": "sistas-place",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -5736,25 +5832,6 @@
       "title": "Neta Raanan w/Robert Mac Vega, Noam Borns, Maliq Wynn",
       "uid": "3551@nycjazz",
       "venue": "bar-bayeux",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-19",
-      "doors": "8:00 PM",
-      "ends": "2026-12-19T23:00:00-05:00",
-      "genres": [],
-      "id": "show-sistas-place-1157",
-      "label": "UNFILED",
-      "night": "Saturday, December 19",
-      "particulars": [
-        "sets 8:00 PM · 9:30 PM"
-      ],
-      "starts": "2026-12-19T20:00:00-05:00",
-      "tickets": "https://sistasplace.org/",
-      "title": "Saturday Night Jazz",
-      "uid": "1157@nycjazz",
-      "venue": "sistas-place",
       "verdict": "unknown"
     },
     {
@@ -5969,7 +6046,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-20T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3022@nycjazz",
       "venue": "blue-note",
@@ -6025,7 +6102,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-20T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3004@nycjazz",
       "venue": "blue-note",
@@ -6526,7 +6603,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-21T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3023@nycjazz",
       "venue": "blue-note",
@@ -6619,7 +6696,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-21T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3005@nycjazz",
       "venue": "blue-note",
@@ -7146,7 +7223,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-22T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3024@nycjazz",
       "venue": "blue-note",
@@ -7259,7 +7336,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-22T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3006@nycjazz",
       "venue": "blue-note",
@@ -7802,7 +7879,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-23T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3025@nycjazz",
       "venue": "blue-note",
@@ -7897,7 +7974,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-23T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3007@nycjazz",
       "venue": "blue-note",
@@ -8371,7 +8448,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-24T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3026@nycjazz",
       "venue": "blue-note",
@@ -8428,7 +8505,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-24T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3008@nycjazz",
       "venue": "blue-note",
@@ -8649,7 +8726,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-25T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3027@nycjazz",
       "venue": "blue-note",
@@ -8742,7 +8819,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-25T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3009@nycjazz",
       "venue": "blue-note",
@@ -9019,7 +9096,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-26T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3028@nycjazz",
       "venue": "blue-note",
@@ -9241,7 +9318,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-26T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3010@nycjazz",
       "venue": "blue-note",
@@ -9539,7 +9616,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-27T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3029@nycjazz",
       "venue": "blue-note",
@@ -9595,7 +9672,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-27T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3011@nycjazz",
       "venue": "blue-note",
@@ -9947,7 +10024,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-28T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3030@nycjazz",
       "venue": "blue-note",
@@ -10107,7 +10184,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-28T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3012@nycjazz",
       "venue": "blue-note",
@@ -10514,7 +10591,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-29T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3031@nycjazz",
       "venue": "blue-note",
@@ -10627,7 +10704,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-29T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3013@nycjazz",
       "venue": "blue-note",
@@ -10927,7 +11004,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-30T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3032@nycjazz",
       "venue": "blue-note",
@@ -11042,7 +11119,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3014@nycjazz",
       "venue": "blue-note",
@@ -11360,7 +11437,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-31T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3033@nycjazz",
       "venue": "blue-note",
@@ -11431,7 +11508,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-31T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3015@nycjazz",
       "venue": "blue-note",
@@ -11769,7 +11846,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-01T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3034@nycjazz",
       "venue": "blue-note",
@@ -11845,7 +11922,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-01T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3016@nycjazz",
       "venue": "blue-note",
@@ -12140,7 +12217,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-02T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3017@nycjazz",
       "venue": "blue-note",
@@ -12408,7 +12485,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-03T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3035@nycjazz",
       "venue": "blue-note",
@@ -12428,7 +12505,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-03T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-63/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
       "title": "Chris Botti",
       "uid": "3018@nycjazz",
       "venue": "blue-note",
@@ -14523,7 +14600,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-10T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3042@nycjazz",
       "venue": "blue-note",
@@ -16988,7 +17065,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-17T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3046@nycjazz",
       "venue": "blue-note",
@@ -19705,7 +19782,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-24T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "4651@nycjazz",
       "venue": "blue-note",
@@ -21944,7 +22021,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-31T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "14499@nycjazz",
       "venue": "blue-note",
@@ -23488,7 +23565,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-02-07T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-64/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-65/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "17099@nycjazz",
       "venue": "blue-note",
@@ -23955,6 +24032,46 @@
       "uid": "3595@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-11",
+      "doors": "5:30 PM",
+      "ends": "2027-02-11T22:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-24635",
+      "label": "UNFILED",
+      "night": "Thursday, February 11",
+      "particulars": [
+        "sets 5:30 PM · 8:30 PM",
+        "Birdland Theater"
+      ],
+      "starts": "2027-02-11T17:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/the-high-society-new-orleans-jazz-band-27/",
+      "title": "The High Society New Orleans Jazz Band",
+      "uid": "24635@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-11",
+      "doors": "7:00 PM",
+      "ends": "2027-02-11T23:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-24644",
+      "label": "UNFILED",
+      "night": "Thursday, February 11",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Jazz Club"
+      ],
+      "starts": "2027-02-11T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/catherine-russell-5/",
+      "title": "Catherine Russell",
+      "uid": "24644@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -26481,7 +26598,7 @@
       "ahead": "45 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -26489,7 +26606,7 @@
       "ahead": "10 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -26497,7 +26614,7 @@
       "ahead": "9 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -26505,7 +26622,7 @@
       "ahead": "38 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -26513,15 +26630,15 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
     {
-      "ahead": "149 shows ahead",
+      "ahead": "151 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -26529,7 +26646,7 @@
       "ahead": "76 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -26537,7 +26654,7 @@
       "ahead": "19 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -26545,7 +26662,7 @@
       "ahead": "22 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -26553,7 +26670,7 @@
       "ahead": "5 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -26561,7 +26678,7 @@
       "ahead": "8 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -26569,7 +26686,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -26577,7 +26694,7 @@
       "ahead": "7 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -26585,7 +26702,7 @@
       "ahead": "4 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -26601,7 +26718,7 @@
       "ahead": "19 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -26609,7 +26726,7 @@
       "ahead": "15 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -26617,7 +26734,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -26625,15 +26742,15 @@
       "ahead": "9 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
     {
-      "ahead": "2 shows ahead",
+      "ahead": "3 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -26641,7 +26758,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -26649,7 +26766,7 @@
       "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -26657,7 +26774,7 @@
       "ahead": "51 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -26665,7 +26782,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -26673,7 +26790,7 @@
       "ahead": "29 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -26681,7 +26798,7 @@
       "ahead": "52 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -26689,7 +26806,7 @@
       "ahead": "33 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -26697,7 +26814,7 @@
       "ahead": "75 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -26705,7 +26822,7 @@
       "ahead": "2 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -26713,7 +26830,7 @@
       "ahead": "49 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 13, 7:00 PM",
+      "read": "read Dec 14, 1:00 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
