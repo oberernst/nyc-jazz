@@ -180,6 +180,10 @@
     },
     {
       "family": "instrument",
+      "slug": "accordion"
+    },
+    {
+      "family": "instrument",
       "slug": "alto-sax"
     },
     {
@@ -241,6 +245,10 @@
     {
       "family": "instrument",
       "slug": "mandolin"
+    },
+    {
+      "family": "instrument",
+      "slug": "organ"
     },
     {
       "family": "instrument",
@@ -3333,16 +3341,6 @@
         {
           "filing": "weak",
           "genres": [
-            "guitar"
-          ],
-          "headliner": false,
-          "name": "Emmanuel Michael",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
             "bass",
             "jazz"
           ],
@@ -3362,7 +3360,6 @@
         "post-bop",
         "bass",
         "drums",
-        "guitar",
         "saxophone"
       ],
       "id": "show-jazz-gallery-279",
@@ -3608,7 +3605,7 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
-          "name": "Justin Henery",
+          "name": "Justin Henry",
           "note": "Not classified yet",
           "time": null
         },
@@ -3651,7 +3648,7 @@
         "rock",
         "guitar"
       ],
-      "id": "show-bar-bayeux-3546",
+      "id": "show-bar-bayeux-26649",
       "label": "UNFILED",
       "night": "Wednesday, December 16",
       "particulars": [
@@ -3660,8 +3657,8 @@
       ],
       "starts": "2026-12-16T20:00:00-05:00",
       "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2",
-      "title": "Victor Solano Sextet w/Jonathan Paik, Justin Henery, Steve Williams, Alfredo Colon, Carter Ysutake:",
-      "uid": "3546@nycjazz",
+      "title": "Victor Solano Sextet w/Jonathan Paik, Justin Henry, Steve Williams, Alfredo Colon, Carter Ysutake:",
+      "uid": "26649@nycjazz",
       "venue": "bar-bayeux",
       "verdict": "unknown"
     },
@@ -3700,6 +3697,56 @@
       "uid": "3128@nycjazz",
       "venue": "birdland",
       "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Hillai Govreen",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tamir Lifshitz",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Gabriel Balado",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Finn Wiest",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-16",
+      "doors": "9:00 PM",
+      "ends": "2026-12-16T22:30:00-05:00",
+      "genres": [],
+      "id": "show-ornithology-26638",
+      "label": "UNFILED",
+      "night": "Wednesday, December 16",
+      "particulars": [],
+      "starts": "2026-12-16T21:00:00-05:00",
+      "tickets": null,
+      "title": "Hillai Govreen Quartet",
+      "uid": "26638@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -4145,16 +4192,6 @@
         {
           "filing": "weak",
           "genres": [
-            "guitar"
-          ],
-          "headliner": false,
-          "name": "Emmanuel Michael",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
             "bass",
             "jazz"
           ],
@@ -4174,7 +4211,6 @@
         "post-bop",
         "bass",
         "drums",
-        "guitar",
         "saxophone"
       ],
       "id": "show-jazz-gallery-280",
@@ -4365,7 +4401,7 @@
       "doors": "8:00 PM",
       "ends": "2026-12-17T21:30:00-05:00",
       "genres": [],
-      "id": "show-roulette-2788",
+      "id": "show-roulette-26944",
       "label": "UNFILED",
       "night": "Thursday, December 17",
       "particulars": [
@@ -4373,8 +4409,8 @@
       ],
       "starts": "2026-12-17T20:00:00-05:00",
       "tickets": "https://roulette.org/event/ka-baird-chris-ryan-williams-leila-bordreuil-luke-stewart/",
-      "title": "Ka Baird & Chris Ryan Williams “Enthalpy” Record Release // Leila Bordreuil & Luke Stewart",
-      "uid": "2788@nycjazz",
+      "title": "Ka Baird & Chris Ryan Williams Enthalpy Record Release // Leila Bordreuil & Luke Stewart",
+      "uid": "26944@nycjazz",
       "venue": "roulette",
       "verdict": "unknown"
     },
@@ -4914,16 +4950,6 @@
         {
           "filing": "weak",
           "genres": [
-            "guitar"
-          ],
-          "headliner": false,
-          "name": "Emmanuel Michael",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
             "bass",
             "jazz"
           ],
@@ -4943,7 +4969,6 @@
         "post-bop",
         "bass",
         "drums",
-        "guitar",
         "saxophone"
       ],
       "id": "show-jazz-gallery-281",
@@ -6023,16 +6048,6 @@
         {
           "filing": "weak",
           "genres": [
-            "guitar"
-          ],
-          "headliner": false,
-          "name": "Emmanuel Michael",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
             "bass",
             "jazz"
           ],
@@ -6052,7 +6067,6 @@
         "post-bop",
         "bass",
         "drums",
-        "guitar",
         "saxophone"
       ],
       "id": "show-jazz-gallery-282",
@@ -9970,6 +9984,60 @@
       "verdict": "jazz"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Marta Sanchez",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alto-sax",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Alex LoRe",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Marta Sanchez/Alex LoRe Quartet",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-26",
+      "doors": "8:00 PM",
+      "ends": "2026-12-26T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "alto-sax",
+        "piano"
+      ],
+      "id": "show-bar-bayeux-26658",
+      "label": "JAZZ",
+      "night": "Saturday, December 26",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "starts": "2026-12-26T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/f4pnrttfkdgyck9-ckf4t-ca2m4-r8kw9-mmeyj-rh83n-s8pct-5elej-lg2mr-h5f5l-sx3ym-kgfce-6s2k5-j5yd7-jk4s5-dz5e4-jpc8l",
+      "title": "Marta Sanchez/Alex LoRe Quartet",
+      "uid": "26658@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2026-12-26",
       "doors": "8:00 PM",
@@ -11433,6 +11501,48 @@
       "verdict": "jazz"
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "pm Jam Session. House Band Set",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tamir Shmerling",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Diego Voglino",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "8:00 PM",
+      "ends": "2026-12-29T21:30:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-26659",
+      "label": "UNFILED",
+      "night": "Tuesday, December 29",
+      "particulars": [],
+      "starts": "2026-12-29T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/w6s9sfgkg9zz8h9-5anp6-xx5f3-hde97-e5dze-pc7dd",
+      "title": "pm Jam Session. House Band Set - Ed Cherry, Tamir Shmerling, Diego Voglino",
+      "uid": "26659@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "unknown"
+    },
+    {
       "acts": [],
       "date": "2026-12-29",
       "doors": "10:15 PM",
@@ -11810,6 +11920,77 @@
       "title": "Chris Potter Quartet",
       "uid": "2848@nycjazz",
       "venue": "village-vanguard",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jerome Sabbagh Quartet",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "avant-garde",
+            "experimental",
+            "free-improv",
+            "fusion",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ben Monder",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Joe Martin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Otis Brown III",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-30",
+      "doors": "8:00 PM",
+      "ends": "2026-12-30T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "experimental",
+        "free-improv",
+        "fusion",
+        "jazz",
+        "bass",
+        "guitar"
+      ],
+      "id": "show-bar-bayeux-26660",
+      "label": "JAZZ",
+      "night": "Wednesday, December 30",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "starts": "2026-12-30T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr",
+      "title": "Jerome Sabbagh Quartet w/Ben Monder, Joe Martin, Otis Brown III",
+      "uid": "26660@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "jazz"
     },
     {
@@ -12258,6 +12439,77 @@
       "uid": "10930@nycjazz",
       "venue": "terraza-7",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NYE Party/Session 10-2am",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "accordion",
+            "organ",
+            "piano",
+            "free-jazz",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Gary Versace",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "double-bass",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Ugonna Okegwo",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Diego Voglino",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2026-12-31T23:30:00-05:00",
+      "genres": [
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "accordion",
+        "double-bass",
+        "organ",
+        "piano"
+      ],
+      "id": "show-bar-bayeux-26661",
+      "label": "JAZZ",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "Free"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-5sxkx",
+      "title": "NYE Party/Session 10-2am w/Gary Versace, Ugonna Okegwo, Diego Voglino",
+      "uid": "26661@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -14066,6 +14318,25 @@
       "title": "The High Society New Orleans Jazz Band",
       "uid": "3077@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-07",
+      "doors": "6:00 PM",
+      "ends": "2027-01-07T19:30:00-05:00",
+      "genres": [],
+      "id": "show-barbes-26835",
+      "label": "UNFILED",
+      "night": "Thursday, January 7",
+      "particulars": [
+        "$22.90"
+      ],
+      "starts": "2027-01-07T18:00:00-05:00",
+      "tickets": "https://www.viewcy.com/event/luz__lucien",
+      "title": "Luz & Lucien",
+      "uid": "26835@nycjazz",
+      "venue": "barbes",
       "verdict": "unknown"
     },
     {
@@ -17323,6 +17594,25 @@
       "verdict": "unknown"
     },
     {
+      "acts": [],
+      "date": "2027-01-16",
+      "doors": "7:30 PM",
+      "ends": "2027-01-16T22:45:00-05:00",
+      "genres": [],
+      "id": "show-django-26467",
+      "label": "UNFILED",
+      "night": "Saturday, January 16",
+      "particulars": [
+        "sets 7:30 PM · 9:15 PM"
+      ],
+      "starts": "2027-01-16T19:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/mark-g-meadows/?selected_date=2027-01-16",
+      "title": "Mark G. Meadows Quintet",
+      "uid": "26467@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -17638,6 +17928,25 @@
     {
       "acts": [],
       "date": "2027-01-17",
+      "doors": "6:30 PM",
+      "ends": "2027-01-17T21:30:00-05:00",
+      "genres": [],
+      "id": "show-django-26473",
+      "label": "UNFILED",
+      "night": "Sunday, January 17",
+      "particulars": [
+        "sets 6:30 PM · 8:00 PM"
+      ],
+      "starts": "2027-01-17T18:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/naama-10/?selected_date=2027-01-17",
+      "title": "Naama Quartet",
+      "uid": "26473@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-17",
       "doors": "7:00 PM",
       "ends": "2027-01-17T23:00:00-05:00",
       "genres": [],
@@ -17793,6 +18102,25 @@
       "verdict": "unknown"
     },
     {
+      "acts": [],
+      "date": "2027-01-17",
+      "doors": "9:30 PM",
+      "ends": "2027-01-18T00:30:00-05:00",
+      "genres": [],
+      "id": "show-django-26465",
+      "label": "UNFILED",
+      "night": "Sunday, January 17",
+      "particulars": [
+        "sets 9:30 PM · 11:00 PM"
+      ],
+      "starts": "2027-01-17T21:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/rale-micic-11/?selected_date=2027-01-17",
+      "title": "Rale Micic Quartet",
+      "uid": "26465@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -17824,6 +18152,25 @@
       "uid": "3133@nycjazz",
       "venue": "birdland",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-18",
+      "doors": "7:00 PM",
+      "ends": "2027-01-18T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-26484",
+      "label": "UNFILED",
+      "night": "Monday, January 18",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "starts": "2027-01-18T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/david-sneider-2/?selected_date=2027-01-18",
+      "title": "David Sneider Quartet",
+      "uid": "26484@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -27114,15 +27461,15 @@
       "ahead": "45 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
     {
-      "ahead": "10 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -27130,15 +27477,15 @@
       "ahead": "9 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
     {
-      "ahead": "38 shows ahead",
+      "ahead": "39 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -27146,7 +27493,7 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -27154,7 +27501,7 @@
       "ahead": "151 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -27162,7 +27509,7 @@
       "ahead": "76 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -27170,7 +27517,7 @@
       "ahead": "19 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -27178,7 +27525,7 @@
       "ahead": "22 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -27186,7 +27533,7 @@
       "ahead": "5 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -27194,7 +27541,7 @@
       "ahead": "8 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -27202,7 +27549,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -27210,7 +27557,7 @@
       "ahead": "7 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -27218,7 +27565,7 @@
       "ahead": "4 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -27231,10 +27578,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "19 shows ahead",
+      "ahead": "20 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -27242,7 +27589,7 @@
       "ahead": "15 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -27250,7 +27597,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -27258,7 +27605,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -27266,7 +27613,7 @@
       "ahead": "3 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -27274,7 +27621,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -27282,15 +27629,15 @@
       "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "51 shows ahead",
+      "ahead": "55 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -27298,7 +27645,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -27306,7 +27653,7 @@
       "ahead": "29 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -27314,7 +27661,7 @@
       "ahead": "52 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -27322,7 +27669,7 @@
       "ahead": "33 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -27330,7 +27677,7 @@
       "ahead": "75 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -27338,7 +27685,7 @@
       "ahead": "2 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -27346,7 +27693,7 @@
       "ahead": "49 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 AM",
+      "read": "read Dec 14, 1:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
