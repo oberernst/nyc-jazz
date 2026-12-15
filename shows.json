@@ -5735,6 +5735,81 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "clarinet",
+            "saxophone",
+            "tenor-sax",
+            "free-jazz",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Ravi Coltrane",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jonathan Finlayson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Gadi Lehavi",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Elé Howell",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-19",
+      "doors": "6:00 PM",
+      "ends": "2026-12-19T19:30:00-05:00",
+      "genres": [
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "clarinet",
+        "drums",
+        "piano",
+        "saxophone",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smoke-27244",
+      "label": "JAZZ",
+      "night": "Saturday, December 19",
+      "particulars": [],
+      "starts": "2026-12-19T18:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13819/2026-12-19",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Ravi Coltrane Quartet",
+      "uid": "27244@nycjazz",
+      "venue": "smoke",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "viola",
@@ -16099,6 +16174,44 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "latin-jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Helio Alves",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-12",
+      "doors": "7:00 PM",
+      "ends": "2027-01-12T22:15:00-05:00",
+      "genres": [
+        "jazz",
+        "latin-jazz",
+        "post-bop",
+        "piano"
+      ],
+      "id": "show-django-27293",
+      "label": "JAZZ",
+      "night": "Tuesday, January 12",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "starts": "2027-01-12T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/helio-alves-33-copy/?selected_date=2027-01-12",
+      "title": "Helio Alves Trio",
+      "uid": "27293@nycjazz",
+      "venue": "django",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2027-01-12",
       "doors": "7:00 PM",
@@ -16527,26 +16640,6 @@
       "uid": "2861@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz"
-    },
-    {
-      "acts": [],
-      "date": "2027-01-13",
-      "doors": "8:00 PM",
-      "ends": "2027-01-14T00:00:00-05:00",
-      "genres": [],
-      "id": "show-blue-note-3044",
-      "label": "UNFILED",
-      "night": "Wednesday, January 13",
-      "particulars": [
-        "sets 8:00 PM · 10:30 PM",
-        "Blue Note Jazz Club"
-      ],
-      "starts": "2027-01-13T20:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/nappy-roots/",
-      "title": "Nappy Roots",
-      "uid": "3044@nycjazz",
-      "venue": "blue-note",
-      "verdict": "unknown"
     },
     {
       "acts": [
@@ -16991,7 +17084,7 @@
       "doors": "8:00 PM",
       "ends": "2027-01-15T00:00:00-05:00",
       "genres": [],
-      "id": "show-blue-note-3045",
+      "id": "show-blue-note-27119",
       "label": "UNFILED",
       "night": "Thursday, January 14",
       "particulars": [
@@ -16999,9 +17092,9 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-14T20:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/nappy-roots/",
-      "title": "Nappy Roots",
-      "uid": "3045@nycjazz",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover-7/",
+      "title": "Savion Glover",
+      "uid": "27119@nycjazz",
       "venue": "blue-note",
       "verdict": "unknown"
     },
@@ -17302,7 +17395,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-15T20:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover-7/",
       "title": "Savion Glover",
       "uid": "23798@nycjazz",
       "venue": "blue-note",
@@ -17707,7 +17800,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-16T20:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover-7/",
       "title": "Savion Glover",
       "uid": "23789@nycjazz",
       "venue": "blue-note",
@@ -18095,7 +18188,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-17T20:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/savion-glover-7/",
       "title": "Savion Glover",
       "uid": "23747@nycjazz",
       "venue": "blue-note",
@@ -18834,6 +18927,25 @@
     },
     {
       "acts": [],
+      "date": "2027-01-19",
+      "doors": "10:15 PM",
+      "ends": "2027-01-20T01:00:00-05:00",
+      "genres": [],
+      "id": "show-django-27294",
+      "label": "UNFILED",
+      "night": "Tuesday, January 19",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "starts": "2027-01-19T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/people-of-earth-30/?selected_date=2027-01-19",
+      "title": "People of Earth",
+      "uid": "27294@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
       "date": "2027-01-20",
       "doors": "1:00 PM",
       "ends": "2027-01-20T14:30:00-05:00",
@@ -18868,6 +18980,25 @@
       "title": "David Ostwald's Louis Armstrong Eternity Band",
       "uid": "3142@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-20",
+      "doors": "7:00 PM",
+      "ends": "2027-01-20T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-27283",
+      "label": "UNFILED",
+      "night": "Wednesday, January 20",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "starts": "2027-01-20T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/abe-fogle-7/?selected_date=2027-01-20",
+      "title": "Abe Fogle and Friends",
+      "uid": "27283@nycjazz",
+      "venue": "django",
       "verdict": "unknown"
     },
     {
@@ -19277,6 +19408,25 @@
       "uid": "3616@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-20",
+      "doors": "10:15 PM",
+      "ends": "2027-01-21T01:00:00-05:00",
+      "genres": [],
+      "id": "show-django-27295",
+      "label": "UNFILED",
+      "night": "Wednesday, January 20",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "starts": "2027-01-20T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/ben-stivers-quartet-15-copy/?selected_date=2027-01-20",
+      "title": "Ben Stivers Organ Quartet",
+      "uid": "27295@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -24095,6 +24245,26 @@
       "acts": [],
       "date": "2027-02-05",
       "doors": "8:00 PM",
+      "ends": "2027-02-06T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-27161",
+      "label": "UNFILED",
+      "night": "Friday, February 5",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-05T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "27161@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-05",
+      "doors": "8:00 PM",
       "ends": "2027-02-05T23:30:00-05:00",
       "genres": [],
       "id": "show-village-vanguard-2881",
@@ -24275,6 +24445,26 @@
       "title": "The Lovestruck Balladeers",
       "uid": "11305@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-06",
+      "doors": "8:00 PM",
+      "ends": "2027-02-07T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-27140",
+      "label": "UNFILED",
+      "night": "Saturday, February 6",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-06T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "27140@nycjazz",
+      "venue": "blue-note",
       "verdict": "unknown"
     },
     {
@@ -24477,6 +24667,26 @@
       "acts": [],
       "date": "2027-02-07",
       "doors": "8:00 PM",
+      "ends": "2027-02-08T00:00:00-05:00",
+      "genres": [],
+      "id": "show-blue-note-27160",
+      "label": "UNFILED",
+      "night": "Sunday, February 7",
+      "particulars": [
+        "sets 8:00 PM · 10:30 PM",
+        "Blue Note Jazz Club"
+      ],
+      "starts": "2027-02-07T20:00:00-05:00",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cautious-clay/",
+      "title": "Cautious Clay",
+      "uid": "27160@nycjazz",
+      "venue": "blue-note",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-07",
+      "doors": "8:00 PM",
       "ends": "2027-02-07T23:30:00-05:00",
       "genres": [],
       "id": "show-village-vanguard-2883",
@@ -24564,45 +24774,6 @@
       "uid": "3407@nycjazz",
       "venue": "pocket",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "drums",
-            "fusion",
-            "jazz",
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Ben Perowsky",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-02-08",
-      "doors": "8:00 PM",
-      "ends": "2027-02-09T00:00:00-05:00",
-      "genres": [
-        "fusion",
-        "jazz",
-        "pop",
-        "drums"
-      ],
-      "id": "show-blue-note-22957",
-      "label": "JAZZ",
-      "night": "Monday, February 8",
-      "particulars": [
-        "sets 8:00 PM · 10:30 PM",
-        "Blue Note Jazz Club"
-      ],
-      "starts": "2027-02-08T20:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/darryl-jenifer-the-dub-explorers-featuring-john-medeski-ben-perowsky-karma-chogyi-marco-special-guests/",
-      "title": "Darryl Jenifer & The Dub Explorers featuring John Medeski, Ben Perowsky, Karma Chogyi Marco & Special Guests",
-      "uid": "22957@nycjazz",
-      "venue": "blue-note",
-      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -27461,7 +27632,7 @@
       "ahead": "45 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -27469,7 +27640,7 @@
       "ahead": "14 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -27477,7 +27648,7 @@
       "ahead": "9 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -27485,7 +27656,7 @@
       "ahead": "39 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -27493,7 +27664,7 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -27501,15 +27672,15 @@
       "ahead": "151 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
     {
-      "ahead": "76 shows ahead",
+      "ahead": "77 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -27517,7 +27688,7 @@
       "ahead": "19 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -27525,7 +27696,7 @@
       "ahead": "22 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -27533,7 +27704,7 @@
       "ahead": "5 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -27541,7 +27712,7 @@
       "ahead": "8 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -27549,7 +27720,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -27557,7 +27728,7 @@
       "ahead": "7 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -27565,7 +27736,7 @@
       "ahead": "4 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -27581,7 +27752,7 @@
       "ahead": "20 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -27589,7 +27760,7 @@
       "ahead": "15 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -27597,7 +27768,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -27605,15 +27776,15 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
     {
-      "ahead": "3 shows ahead",
+      "ahead": "4 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -27621,7 +27792,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -27629,15 +27800,15 @@
       "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "55 shows ahead",
+      "ahead": "59 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -27645,7 +27816,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -27653,7 +27824,7 @@
       "ahead": "29 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -27661,7 +27832,7 @@
       "ahead": "52 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -27669,7 +27840,7 @@
       "ahead": "33 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -27677,7 +27848,7 @@
       "ahead": "75 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -27685,7 +27856,7 @@
       "ahead": "2 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -27693,7 +27864,7 @@
       "ahead": "49 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 1:00 PM",
+      "read": "read Dec 14, 7:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
