@@ -879,7 +879,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-15T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "2999@nycjazz",
       "venue": "blue-note",
@@ -1949,7 +1949,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-16T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3000@nycjazz",
       "venue": "blue-note",
@@ -2798,7 +2798,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-17T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3001@nycjazz",
       "venue": "blue-note",
@@ -3675,7 +3675,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-18T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3002@nycjazz",
       "venue": "blue-note",
@@ -4602,7 +4602,7 @@
       ],
       "date": "2026-12-19",
       "doors": "6:00 PM",
-      "ends": "2026-12-19T19:30:00-05:00",
+      "ends": "2026-12-19T21:30:00-05:00",
       "genres": [
         "free-jazz",
         "jazz",
@@ -4617,7 +4617,9 @@
       "id": "show-smoke-27244",
       "label": "JAZZ",
       "night": "Saturday, December 19",
-      "particulars": [],
+      "particulars": [
+        "sets 6:00 PM · 8:00 PM"
+      ],
       "starts": "2026-12-19T18:00:00-05:00",
       "tickets": "https://tickets.smokejazz.com/shows/13819/2026-12-19",
       "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Ravi Coltrane Quartet",
@@ -4847,7 +4849,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-19T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3003@nycjazz",
       "venue": "blue-note",
@@ -5054,16 +5056,16 @@
       "doors": "8:00 PM",
       "ends": "2026-12-19T23:00:00-05:00",
       "genres": [],
-      "id": "show-sistas-place-25153",
+      "id": "show-sistas-place-28377",
       "label": "UNFILED",
       "night": "Saturday, December 19",
       "particulars": [
         "sets 8:00 PM · 9:30 PM"
       ],
       "starts": "2026-12-19T20:00:00-05:00",
-      "tickets": "https://sistasplace.org/camille-gainer-jones-band/",
-      "title": "Camille Gainer Jones Band",
-      "uid": "25153@nycjazz",
+      "tickets": "https://sistasplace.org/camille-gainer-jones-2/",
+      "title": "Camille Gainer Jones & The Immortals",
+      "uid": "28377@nycjazz",
       "venue": "sistas-place",
       "verdict": "unknown"
     },
@@ -5219,6 +5221,70 @@
       "uid": "3551@nycjazz",
       "venue": "bar-bayeux",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Mara Rosenbloom",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Sean Conly",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "percussion",
+            "experimental",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Satoshi Takeishi",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-19",
+      "doors": "8:00 PM",
+      "ends": "2026-12-19T21:30:00-05:00",
+      "genres": [
+        "experimental",
+        "free-jazz",
+        "jazz",
+        "bass",
+        "drums",
+        "percussion",
+        "piano"
+      ],
+      "id": "show-ibeam-28364",
+      "label": "JAZZ",
+      "night": "Saturday, December 19",
+      "particulars": [
+        "$20"
+      ],
+      "starts": "2026-12-19T20:00:00-05:00",
+      "tickets": "https://www.ibeambrooklyn.com/home/2026/12/19/the-mara-rosenbloom-trio-year-end-concert-amp-celebration",
+      "title": "The Mara Rosenbloom Trio: Year End Concert &amp; Celebration",
+      "uid": "28364@nycjazz",
+      "venue": "ibeam",
+      "verdict": "jazz"
     },
     {
       "acts": [
@@ -5488,7 +5554,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-20T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3004@nycjazz",
       "venue": "blue-note",
@@ -6082,7 +6148,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-21T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3005@nycjazz",
       "venue": "blue-note",
@@ -6722,7 +6788,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-22T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3006@nycjazz",
       "venue": "blue-note",
@@ -7360,7 +7426,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-23T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3007@nycjazz",
       "venue": "blue-note",
@@ -7891,7 +7957,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-24T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3008@nycjazz",
       "venue": "blue-note",
@@ -8205,7 +8271,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-25T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3009@nycjazz",
       "venue": "blue-note",
@@ -8704,7 +8770,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-26T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3010@nycjazz",
       "venue": "blue-note",
@@ -9112,7 +9178,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-27T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3011@nycjazz",
       "venue": "blue-note",
@@ -9624,7 +9690,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-28T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3012@nycjazz",
       "venue": "blue-note",
@@ -10144,7 +10210,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-29T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3013@nycjazz",
       "venue": "blue-note",
@@ -10601,7 +10667,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3014@nycjazz",
       "venue": "blue-note",
@@ -11061,7 +11127,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2026-12-31T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3015@nycjazz",
       "venue": "blue-note",
@@ -11546,7 +11612,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-01T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3016@nycjazz",
       "venue": "blue-note",
@@ -11841,7 +11907,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-02T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3017@nycjazz",
       "venue": "blue-note",
@@ -12129,7 +12195,7 @@
         "Blue Note Jazz Club"
       ],
       "starts": "2027-01-03T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-65/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-67/",
       "title": "Chris Botti",
       "uid": "3018@nycjazz",
       "venue": "blue-note",
@@ -15837,6 +15903,172 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "baritone-sax",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Dave Sewelson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Joe Ruddick",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "double-bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Dave Hofstra",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Charles Downs",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax"
+          ],
+          "headliner": false,
+          "name": "Jeff Pearring",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "free-jazz"
+          ],
+          "headliner": false,
+          "name": "Steve Cohn",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Adam Lane",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Billy Mintz",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Daniel Carter",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Matt Lavelle",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Hill Greene",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Steve Hirsh",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "8:00 PM",
+      "ends": "2027-01-14T23:30:00-05:00",
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "alto-sax",
+        "baritone-sax",
+        "bass",
+        "double-bass",
+        "drums",
+        "piano",
+        "saxophone",
+        "trumpet"
+      ],
+      "id": "show-ibeam-28359",
+      "label": "JAZZ",
+      "night": "Thursday, January 14",
+      "particulars": [
+        "sets 8:00 PM · 9:00 PM · 10:00 PM",
+        "$20"
+      ],
+      "starts": "2027-01-14T20:00:00-05:00",
+      "tickets": "https://www.ibeambrooklyn.com/home/2027/1/14/instrumental-underground",
+      "title": "Instrumental Underground",
+      "uid": "28359@nycjazz",
+      "venue": "ibeam",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "piano",
@@ -18863,6 +19095,57 @@
       "title": "The Abraham Burton Quartet",
       "uid": "19283@nycjazz",
       "venue": "zinc-bar",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Gideon Forbes",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "violin"
+          ],
+          "headliner": true,
+          "name": "Ayman Asfour",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "Ryan El-Sohl",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "7:30 PM",
+      "ends": "2027-01-22T21:00:00-05:00",
+      "genres": [
+        "guitar",
+        "violin"
+      ],
+      "id": "show-ibeam-28360",
+      "label": "UNFILED",
+      "night": "Friday, January 22",
+      "particulars": [
+        "$20"
+      ],
+      "starts": "2027-01-22T19:30:00-05:00",
+      "tickets": "https://www.ibeambrooklyn.com/home/2027/1/22/gideon-forbesayman-asfourryan-el-sohl",
+      "title": "Gideon Forbes/Ayman Asfour/Ryan El-Sohl",
+      "uid": "28360@nycjazz",
+      "venue": "ibeam",
       "verdict": "unknown"
     },
     {
@@ -23594,6 +23877,194 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ted Nash",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "saxophone",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Billy Drewes",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Rich Perry",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Ralph Lalama",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "baritone-sax",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Gary Smulyan",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Brian Pareschi",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jon Shaw",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "hard-bop"
+          ],
+          "headliner": false,
+          "name": "Terell Stafford",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "swing"
+          ],
+          "headliner": false,
+          "name": "Scott Wendholt",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dion Tucker",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jason Jackson",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Robert Edwards",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Max Seigel",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Adam Birnbaum",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "David Wong",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "John Riley",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-08",
+      "doors": "8:00 PM",
+      "ends": "2027-02-08T23:30:00-05:00",
+      "genres": [
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "swing",
+        "baritone-sax",
+        "bass",
+        "drums",
+        "piano",
+        "saxophone",
+        "trumpet"
+      ],
+      "id": "show-village-vanguard-28090",
+      "label": "JAZZ",
+      "night": "Monday, February 8",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM"
+      ],
+      "starts": "2027-02-08T20:00:00-05:00",
+      "tickets": "https://vv.squadup.com/artists",
+      "title": "Vanguard Jazz Orchestra",
+      "uid": "28090@nycjazz",
+      "venue": "village-vanguard",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2027-02-08",
       "doors": "9:30 PM",
@@ -24081,6 +24552,81 @@
     {
       "acts": [],
       "date": "2027-02-12",
+      "doors": "5:30 PM",
+      "ends": "2027-02-12T19:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-27980",
+      "label": "UNFILED",
+      "night": "Friday, February 12",
+      "particulars": [
+        "Birdland Jazz Club"
+      ],
+      "starts": "2027-02-12T17:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/birdland-big-band-15/",
+      "title": "Birdland Big Band",
+      "uid": "27980@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "hard-bop",
+            "straight-ahead"
+          ],
+          "headliner": true,
+          "name": "Bill Saxton",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
+      "date": "2027-02-12",
+      "doors": "7:00 PM",
+      "ends": "2027-02-12T23:00:00-05:00",
+      "genres": [
+        "hard-bop",
+        "straight-ahead",
+        "tenor-sax"
+      ],
+      "id": "show-bills-place-28026",
+      "label": "JAZZ",
+      "night": "Friday, February 12",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM"
+      ],
+      "starts": "2027-02-12T19:00:00-05:00",
+      "tickets": "https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?start=2027-02-01T00:00&select=2027-02-12T19:00",
+      "title": "Bill Saxton & The Harlem All-Stars",
+      "uid": "28026@nycjazz",
+      "venue": "bills-place",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-12",
+      "doors": "7:00 PM",
+      "ends": "2027-02-12T23:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-27886",
+      "label": "UNFILED",
+      "night": "Friday, February 12",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Theater"
+      ],
+      "starts": "2027-02-12T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/melissa-errico-my-romance-embracing-the-american-songbook/",
+      "title": "Melissa Errico – My Romance: Embracing the American Songbook",
+      "uid": "27886@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-12",
       "doors": "8:00 PM",
       "ends": "2027-02-13T00:00:00-05:00",
       "genres": [],
@@ -24228,6 +24774,26 @@
       "title": "Wycliffe Gordon & his International All Stars",
       "uid": "2887@nycjazz",
       "venue": "village-vanguard",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-12",
+      "doors": "8:30 PM",
+      "ends": "2027-02-13T00:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-27942",
+      "label": "UNFILED",
+      "night": "Friday, February 12",
+      "particulars": [
+        "sets 8:30 PM · 10:30 PM",
+        "Birdland Jazz Club"
+      ],
+      "starts": "2027-02-12T20:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/catherine-russell-7/",
+      "title": "Catherine Russell",
+      "uid": "27942@nycjazz",
+      "venue": "birdland",
       "verdict": "unknown"
     },
     {
@@ -26450,7 +27016,7 @@
       "ahead": "42 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -26458,7 +27024,7 @@
       "ahead": "14 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -26466,7 +27032,7 @@
       "ahead": "8 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -26474,23 +27040,23 @@
       "ahead": "38 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
     {
-      "ahead": "16 shows ahead",
+      "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
     {
-      "ahead": "148 shows ahead",
+      "ahead": "151 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -26498,7 +27064,7 @@
       "ahead": "76 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -26506,7 +27072,7 @@
       "ahead": "18 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -26514,15 +27080,15 @@
       "ahead": "21 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
     {
-      "ahead": "5 shows ahead",
+      "ahead": "8 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -26530,7 +27096,7 @@
       "ahead": "8 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -26538,7 +27104,7 @@
       "ahead": "8 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -26546,7 +27112,7 @@
       "ahead": "7 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -26554,7 +27120,7 @@
       "ahead": "3 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -26570,7 +27136,7 @@
       "ahead": "18 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -26578,7 +27144,7 @@
       "ahead": "15 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -26586,7 +27152,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -26594,7 +27160,7 @@
       "ahead": "9 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -26602,7 +27168,7 @@
       "ahead": "4 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -26610,7 +27176,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -26618,7 +27184,7 @@
       "ahead": "14 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -26626,7 +27192,7 @@
       "ahead": "57 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -26634,7 +27200,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -26642,7 +27208,7 @@
       "ahead": "29 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -26650,7 +27216,7 @@
       "ahead": "51 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -26658,15 +27224,15 @@
       "ahead": "33 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
     {
-      "ahead": "74 shows ahead",
+      "ahead": "75 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -26674,7 +27240,7 @@
       "ahead": "2 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -26682,7 +27248,7 @@
       "ahead": "48 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 7:00 PM",
+      "read": "read Dec 15, 1:00 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
