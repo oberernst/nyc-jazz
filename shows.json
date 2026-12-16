@@ -1197,13 +1197,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Kenoa Mendenhall",
-          "note": "Looked up and matched to this player",
+          "name": "Kanoa Mendenhall",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -2427,8 +2427,7 @@
       "label": "UNFILED",
       "night": "Wednesday, December 16",
       "particulars": [
-        "sets 7:00 PM · 8:30 PM",
-        "$35"
+        "sets 7:00 PM · 8:30 PM"
       ],
       "starts": "2026-12-16T19:00:00-05:00",
       "tickets": "https://www.zincbar.com/event/william-hill-iii-trio-14/",
@@ -2591,13 +2590,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Kenoa Mendenhall",
-          "note": "Looked up and matched to this player",
+          "name": "Kanoa Mendenhall",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -3646,8 +3645,7 @@
       "label": "UNFILED",
       "night": "Thursday, December 17",
       "particulars": [
-        "sets 8:00 PM · 10:00 PM",
-        "$35"
+        "sets 8:00 PM · 10:00 PM"
       ],
       "starts": "2026-12-17T20:00:00-05:00",
       "tickets": "https://www.zincbar.com/event/axel-toscas-cuban-jam-52/",
@@ -3789,13 +3787,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Kenoa Mendenhall",
-          "note": "Looked up and matched to this player",
+          "name": "Kanoa Mendenhall",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -3838,6 +3836,80 @@
       "title": "Kenny Barron Sextet",
       "uid": "53@nycjazz",
       "venue": "village-vanguard",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Max Light",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Caleb Wheeler Curtis",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Julian Shore",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Simón Willson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Steven Crammer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-17",
+      "doors": "9:00 PM",
+      "ends": "2026-12-17T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "guitar",
+        "piano"
+      ],
+      "id": "show-ornithology-30659",
+      "label": "JAZZ",
+      "night": "Thursday, December 17",
+      "particulars": [],
+      "starts": "2026-12-17T21:00:00-05:00",
+      "tickets": null,
+      "title": "Max Light Quintet",
+      "uid": "30659@nycjazz",
+      "venue": "ornithology",
       "verdict": "jazz"
     },
     {
@@ -4060,6 +4132,71 @@
       "uid": "24621@nycjazz",
       "venue": "smoke",
       "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Reid Taylor",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dan Blankinship",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": false,
+          "name": "Ray Macchiarola",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Gabriel Jodorkovsky",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Brian Floody",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-18",
+      "doors": "6:30 PM",
+      "ends": "2026-12-18T20:00:00-05:00",
+      "genres": [
+        "drums",
+        "guitar"
+      ],
+      "id": "show-ornithology-30661",
+      "label": "UNFILED",
+      "night": "Friday, December 18",
+      "particulars": [],
+      "starts": "2026-12-18T18:30:00-05:00",
+      "tickets": null,
+      "title": "Reid Taylor Quintet",
+      "uid": "30661@nycjazz",
+      "venue": "ornithology",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -4470,13 +4607,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Kenoa Mendenhall",
-          "note": "Looked up and matched to this player",
+          "name": "Kanoa Mendenhall",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -5626,13 +5763,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Kenoa Mendenhall",
-          "note": "Looked up and matched to this player",
+          "name": "Kanoa Mendenhall",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -6392,13 +6529,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "bass"
           ],
           "headliner": false,
-          "name": "Kenoa Mendenhall",
-          "note": "Looked up and matched to this player",
+          "name": "Kanoa Mendenhall",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -6909,194 +7046,6 @@
       "verdict": "unknown"
     },
     {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-21",
-      "doors": "8:00 PM",
-      "ends": "2026-12-21T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-14",
-      "label": "JAZZ",
-      "night": "Monday, December 21",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2026-12-21T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "14@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
-    },
-    {
       "acts": [],
       "date": "2026-12-21",
       "doors": "9:00 PM",
@@ -7224,6 +7173,68 @@
       "title": "Christmas with Champian Fulton",
       "uid": "204@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Daniel Bereket",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Simon Mogul",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Jordan Williams",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jason Clotter",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Angus Mason",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-22",
+      "doors": "6:30 PM",
+      "ends": "2026-12-22T20:00:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-ornithology-30665",
+      "label": "UNFILED",
+      "night": "Tuesday, December 22",
+      "particulars": [],
+      "starts": "2026-12-22T18:30:00-05:00",
+      "tickets": null,
+      "title": "Daniel Bereket Quintet",
+      "uid": "30665@nycjazz",
+      "venue": "ornithology",
       "verdict": "unknown"
     },
     {
@@ -9563,6 +9574,69 @@
       "verdict": "unknown"
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "trombone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Yonathan Peled",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tom Oren",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Tal Mashiach",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Alon Benjamini",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-26",
+      "doors": "9:00 PM",
+      "ends": "2026-12-26T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "drums",
+        "guitar",
+        "trombone"
+      ],
+      "id": "show-ornithology-30668",
+      "label": "JAZZ",
+      "night": "Saturday, December 26",
+      "particulars": [],
+      "starts": "2026-12-26T21:00:00-05:00",
+      "tickets": null,
+      "title": "Yonathan Peled Quartet",
+      "uid": "30668@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2026-12-26",
       "doors": "10:00 PM",
@@ -10300,192 +10374,23 @@
       "verdict": "unknown"
     },
     {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
+      "acts": [],
       "date": "2026-12-28",
       "doors": "8:00 PM",
-      "ends": "2026-12-28T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-2824",
-      "label": "JAZZ",
+      "ends": "2026-12-28T21:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-30808",
+      "label": "UNFILED",
       "night": "Monday, December 28",
       "particulars": [
-        "sets 8:00 PM · 10:00 PM"
+        "$20.50"
       ],
       "starts": "2026-12-28T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "2824@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
+      "tickets": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-4",
+      "title": "Maestro Román Díaz & La Rumba de los Lunes",
+      "uid": "30808@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -12635,6 +12540,25 @@
     {
       "acts": [],
       "date": "2027-01-02",
+      "doors": "9:30 PM",
+      "ends": "2027-01-02T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30812",
+      "label": "UNFILED",
+      "night": "Saturday, January 2",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-02T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/tahj-walsh-live-tickets-2006755089493",
+      "title": "Tahj Walsh Live!",
+      "uid": "30812@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-02",
       "doors": "11:00 PM",
       "ends": "2027-01-03T01:45:00-05:00",
       "genres": [],
@@ -13158,194 +13082,6 @@
       "uid": "3037@nycjazz",
       "venue": "blue-note",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-01-04",
-      "doors": "8:00 PM",
-      "ends": "2027-01-04T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-2825",
-      "label": "JAZZ",
-      "night": "Monday, January 4",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2027-01-04T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "2825@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -14860,6 +14596,25 @@
     {
       "acts": [],
       "date": "2027-01-09",
+      "doors": "9:30 PM",
+      "ends": "2027-01-09T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30813",
+      "label": "UNFILED",
+      "night": "Saturday, January 9",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-09T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/aeterna-fuse-live-tickets-2006881459469",
+      "title": "Aeterna Fuse Live!",
+      "uid": "30813@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-09",
       "doors": "11:00 PM",
       "ends": "2027-01-10T01:45:00-05:00",
       "genres": [],
@@ -15301,194 +15056,6 @@
       "uid": "23799@nycjazz",
       "venue": "blue-note",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-01-11",
-      "doors": "8:00 PM",
-      "ends": "2027-01-11T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-2826",
-      "label": "JAZZ",
-      "night": "Monday, January 11",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2027-01-11T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "2826@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -17090,6 +16657,25 @@
     {
       "acts": [],
       "date": "2027-01-15",
+      "doors": "9:30 PM",
+      "ends": "2027-01-15T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30814",
+      "label": "UNFILED",
+      "night": "Friday, January 15",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-15T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/sanaa-cadet-live-tickets-2006881632988",
+      "title": "Sanaa Cadet Live!",
+      "uid": "30814@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-15",
       "doors": "11:00 PM",
       "ends": "2027-01-16T01:45:00-05:00",
       "genres": [],
@@ -17992,194 +17578,6 @@
       "uid": "3047@nycjazz",
       "venue": "blue-note",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-01-18",
-      "doors": "8:00 PM",
-      "ends": "2027-01-18T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-2827",
-      "label": "JAZZ",
-      "night": "Monday, January 18",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2027-01-18T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "2827@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
     },
     {
       "acts": [
@@ -19250,59 +18648,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "vocals",
-            "avant-garde",
-            "folk"
-          ],
-          "headliner": false,
-          "name": "Lisa Bielawa",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Britt Hewitt",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "flute"
-          ],
-          "headliner": false,
-          "name": "Emily Duncan",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        }
-      ],
-      "date": "2027-01-21",
-      "doors": "8:00 PM",
-      "ends": "2027-01-21T21:30:00-05:00",
-      "genres": [
-        "avant-garde",
-        "folk",
-        "flute",
-        "vocals"
-      ],
-      "id": "show-the-stone-3617",
-      "label": "JAZZ",
-      "night": "Thursday, January 21",
-      "particulars": [],
-      "starts": "2027-01-21T20:00:00-05:00",
-      "tickets": "http://thestonenyc.com/calendar.php?month=1",
-      "title": "Bhed",
-      "uid": "3617@nycjazz",
-      "venue": "the-stone",
-      "verdict": "jazz"
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "guitar",
@@ -19443,6 +18788,51 @@
       "verdict": "jazz"
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "avant-garde",
+            "folk"
+          ],
+          "headliner": false,
+          "name": "Lisa Bielawa",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Paul Kerekes",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-21",
+      "doors": "8:00 PM",
+      "ends": "2027-01-21T21:30:00-05:00",
+      "genres": [
+        "avant-garde",
+        "folk",
+        "piano",
+        "vocals"
+      ],
+      "id": "show-the-stone-30904",
+      "label": "JAZZ",
+      "night": "Thursday, January 21",
+      "particulars": [],
+      "starts": "2027-01-21T20:00:00-05:00",
+      "tickets": "http://thestonenyc.com/calendar.php?month=1",
+      "title": "Voice And Piano",
+      "uid": "30904@nycjazz",
+      "venue": "the-stone",
+      "verdict": "jazz"
+    },
+    {
       "acts": [],
       "date": "2027-01-21",
       "doors": "8:30 PM",
@@ -19458,6 +18848,42 @@
       "uid": "2670@nycjazz",
       "venue": "iridium",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "alto-sax",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ian Hendrickson-Smith",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-21",
+      "doors": "10:15 PM",
+      "ends": "2027-01-22T01:00:00-05:00",
+      "genres": [
+        "jazz",
+        "alto-sax",
+        "saxophone"
+      ],
+      "id": "show-django-30576",
+      "label": "JAZZ",
+      "night": "Thursday, January 21",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "starts": "2027-01-21T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/ian-hendrickson-smith-11/?selected_date=2027-01-21",
+      "title": "Ian Hendrickson-Smith's Empire Gumbo",
+      "uid": "30576@nycjazz",
+      "venue": "django",
+      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -19680,6 +19106,38 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "trombone"
+          ],
+          "headliner": true,
+          "name": "David Gibson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "7:30 PM",
+      "ends": "2027-01-22T22:45:00-05:00",
+      "genres": [
+        "trombone"
+      ],
+      "id": "show-django-30600",
+      "label": "UNFILED",
+      "night": "Friday, January 22",
+      "particulars": [
+        "sets 7:30 PM · 9:15 PM"
+      ],
+      "starts": "2027-01-22T19:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/david-gibson-51/?selected_date=2027-01-22",
+      "title": "David Gibson Quartet",
+      "uid": "30600@nycjazz",
+      "venue": "django",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -19859,6 +19317,59 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "avant-garde",
+            "folk"
+          ],
+          "headliner": false,
+          "name": "Lisa Bielawa",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Britt Hewitt",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "flute"
+          ],
+          "headliner": false,
+          "name": "Emily Duncan",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "8:30 PM",
+      "ends": "2027-01-22T22:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "folk",
+        "flute",
+        "vocals"
+      ],
+      "id": "show-the-stone-30893",
+      "label": "JAZZ",
+      "night": "Friday, January 22",
+      "particulars": [],
+      "starts": "2027-01-22T20:30:00-05:00",
+      "tickets": "http://thestonenyc.com/calendar.php?month=1",
+      "title": "Bhed",
+      "uid": "30893@nycjazz",
+      "venue": "the-stone",
+      "verdict": "jazz"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "piano",
@@ -19898,49 +19409,23 @@
       "verdict": "jazz"
     },
     {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "vocals",
-            "avant-garde",
-            "folk"
-          ],
-          "headliner": false,
-          "name": "Lisa Bielawa",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "piano"
-          ],
-          "headliner": false,
-          "name": "Paul Kerekes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        }
-      ],
+      "acts": [],
       "date": "2027-01-22",
-      "doors": "8:30 PM",
-      "ends": "2027-01-22T22:00:00-05:00",
-      "genres": [
-        "avant-garde",
-        "folk",
-        "piano",
-        "vocals"
-      ],
-      "id": "show-the-stone-26045",
-      "label": "JAZZ",
+      "doors": "9:30 PM",
+      "ends": "2027-01-22T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30815",
+      "label": "UNFILED",
       "night": "Friday, January 22",
-      "particulars": [],
-      "starts": "2027-01-22T20:30:00-05:00",
-      "tickets": "http://thestonenyc.com/calendar.php?month=1",
-      "title": "Voice And Piano",
-      "uid": "26045@nycjazz",
-      "venue": "the-stone",
-      "verdict": "jazz"
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-22T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/luke-waldron-live-tickets-2006881883738",
+      "title": "Luke Waldron Live!",
+      "uid": "30815@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -20169,6 +19654,25 @@
       "title": "Elan Mehler Quintet",
       "uid": "3157@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-23",
+      "doors": "7:30 PM",
+      "ends": "2027-01-23T22:45:00-05:00",
+      "genres": [],
+      "id": "show-django-30543",
+      "label": "UNFILED",
+      "night": "Saturday, January 23",
+      "particulars": [
+        "sets 7:30 PM · 9:15 PM"
+      ],
+      "starts": "2027-01-23T19:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/dwayne-broadnax-38/?selected_date=2027-01-23",
+      "title": "Dwayne \"Cook\" Broadnax Quartet",
+      "uid": "30543@nycjazz",
+      "venue": "django",
       "verdict": "unknown"
     },
     {
@@ -20403,6 +19907,25 @@
       "uid": "26039@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-23",
+      "doors": "9:30 PM",
+      "ends": "2027-01-23T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30816",
+      "label": "UNFILED",
+      "night": "Saturday, January 23",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-23T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/nia-brown-trio-live-tickets-2006882027167",
+      "title": "Nia Brown Trio Live!",
+      "uid": "30816@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -20818,194 +20341,6 @@
       "uid": "3167@nycjazz",
       "venue": "birdland",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-01-25",
-      "doors": "8:00 PM",
-      "ends": "2027-01-25T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-2828",
-      "label": "JAZZ",
-      "night": "Monday, January 25",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2027-01-25T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "2828@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -22283,6 +21618,25 @@
     },
     {
       "acts": [],
+      "date": "2027-01-29",
+      "doors": "9:30 PM",
+      "ends": "2027-01-29T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30817",
+      "label": "UNFILED",
+      "night": "Friday, January 29",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-29T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/marley-howard-live-tickets-2006882181629",
+      "title": "Marley Howard Live!",
+      "uid": "30817@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
       "date": "2027-01-30",
       "doors": "1:00 PM",
       "ends": "2027-01-30T14:30:00-05:00",
@@ -22704,6 +22058,25 @@
     },
     {
       "acts": [],
+      "date": "2027-01-30",
+      "doors": "9:30 PM",
+      "ends": "2027-01-30T23:00:00-05:00",
+      "genres": [],
+      "id": "show-williamsburg-music-center-30818",
+      "label": "UNFILED",
+      "night": "Saturday, January 30",
+      "particulars": [
+        "$30"
+      ],
+      "starts": "2027-01-30T21:30:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/minh-vo-live-tickets-2006882369190",
+      "title": "Minh Vo Live!",
+      "uid": "30818@nycjazz",
+      "venue": "williamsburg-music-center",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
       "date": "2027-01-31",
       "doors": "1:30 PM",
       "ends": "2027-01-31T15:00:00-05:00",
@@ -23011,194 +22384,6 @@
       "uid": "3405@nycjazz",
       "venue": "pocket",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-02-01",
-      "doors": "8:00 PM",
-      "ends": "2027-02-01T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-8132",
-      "label": "JAZZ",
-      "night": "Monday, February 1",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2027-02-01T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "8132@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
     },
     {
       "acts": [],
@@ -24457,194 +23642,6 @@
       "verdict": "unknown"
     },
     {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ted Nash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Billy Drewes",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Rich Perry",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ralph Lalama",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "baritone-sax",
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Gary Smulyan",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Brian Pareschi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jon Shaw",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "hard-bop"
-          ],
-          "headliner": false,
-          "name": "Terell Stafford",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "swing"
-          ],
-          "headliner": false,
-          "name": "Scott Wendholt",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dion Tucker",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jason Jackson",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Max Seigel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Adam Birnbaum",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "David Wong",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "John Riley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-02-08",
-      "doors": "8:00 PM",
-      "ends": "2027-02-08T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "swing",
-        "baritone-sax",
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "trumpet"
-      ],
-      "id": "show-village-vanguard-28090",
-      "label": "JAZZ",
-      "night": "Monday, February 8",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "starts": "2027-02-08T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists",
-      "title": "Vanguard Jazz Orchestra",
-      "uid": "28090@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz"
-    },
-    {
       "acts": [],
       "date": "2027-02-08",
       "doors": "9:30 PM",
@@ -25825,7 +24822,7 @@
         "$35"
       ],
       "starts": "2027-02-17T19:00:00-05:00",
-      "tickets": "https://thepocketnyc.com/event/dave-douglas/",
+      "tickets": "https://thepocketnyc.com/event/dave-douglas-2/",
       "title": "Dave Douglas",
       "uid": "17801@nycjazz",
       "venue": "pocket",
@@ -25919,7 +24916,7 @@
         "$35"
       ],
       "starts": "2027-02-18T19:00:00-05:00",
-      "tickets": "https://thepocketnyc.com/event/dave-douglas/",
+      "tickets": "https://thepocketnyc.com/event/dave-douglas-2/",
       "title": "Dave Douglas",
       "uid": "17800@nycjazz",
       "venue": "pocket",
@@ -27634,7 +26631,7 @@
       "ahead": "42 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -27642,7 +26639,7 @@
       "ahead": "14 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -27650,7 +26647,7 @@
       "ahead": "8 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -27658,7 +26655,7 @@
       "ahead": "38 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -27666,7 +26663,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -27674,7 +26671,7 @@
       "ahead": "151 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -27682,7 +26679,7 @@
       "ahead": "76 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -27690,7 +26687,7 @@
       "ahead": "18 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -27698,7 +26695,7 @@
       "ahead": "21 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -27706,7 +26703,7 @@
       "ahead": "8 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -27714,7 +26711,7 @@
       "ahead": "8 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -27722,7 +26719,7 @@
       "ahead": "10 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -27730,7 +26727,7 @@
       "ahead": "7 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -27738,7 +26735,7 @@
       "ahead": "3 shows ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -27751,10 +26748,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "18 shows ahead",
+      "ahead": "22 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -27762,7 +26759,7 @@
       "ahead": "15 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -27770,7 +26767,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -27778,7 +26775,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -27786,7 +26783,7 @@
       "ahead": "4 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -27794,23 +26791,23 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "60 shows ahead",
+      "ahead": "63 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -27818,7 +26815,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -27826,7 +26823,7 @@
       "ahead": "29 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -27834,7 +26831,7 @@
       "ahead": "51 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -27842,23 +26839,23 @@
       "ahead": "33 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
     {
-      "ahead": "75 shows ahead",
+      "ahead": "67 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
     {
-      "ahead": "2 shows ahead",
+      "ahead": "9 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -27866,7 +26863,7 @@
       "ahead": "48 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 15, 1:00 PM",
+      "read": "read Dec 15, 7:00 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
