@@ -7753,6 +7753,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-07",
+      "doors": "7:00 PM",
+      "ends": "2027-01-07T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-16511",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/richard-baratta-10/?selected_date=2027-01-07",
+      "title": "Richard Baratta Quintet",
+      "uid": "16511@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -7788,28 +7810,6 @@
       "uid": "10302@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-01-07",
-      "doors": "7:00 PM",
-      "ends": "2027-01-07T22:15:00-05:00",
-      "genres": [],
-      "id": "show-django-16511",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Thursday, January 7",
-      "particulars": [
-        "sets 7:00 PM · 8:45 PM"
-      ],
-      "pick": null,
-      "starts": "2027-01-07T19:00:00-05:00",
-      "tickets": "https://www.thedjangonyc.com/events/richard-baratta-10/?selected_date=2027-01-07",
-      "title": "Richard Baratta Quintet",
-      "uid": "16511@nycjazz",
-      "venue": "django",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -9930,6 +9930,26 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-11",
+      "doors": "7:00 PM",
+      "ends": "2027-01-11T20:30:00-05:00",
+      "genres": [],
+      "id": "show-arthurs-tavern-31557",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 11",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-11T19:00:00-05:00",
+      "tickets": "https://arthurstavern.nyc/events/the-grove-street-stompers/?id=6924&date=2027-01-11&begin=19:00:00&endtime=21:30:00",
+      "title": "The Grove Street Stompers",
+      "uid": "31557@nycjazz",
+      "venue": "arthurs-tavern",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -10011,26 +10031,6 @@
         "near Vijay Iyer",
         "Alto saxophonist Logan Richardson mentoring pianist Nia Castro in an acoustic quartet; intense modern jazz, marked from his record Shift."
       ]
-    },
-    {
-      "acts": [],
-      "date": "2027-01-11",
-      "doors": "7:00 PM",
-      "ends": "2027-01-11T20:30:00-05:00",
-      "genres": [],
-      "id": "show-arthurs-tavern-31557",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Monday, January 11",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-01-11T19:00:00-05:00",
-      "tickets": "https://arthurstavern.nyc/events/the-grove-street-stompers/?id=6924&date=2027-01-11&begin=19:00:00&endtime=21:30:00",
-      "title": "The Grove Street Stompers",
-      "uid": "31557@nycjazz",
-      "venue": "arthurs-tavern",
-      "verdict": "unknown",
-      "why": []
     },
     {
       "acts": [
@@ -12099,28 +12099,6 @@
       "acts": [],
       "date": "2027-01-15",
       "doors": "6:00 PM",
-      "ends": "2027-01-15T19:30:00-05:00",
-      "genres": [],
-      "id": "show-lpr-3649",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Friday, January 15",
-      "particulars": [
-        "Main Space"
-      ],
-      "pick": null,
-      "starts": "2027-01-15T18:00:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/wjfm27nyc/",
-      "title": "Winter Jazzfest Manhattan Marathon",
-      "uid": "3649@nycjazz",
-      "venue": "lpr",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-01-15",
-      "doors": "6:00 PM",
       "ends": "2027-01-16T04:00:00-05:00",
       "genres": [],
       "id": "show-zinc-bar-15747",
@@ -12136,6 +12114,28 @@
       "title": "Winter Jazzfest – Manhattan Marathon",
       "uid": "15747@nycjazz",
       "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-15",
+      "doors": "6:00 PM",
+      "ends": "2027-01-15T19:30:00-05:00",
+      "genres": [],
+      "id": "show-lpr-3649",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 15",
+      "particulars": [
+        "Main Space"
+      ],
+      "pick": null,
+      "starts": "2027-01-15T18:00:00-05:00",
+      "tickets": "https://lpr.com/lpr_events/wjfm27nyc/",
+      "title": "Winter Jazzfest Manhattan Marathon",
+      "uid": "3649@nycjazz",
+      "venue": "lpr",
       "verdict": "unknown",
       "why": []
     },
@@ -15891,6 +15891,31 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-22",
+      "doors": "7:30 PM",
+      "ends": "2027-01-22T21:00:00-05:00",
+      "genres": [],
+      "id": "show-lpr-2654",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Friday, January 22",
+      "particulars": [
+        "Main Space"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-22T19:30:00-05:00",
+      "tickets": "https://lpr.com/lpr_events/ca27nyc/",
+      "title": "corto.alto",
+      "uid": "2654@nycjazz",
+      "venue": "lpr",
+      "verdict": "unknown",
+      "why": [
+        "near Jaga Jazzist",
+        "corto.alto is Liam Shortall's Glasgow band, known from 'Bad With Names': jazz horns over broken-beat, dub and electronic production."
+      ]
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -15978,31 +16003,6 @@
       "venue": "ibeam",
       "verdict": "unknown",
       "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-01-22",
-      "doors": "7:30 PM",
-      "ends": "2027-01-22T21:00:00-05:00",
-      "genres": [],
-      "id": "show-lpr-2654",
-      "label": "UNFILED",
-      "liking": "maybe",
-      "night": "Friday, January 22",
-      "particulars": [
-        "Main Space"
-      ],
-      "pick": "MAYBE",
-      "starts": "2027-01-22T19:30:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/ca27nyc/",
-      "title": "corto.alto",
-      "uid": "2654@nycjazz",
-      "venue": "lpr",
-      "verdict": "unknown",
-      "why": [
-        "near Jaga Jazzist",
-        "corto.alto is Liam Shortall's Glasgow band, known from 'Bad With Names': jazz horns over broken-beat, dub and electronic production."
-      ]
     },
     {
       "acts": [
@@ -21571,6 +21571,32 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-02-04",
+      "doors": "7:00 PM",
+      "ends": "2027-02-04T22:30:00-05:00",
+      "genres": [],
+      "id": "show-pocket-31483",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Thursday, February 4",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$45"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-02-04T19:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/jill-newman-productions-presents-meshell-ndegeocello/",
+      "title": "meshell ndegeocello presented by jill newman productions",
+      "uid": "31483@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown",
+      "why": [
+        "near Esperanza Spalding",
+        "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
+      ]
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -21621,32 +21647,6 @@
       "why": [
         "near Wayne Krantz",
         "Electric jazz-rock fusion: bop lines and rock guitar over funk and swing, with long solo builds; marked from Stern's records and live band."
-      ]
-    },
-    {
-      "acts": [],
-      "date": "2027-02-04",
-      "doors": "7:00 PM",
-      "ends": "2027-02-04T22:30:00-05:00",
-      "genres": [],
-      "id": "show-pocket-31483",
-      "label": "UNFILED",
-      "liking": "maybe",
-      "night": "Thursday, February 4",
-      "particulars": [
-        "sets 7:00 PM · 9:00 PM",
-        "$45"
-      ],
-      "pick": "MAYBE",
-      "starts": "2027-02-04T19:00:00-05:00",
-      "tickets": "https://thepocketnyc.com/event/jill-newman-productions-presents-meshell-ndegeocello/",
-      "title": "meshell ndegeocello presented by jill newman productions",
-      "uid": "31483@nycjazz",
-      "venue": "pocket",
-      "verdict": "unknown",
-      "why": [
-        "near Esperanza Spalding",
-        "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
       ]
     },
     {
@@ -21804,29 +21804,6 @@
       "acts": [],
       "date": "2027-02-05",
       "doors": "7:00 PM",
-      "ends": "2027-02-05T23:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-8013",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Friday, February 5",
-      "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Birdland Theater"
-      ],
-      "pick": null,
-      "starts": "2027-02-05T19:00:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/the-lovestruck-balladeers/",
-      "title": "The Lovestruck Balladeers",
-      "uid": "8013@nycjazz",
-      "venue": "birdland",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-02-05",
-      "doors": "7:00 PM",
       "ends": "2027-02-05T22:30:00-05:00",
       "genres": [],
       "id": "show-pocket-31498",
@@ -21848,6 +21825,29 @@
         "near Esperanza Spalding",
         "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-02-05",
+      "doors": "7:00 PM",
+      "ends": "2027-02-05T23:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-8013",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, February 5",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Theater"
+      ],
+      "pick": null,
+      "starts": "2027-02-05T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/the-lovestruck-balladeers/",
+      "title": "The Lovestruck Balladeers",
+      "uid": "8013@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -22140,29 +22140,6 @@
       "acts": [],
       "date": "2027-02-06",
       "doors": "7:00 PM",
-      "ends": "2027-02-06T23:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-11305",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Saturday, February 6",
-      "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Birdland Theater"
-      ],
-      "pick": null,
-      "starts": "2027-02-06T19:00:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/the-lovestruck-balladeers-3/",
-      "title": "The Lovestruck Balladeers",
-      "uid": "11305@nycjazz",
-      "venue": "birdland",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-02-06",
-      "doors": "7:00 PM",
       "ends": "2027-02-06T22:30:00-05:00",
       "genres": [],
       "id": "show-pocket-31496",
@@ -22184,6 +22161,29 @@
         "near Esperanza Spalding",
         "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-02-06",
+      "doors": "7:00 PM",
+      "ends": "2027-02-06T23:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-11305",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, February 6",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Theater"
+      ],
+      "pick": null,
+      "starts": "2027-02-06T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/the-lovestruck-balladeers-3/",
+      "title": "The Lovestruck Balladeers",
+      "uid": "11305@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -22511,29 +22511,6 @@
       "acts": [],
       "date": "2027-02-07",
       "doors": "7:00 PM",
-      "ends": "2027-02-07T23:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-14582",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Sunday, February 7",
-      "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Birdland Theater"
-      ],
-      "pick": null,
-      "starts": "2027-02-07T19:00:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/the-lovestruck-balladeers-5/",
-      "title": "The Lovestruck Balladeers",
-      "uid": "14582@nycjazz",
-      "venue": "birdland",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-02-07",
-      "doors": "7:00 PM",
       "ends": "2027-02-07T22:30:00-05:00",
       "genres": [],
       "id": "show-pocket-31494",
@@ -22555,6 +22532,29 @@
         "near Esperanza Spalding",
         "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-02-07",
+      "doors": "7:00 PM",
+      "ends": "2027-02-07T23:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-14582",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 7",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Theater"
+      ],
+      "pick": null,
+      "starts": "2027-02-07T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/the-lovestruck-balladeers-5/",
+      "title": "The Lovestruck Balladeers",
+      "uid": "14582@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -29205,7 +29205,7 @@
       "ahead": "80 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -29213,31 +29213,31 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
-    },
-    {
-      "ahead": "4 shows ahead",
-      "name": "Bar LunÀtico",
-      "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 26, 1:38 AM",
-      "slug": "bar-lunatico",
-      "url": "https://www.barlunatico.com/"
     },
     {
       "ahead": "96 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
+    },
+    {
+      "ahead": "4 shows ahead",
+      "name": "Bar LunÀtico",
+      "neighborhood": "Bedford-Stuyvesant",
+      "read": "read Dec 26, 2:02 AM",
+      "slug": "bar-lunatico",
+      "url": "https://www.barlunatico.com/"
     },
     {
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -29245,7 +29245,7 @@
       "ahead": "155 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -29253,7 +29253,7 @@
       "ahead": "58 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -29261,7 +29261,7 @@
       "ahead": "6 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -29269,7 +29269,7 @@
       "ahead": "7 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -29277,7 +29277,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -29285,7 +29285,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -29293,7 +29293,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -29309,7 +29309,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -29325,7 +29325,7 @@
       "ahead": "16 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -29333,7 +29333,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -29341,7 +29341,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -29349,7 +29349,7 @@
       "ahead": "10 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -29357,7 +29357,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -29365,7 +29365,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -29373,7 +29373,7 @@
       "ahead": "17 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -29381,7 +29381,7 @@
       "ahead": "56 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -29389,7 +29389,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -29397,7 +29397,7 @@
       "ahead": "25 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -29405,7 +29405,7 @@
       "ahead": "65 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -29413,7 +29413,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -29421,7 +29421,7 @@
       "ahead": "65 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -29429,7 +29429,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -29437,7 +29437,7 @@
       "ahead": "36 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
