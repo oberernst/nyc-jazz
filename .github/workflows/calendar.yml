@@ -26,7 +26,6 @@ jobs:
       NYC_JAZZ_CRON: "off"
       NYC_JAZZ_SITE_DIR: ${{ github.workspace }}/site
       LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
     services:
@@ -88,15 +87,15 @@ jobs:
       - name: Load the catalogue
         run: mix nyc_jazz.snapshot --load
 
+      - name: Install Claude Code, the judge
+        if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
+        run: npm install --global @anthropic-ai/claude-code
+
       - name: Crawl the venues
         run: mix nyc_jazz.crawl
 
       - name: Look up the artists nobody has filed
         run: mix nyc_jazz.classify --auto
-
-      - name: Install Claude Code, the judge
-        if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
-        run: npm install --global @anthropic-ai/claude-code
 
       - name: Have the unread bills judged
         run: mix nyc_jazz.taste --auto
@@ -108,7 +107,7 @@ jobs:
         run: |
           git add priv/repo/catalogue.sql
           git diff --cached --quiet || git commit --quiet -m "Catalogue as of $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push --quiet
+          git push --quiet || (git pull --rebase --quiet && git push --quiet)
 
       - name: Publish the calendar
         run: mix nyc_jazz.publish
