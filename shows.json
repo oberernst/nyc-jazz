@@ -88,6 +88,10 @@
     },
     {
       "family": "jazz",
+      "slug": "nujazz"
+    },
+    {
+      "family": "jazz",
       "slug": "post-bop"
     },
     {
@@ -192,6 +196,10 @@
     },
     {
       "family": "instrument",
+      "slug": "electric-bass"
+    },
+    {
+      "family": "instrument",
       "slug": "electronics"
     },
     {
@@ -205,6 +213,14 @@
     {
       "family": "instrument",
       "slug": "guitar"
+    },
+    {
+      "family": "instrument",
+      "slug": "keyboards"
+    },
+    {
+      "family": "instrument",
+      "slug": "keys"
     },
     {
       "family": "instrument",
@@ -607,7 +623,8 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "Violinist-composer rooted in Irish fiddle music who writes through-composed chamber pieces; marked from her records, as no project is named."
+        "near Slow Six",
+        "Dana Lyn is a Brooklyn violinist and composer who joins Irish traditional fiddle to chamber and experimental writing, known from Mother Octopus and her duo with Kyle Sanna; folk melody and composed form are strong, but no band is printed and the grooves are gentler than the anchors'."
       ]
     },
     {
@@ -933,7 +950,7 @@
       "venue": "dizzys",
       "verdict": "unknown",
       "why": [
-        "Lincoln Center Orchestra bassist's nonet plays his arranged Afro-Cuban jazz from the Bronx; known from records like The South Bronx Story."
+        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
       ]
     },
     {
@@ -1287,7 +1304,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist Marta Sánchez and altoist Alex LoRe write contrapuntal pieces in shifting metres; known from her quintet records such as SAAM."
+        "Pianist Marta Sanchez writes contrapuntal, metrically shifting originals for her quintet records such as SAAM, and alto player Alex LoRe shares that modern idiom; it is intricate acoustic jazz with little from outside the tradition, and the rhythm section is not printed."
       ]
     },
     {
@@ -1459,13 +1476,84 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "flute"
+          ],
+          "headliner": true,
+          "name": "Itai Kriss",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Josh Lawrence",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Camila Cortina",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Tamir Shmerling",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Dan Aran",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "percussion"
+          ],
+          "headliner": false,
+          "name": "Víctor Pablo",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2026-12-26",
       "doors": "9:00 PM",
       "ends": "2026-12-26T23:45:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "flute",
+        "percussion",
+        "piano",
+        "trumpet"
+      ],
       "id": "show-bar-lunatico-3731",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": "maybe",
       "night": "Saturday, December 26",
       "particulars": [
@@ -1478,10 +1566,10 @@
       "title": "Itai Kriss & Telavana",
       "uid": "3731@nycjazz",
       "venue": "bar-lunatico",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": [
         "near Avishai Cohen",
-        "Flutist Itai Kriss's band joins Middle Eastern melody to Cuban and Latin grooves, a dance-leaning soloists' band; known from the Telavana records."
+        "Flutist Itai Kriss's Telavana blends Afro-Cuban groove with Middle Eastern and Israeli melody, known from its self-titled record; it shares the bassist Cohen's melodic sources and Latin undertow, but plays them as dance-minded Latin jazz with solos."
       ]
     },
     {
@@ -1991,7 +2079,7 @@
       "venue": "dizzys",
       "verdict": "unknown",
       "why": [
-        "Lincoln Center Orchestra bassist's nonet plays his arranged Afro-Cuban jazz from the Bronx; known from records like The South Bronx Story."
+        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
       ]
     },
     {
@@ -2567,23 +2655,20 @@
       "genres": [],
       "id": "show-terraza-7-23545",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Sunday, December 27",
       "particulars": [
         "sets 7:30 PM · 9:30 PM",
         "$20.50"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-27T19:30:00-05:00",
       "tickets": "https://www.terraza7.com/detalles-y-registro/caracas-trio-venezuelan-jazz-latin-grammy-nominated-first-set-2",
       "title": "Caracas Trio",
       "uid": "23545@nycjazz",
       "venue": "terraza-7",
       "verdict": "unknown",
-      "why": [
-        "near Avishai Cohen",
-        "Venezuelan jazz trio building its pieces on joropo and merengue rhythms and folk melody; marked from what I know of the group, not a record."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -2971,21 +3056,19 @@
       "genres": [],
       "id": "show-barbes-2747",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Sunday, December 27",
       "particulars": [
         "$22.90"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-27T22:00:00-05:00",
       "tickets": "https://www.viewcy.com/event/reginald_chapmans_ch_48",
       "title": "Reginald Chapman's Chaphouse",
       "uid": "2747@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Bass trombonist and tubist whose music joins brass with hip-hop, funk and soul grooves; marked from his record Prototype, not this project."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -3268,7 +3351,7 @@
       "venue": "dizzys",
       "verdict": "unknown",
       "why": [
-        "Lincoln Center Orchestra bassist's nonet plays his arranged Afro-Cuban jazz from the Bronx; known from records like The South Bronx Story."
+        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
       ]
     },
     {
@@ -3316,8 +3399,8 @@
       "venue": "zinc-bar",
       "verdict": "unknown",
       "why": [
-        "near Esbjörn Svensson",
-        "Pianist ELEW plays his 'rockjazz': rock songs and jazz rebuilt with heavy attack and inside-the-piano effects; known from his solo and trio records."
+        "near The Bad Plus",
+        "ELEW is Eric Lewis, the pianist known for percussive solo 'rockjazz' covers, but his trio record with Reginald Veal and Jeff 'Tain' Watts leans to hard-driving swing, so the rock sits at the edges and the intensity is the main draw."
       ]
     },
     {
@@ -3701,16 +3784,66 @@
           "name": "Marius Van Den Brink",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": false,
+          "name": "Greg Glassman",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Stacy Dillard",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Noah Garabedian",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Ofri Nehemya",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2026-12-28",
       "doors": "9:00 PM",
       "ends": "2026-12-28T23:45:00-05:00",
       "genres": [
-        "piano"
+        "jazz",
+        "bass",
+        "drums",
+        "piano",
+        "saxophone",
+        "tenor-sax",
+        "trumpet"
       ],
       "id": "show-bar-lunatico-3732",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Monday, December 28",
       "particulars": [
@@ -3723,7 +3856,7 @@
       "title": "Marius Van Den Brink Quintet",
       "uid": "3732@nycjazz",
       "venue": "bar-lunatico",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -3932,22 +4065,20 @@
       ],
       "id": "show-pocket-490",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, December 29",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-29T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-22/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "490@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -3992,7 +4123,7 @@
       "venue": "dizzys",
       "verdict": "unknown",
       "why": [
-        "Lincoln Center Orchestra bassist's nonet plays his arranged Afro-Cuban jazz from the Bronx; known from records like The South Bronx Story."
+        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
       ]
     },
     {
@@ -4039,13 +4170,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabriel Guerrero",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2026-12-29",
       "doors": "7:00 PM",
       "ends": "2026-12-29T22:15:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "piano"
+      ],
       "id": "show-django-3336",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Tuesday, December 29",
       "particulars": [
@@ -4057,7 +4203,7 @@
       "title": "Gabriel Guerrero Trio",
       "uid": "3336@nycjazz",
       "venue": "django",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -4340,12 +4486,34 @@
           "name": "Idris Frederick",
           "note": "Looked up and matched to this player",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Dom Gervais",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Dean Torrey",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2026-12-29",
       "doors": "9:00 PM",
       "ends": "2026-12-29T23:45:00-05:00",
       "genres": [
+        "bass",
+        "drums",
         "piano"
       ],
       "id": "show-bar-lunatico-31832",
@@ -4366,11 +4534,24 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "flute"
+          ],
+          "headliner": true,
+          "name": "Itai Kriss",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2026-12-29",
       "doors": "10:15 PM",
       "ends": "2026-12-30T01:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "flute"
+      ],
       "id": "show-django-7431",
       "label": "UNFILED",
       "liking": null,
@@ -4479,19 +4660,17 @@
       ],
       "id": "show-ornithology-3535",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, December 30",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-30T18:30:00-05:00",
       "tickets": null,
       "title": "Theo Hill Trio",
       "uid": "3535@nycjazz",
       "venue": "ornithology",
       "verdict": "jazz",
-      "why": [
-        "A hard-driving post-bop piano trio with Dezron Douglas and Damion Reid, playing Hill's own tunes in the vein of his Posi-Tone records."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -4536,7 +4715,7 @@
       "venue": "dizzys",
       "verdict": "unknown",
       "why": [
-        "Lincoln Center Orchestra bassist's nonet plays his arranged Afro-Cuban jazz from the Bronx; known from records like The South Bronx Story."
+        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
       ]
     },
     {
@@ -4605,8 +4784,8 @@
       "venue": "django",
       "verdict": "unknown",
       "why": [
-        "near Nate Wood",
-        "Electric bassist known from Lost Tribe and Screaming Headless Torsos; groove-based electric jazz, marked from that idiom as no roster is printed."
+        "near Wayne Krantz",
+        "Fima Ephron is the electric bassist of Lost Tribe and Screaming Headless Torsos, so his own band most likely plays groove-based, rock- and funk-inflected originals, though the listing prints no roster to confirm it."
       ]
     },
     {
@@ -4835,22 +5014,20 @@
       ],
       "id": "show-bar-bayeux-26660",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, December 30",
       "particulars": [
         "sets 8:00 PM · 9:30 PM",
         "Free"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-30T20:00:00-05:00",
       "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr",
       "title": "Jerome Sabbagh Quartet w/Ben Monder, Joe Martin, Otis Brown III",
       "uid": "26660@nycjazz",
       "venue": "bar-bayeux",
       "verdict": "jazz",
-      "why": [
-        "Sabbagh's long-running quartet with Ben Monder and Joe Martin plays his lyrical originals over even-eighth and swing feels, as on The Turn."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -4913,19 +5090,17 @@
       ],
       "id": "show-ornithology-31618",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, December 30",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-30T21:00:00-05:00",
       "tickets": null,
       "title": "Brooklyn Circle",
       "uid": "31618@nycjazz",
       "venue": "ornithology",
       "verdict": "jazz",
-      "why": [
-        "Stacy Dillard's chordless trio with Diallo House and Ismail Lawal: open, groove-minded post-bop on their own tunes, known from the trio's album."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -5181,21 +5356,19 @@
       "genres": [],
       "id": "show-dizzys-3237",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, December 31",
       "particulars": [
         "sets 7:30 PM · 11:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2026-12-31T19:30:00-05:00",
       "tickets": "https://ticketing.jazz.org/21998/21999",
       "title": "Dizzy's New Year's Eve with Carlos Henriquez Nonet",
       "uid": "3237@nycjazz",
       "venue": "dizzys",
       "verdict": "unknown",
-      "why": [
-        "The Lincoln Center bassist's nonet plays his own Latin jazz writing, clave-based and fully arranged, as on The South Bronx Story."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -5346,13 +5519,81 @@
       ]
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Maâlem Hassan Benjaafar",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Daniel Freedman",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "keys",
+            "keyboards",
+            "fusion",
+            "nujazz"
+          ],
+          "headliner": false,
+          "name": "Jason Lindner",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Guilherme Monteiro",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "David Lizmi",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Amino Belyamani",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
       "date": "2026-12-31",
       "doors": "8:30 PM",
       "ends": "2026-12-31T22:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "jazz",
+        "nujazz",
+        "drums",
+        "guitar",
+        "keyboards",
+        "keys"
+      ],
       "id": "show-bar-lunatico-11077",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": "yes",
       "night": "Thursday, December 31",
       "particulars": [
@@ -5364,10 +5605,10 @@
       "title": "New Year's Eve w/Saha Gnawa",
       "uid": "11077@nycjazz",
       "venue": "bar-lunatico",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": [
-        "near Dhafer Youssef",
-        "Moroccan Gnawa song and guembri joined by New York jazz players: trance cycles in layered rhythm, known from the band's self-titled record."
+        "near Shakti",
+        "Saha Gnawa sets Benjaafar's guembri and Gnawa chant cycles against Freedman's drums and Lindner's synths, so layered trance ostinatos inside an electric jazz band build to high intensity, though the material is largely traditional song."
       ]
     },
     {
@@ -5909,12 +6150,12 @@
       "genres": [],
       "id": "show-barbes-31811",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, January 1",
       "particulars": [
         "$22.90"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-01T22:00:00-05:00",
       "tickets": "https://www.viewcy.com/event/big_lazy_54",
       "title": "Big Lazy",
@@ -5922,7 +6163,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "Stephen Ulrich's guitar trio plays composed noir instrumentals drawing on twang, surf and film music, guitar in front; known from their records."
+        "Big Lazy, known from its records, is Stephen Ulrich's working instrumental guitar trio playing compact, tuneful noir originals drawn from surf, twang and film music, with rock and slow-groove time rather than odd metres."
       ]
     },
     {
@@ -6028,7 +6269,7 @@
       "verdict": "jazz",
       "why": [
         "near Donny McCaslin",
-        "Bassist Dezron Douglas with Donny McCaslin, Adam Rogers and Joe Dyson: groove-leaning modern jazz; I know the players, not this project's book."
+        "Bassist Dezron Douglas leads a post-bop-rooted quartet with the like Donny McCaslin featured on sax rather than leading; the late Phish after-party slot and Adam Rogers's guitar suggest groove and intensity, judged from the players' known work and not from a record of this project."
       ]
     },
     {
@@ -6141,7 +6382,8 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "Berne's small bands play long, knotty, through-composed pieces that build to high intensity on angular lines; known from Snakeoil and later groups."
+        "near Mary Halvorson",
+        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
       ]
     },
     {
@@ -6459,6 +6701,66 @@
       "uid": "3572@nycjazz",
       "venue": "sistas-place",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "organ",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Greg Lewis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Taru Alexander",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": false,
+          "name": "Kevin McNeal",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "9:00 PM",
+      "ends": "2027-01-02T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "drums",
+        "guitar",
+        "organ"
+      ],
+      "id": "show-bar-lunatico-34464",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2017/4/1/organ-monk-2y83k-8hfl6-9pw8x-r64bj-aeyy8-9clr9-te2y6-4dy6g-yywaz-8j4mp-j222k-md3dl-9er6b-ftme9-2wytp-jlebr-7z8ef-js34x",
+      "title": "Organ Monk Trio",
+      "uid": "34464@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -6929,6 +7231,101 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": true,
+          "name": "Wayne Tucker",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax"
+          ],
+          "headliner": false,
+          "name": "Miles Tucker",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "keys",
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Addison Frei",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "David Linard",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Diego Ramirez",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Tamir Shmerling",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-03",
+      "doors": "9:00 PM",
+      "ends": "2027-01-03T23:45:00-05:00",
+      "genres": [
+        "bass",
+        "drums",
+        "keys",
+        "piano",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-bar-lunatico-34465",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Sunday, January 3",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-03T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2016/11/1/wayne-tucker-ger99-mhd8a-5rm8e-s4rft-pn47e-h68gb-sp6by-5c35r-bl3jw-7t9an-rl9gz-f828l-7z4dt-528ja-g5bz3-k73bf",
+      "title": "Wayne Tucker & The Bad Mothas",
+      "uid": "34465@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "unknown",
+      "why": [
+        "near Snarky Puppy",
+        "Trumpeter Wayne Tucker's sextet plays his own tuneful, groove-based pieces with pop, funk and soul in them, good-natured and catchy but built around soloists more than written odd-metre rhythm; judged from his general idiom."
+      ]
+    },
+    {
       "acts": [],
       "date": "2027-01-03",
       "doors": "9:30 PM",
@@ -7205,21 +7602,19 @@
       "genres": [],
       "id": "show-terraza-7-31652",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Monday, January 4",
       "particulars": [
         "$20.50"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-04T19:00:00-05:00",
       "tickets": "https://www.terraza7.com/detalles-y-registro/terraza-big-band-symphonic-journeys-10",
       "title": "Terraza Big Band",
       "uid": "31652@nycjazz",
       "venue": "terraza-7",
       "verdict": "unknown",
-      "why": [
-        "Michael Thomas and Edward Perez's modern big band plays original, fully arranged charts on Latin American rhythms, as on One Day Wonder."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -7498,6 +7893,79 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Yacouba Sissoko",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Mamoudou Konaté",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Moussa Manfa Diabate",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Kayode Kuti",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Alex Saho",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-04",
+      "doors": "9:00 PM",
+      "ends": "2027-01-04T23:45:00-05:00",
+      "genres": [
+        "bass",
+        "drums"
+      ],
+      "id": "show-bar-lunatico-34466",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Monday, January 4",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-04T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/wmle9m5ymc4tp2k-zz8jh-84rgk-68yzg",
+      "title": "Yacouba Sissoko & Siya",
+      "uid": "34466@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "unknown",
+      "why": [
+        "Kora player Yacouba Sissoko leads a Mandé group of kora, n'goni, talking drum, bass and drums, with interlocking ostinatos and singable folk melody, but it plays its home tradition rather than fusing it into a jazz band."
+      ]
+    },
+    {
       "acts": [],
       "date": "2027-01-04",
       "doors": "9:30 PM",
@@ -7642,22 +8110,20 @@
       ],
       "id": "show-pocket-3395",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, January 5",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-05T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-29/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3395@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -7771,13 +8237,13 @@
       "genres": [],
       "id": "show-blue-note-3038",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Tuesday, January 5",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-05T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cory-henry/",
       "title": "Cory Henry",
@@ -7786,7 +8252,7 @@
       "verdict": "unknown",
       "why": [
         "near Snarky Puppy",
-        "Organist and singer known from Snarky Puppy and the Funk Apostles: gospel, funk and soul with long builds, led from the keyboard."
+        "Cory Henry, organist and keyboardist on Snarky Puppy's records, leads his own gospel-rooted funk and soul with synths and long, rising jams, known from his Funk Apostles band and The Revival."
       ]
     },
     {
@@ -7857,6 +8323,77 @@
       "title": "Will Slater Trio",
       "uid": "31601@nycjazz",
       "venue": "ornithology",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "fusion"
+          ],
+          "headliner": true,
+          "name": "Xiomara Laugart",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Axel Tosca",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Felipe Fournier",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Panagiotis Andreou",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-05",
+      "doors": "9:00 PM",
+      "ends": "2027-01-05T23:45:00-05:00",
+      "genres": [
+        "fusion",
+        "bass",
+        "drums",
+        "piano",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-34467",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, January 5",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-05T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2026/1/12/xiomara-laugart-mky9f-wch98",
+      "title": "Xiomara Laugart",
+      "uid": "34467@nycjazz",
+      "venue": "bar-lunatico",
       "verdict": "jazz",
       "why": []
     },
@@ -8008,13 +8545,13 @@
       ],
       "id": "show-terraza-7-31653",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Wednesday, January 6",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$20.50"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-06T19:00:00-05:00",
       "tickets": "https://www.terraza7.com/detalles-y-registro/the-pedro-giraudo-quartet-contemporary-tango-first-set-11",
       "title": "The Pedro Giraudo Quartet — Contemporary Tango",
@@ -8023,7 +8560,7 @@
       "verdict": "unknown",
       "why": [
         "near Avishai Cohen",
-        "Bassist Giraudo's tango quartet plays his own through-composed contemporary tango, dramatic and songful but in its home genre, as on Vigor Tanguero."
+        "Bassist Pedro Giraudo's tango quartet, known from its records such as Vigor Tanguero, plays through-composed contemporary tango with singable melody and tight ensemble writing, though its rhythm is tango marcato and not odd-metre groove."
       ]
     },
     {
@@ -8050,13 +8587,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "fusion"
+          ],
+          "headliner": true,
+          "name": "Xiomara Laugart",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-06",
       "doors": "7:00 PM",
       "ends": "2027-01-06T20:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "vocals"
+      ],
       "id": "show-arthurs-tavern-31517",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Wednesday, January 6",
       "particulars": [],
@@ -8066,7 +8618,7 @@
       "title": "Xiomara Laugart",
       "uid": "31517@nycjazz",
       "venue": "arthurs-tavern",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -8099,13 +8651,13 @@
       "genres": [],
       "id": "show-blue-note-3039",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Wednesday, January 6",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-06T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cory-henry/",
       "title": "Cory Henry",
@@ -8114,7 +8666,7 @@
       "verdict": "unknown",
       "why": [
         "near Snarky Puppy",
-        "Organist and singer known from Snarky Puppy and the Funk Apostles: gospel, funk and soul with long builds, led from the keyboard."
+        "Cory Henry, organist and keyboardist on Snarky Puppy's records, leads his own gospel-rooted funk and soul with synths and long, rising jams, known from his Funk Apostles band and The Revival."
       ]
     },
     {
@@ -8138,8 +8690,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "Statman's long-standing trio joins Hasidic melody, klezmer and bluegrass to open jazz improvising on clarinet and mandolin; known from his records."
+        "Andy Statman's long-running trio with Jim Whitney and Larry Eagle mixes klezmer and Hasidic melody with bluegrass and free-leaning jazz on clarinet and mandolin, strong on folk tunes but loose in form."
       ]
     },
     {
@@ -8281,21 +8832,19 @@
       ],
       "id": "show-django-29705",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, January 6",
       "particulars": [
         "sets 10:15 PM · 11:30 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-06T22:15:00-05:00",
       "tickets": "https://www.thedjangonyc.com/events/brian-charette-45/?selected_date=2027-01-06",
       "title": "Brian Charette Sextette",
       "uid": "29705@nycjazz",
       "venue": "django",
       "verdict": "jazz",
-      "why": [
-        "Organist Charette's sextette sets four winds over organ and drums in tightly arranged originals mixing counterpoint, swing and funk; known from records."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -8548,13 +9097,13 @@
       "genres": [],
       "id": "show-blue-note-3040",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Thursday, January 7",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-07T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/cory-henry/",
       "title": "Cory Henry",
@@ -8563,7 +9112,7 @@
       "verdict": "unknown",
       "why": [
         "near Snarky Puppy",
-        "Organist and singer known from Snarky Puppy and the Funk Apostles: gospel, funk and soul with long builds, led from the keyboard."
+        "Cory Henry, organist and keyboardist on Snarky Puppy's records, leads his own gospel-rooted funk and soul with synths and long, rising jams, known from his Funk Apostles band and The Revival."
       ]
     },
     {
@@ -8596,10 +9145,10 @@
       "genres": [],
       "id": "show-iridium-2667",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Thursday, January 7",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-07T20:30:00-05:00",
       "tickets": "https://www.ticketweb.com/search?q=mark+lettieri",
       "title": "Mark Lettieri",
@@ -8608,7 +9157,7 @@
       "verdict": "unknown",
       "why": [
         "near Snarky Puppy",
-        "Snarky Puppy guitarist leading his own instrumental funk and rock band in arranged tunes; marked from his Deep: The Baritone Sessions records."
+        "Mark Lettieri, long-time Snarky Puppy guitarist, leads his own instrumental band in riff-built funk and rock originals, known from records such as Spark and Echo and Deep: The Baritone Sessions."
       ]
     },
     {
@@ -8676,6 +9225,101 @@
       "title": "Trio",
       "uid": "3608@nycjazz",
       "venue": "the-stone",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": false,
+          "name": "Katie Martucci",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "jazz",
+            "vocal-jazz"
+          ],
+          "headliner": false,
+          "name": "Vanisha Gould",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals"
+          ],
+          "headliner": false,
+          "name": "Caroline Kuhn",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Jared Engel",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Chris McCarthy",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": false,
+          "name": "Tree Palmedo",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "9:00 PM",
+      "ends": "2027-01-07T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "vocal-jazz",
+        "bass",
+        "guitar",
+        "piano",
+        "trumpet",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-34468",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2022/7/30/tucci-swing-dt925-gfme7-hgdf9-kcbt4-9damp-sf92b-tp9aa-lkapb",
+      "title": "Tucci Swing",
+      "uid": "34468@nycjazz",
+      "venue": "bar-lunatico",
       "verdict": "jazz",
       "why": []
     },
@@ -9126,8 +9770,8 @@
       "venue": "terraza-7",
       "verdict": "jazz",
       "why": [
-        "near Avishai Cohen",
-        "Cuban pianist's trio playing his arranged originals over Afro-Cuban grooves with wide dynamics; marked from his trio record The Seasons."
+        "near Chick Corea",
+        "Known from his trio records and New Cuban Express, Valera plays his own tightly arranged Cuban-rooted piano trio music with even-eighth grooves and some odd metres, though the language stays close to modern Latin jazz."
       ]
     },
     {
@@ -9243,10 +9887,10 @@
       "genres": [],
       "id": "show-iridium-2668",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, January 8",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-08T20:30:00-05:00",
       "tickets": "https://www.ticketweb.com/search?q=mark+lettieri",
       "title": "Mark Lettieri",
@@ -9255,7 +9899,7 @@
       "verdict": "unknown",
       "why": [
         "near Snarky Puppy",
-        "Snarky Puppy guitarist leading his own instrumental funk and rock band in arranged tunes; marked from his Deep: The Baritone Sessions records."
+        "Mark Lettieri, long-time Snarky Puppy guitarist, leads his own instrumental band in riff-built funk and rock originals, known from records such as Spark and Echo and Deep: The Baritone Sessions."
       ]
     },
     {
@@ -9456,7 +10100,8 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "Berne's small bands play long, knotty, through-composed pieces that build to high intensity on angular lines; known from Snakeoil and later groups."
+        "near Mary Halvorson",
+        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
       ]
     },
     {
@@ -9547,22 +10192,55 @@
           "name": "Charles Altura",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Tom Oren",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "TBD",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Jeremy Dutton",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-09",
       "doors": "7:00 PM",
       "ends": "2027-01-09T22:30:00-05:00",
       "genres": [
-        "guitar"
+        "bass",
+        "drums",
+        "guitar",
+        "piano"
       ],
       "id": "show-jazz-gallery-31292",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Saturday, January 9",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-09T19:00:00-05:00",
       "tickets": "https://jazzgallery.org/calendar/charles-altura-jan-09",
       "title": "Charles Altura",
@@ -9570,7 +10248,8 @@
       "venue": "jazz-gallery",
       "verdict": "unknown",
       "why": [
-        "Guitarist from Tigran Hamasyan's and Chick Corea's bands leading his own night; I know his playing as a sideman, not this band's book."
+        "near Tigran Hamasyan",
+        "Charles Altura, guitarist in Tigran Hamasyan's band and with Chick Corea, leads his own fluid contemporary quartet with Vijay Iyer's drummer Jeremy Dutton, so the pulse is modern and even-eighth with fusion at the edges."
       ]
     },
     {
@@ -9619,22 +10298,19 @@
       ],
       "id": "show-django-16534",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, January 9",
       "particulars": [
         "sets 7:30 PM · 9:15 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-09T19:30:00-05:00",
       "tickets": "https://www.thedjangonyc.com/events/manuel-valera-31/?selected_date=2027-01-09",
       "title": "Manuel Valera Quartet",
       "uid": "16534@nycjazz",
       "venue": "django",
       "verdict": "jazz",
-      "why": [
-        "near Avishai Cohen",
-        "Cuban pianist's quartet playing his arranged originals over Afro-Cuban and modern-jazz grooves; marked from his records, not this line-up."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -9703,7 +10379,7 @@
       "verdict": "unknown",
       "why": [
         "near Robert Glasper",
-        "Saxophonist and producer blending jazz with hip-hop, funk and vocoder R&B over steady grooves; marked from his records Velvet Portraits and Drones."
+        "Terrace Martin, the saxophonist and producer known from Velvet Portraits, Dinner Party and his work on Kendrick Lamar's records, plays hip-hop and funk grooves with keyboards and vocoder, central in sound but loose in form."
       ]
     },
     {
@@ -9891,6 +10567,91 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "César Orozco",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Ernesto Sanchez",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ivan Llanes",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jhair Sala",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jan Kus",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": false,
+          "name": "Kalí Rodríguez",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "9:00 PM",
+      "ends": "2027-01-09T23:45:00-05:00",
+      "genres": [
+        "bass",
+        "piano",
+        "trumpet"
+      ],
+      "id": "show-bar-lunatico-34469",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Saturday, January 9",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-09T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2025/12/20/csar-orozco-amp-sonahead-swyld-mt245-7pr4b-b9fya",
+      "title": "César Orozco & SonAhead",
+      "uid": "34469@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "unknown",
+      "why": [
+        "near Chick Corea",
+        "César Orozco, a Cuban-Venezuelan pianist known for Kamarata Jazz, leads a percussion-heavy sextet whose arranged originals likely mix Cuban and Venezuelan rhythm with jazz, judged from his idiom and the listed line-up."
+      ]
     },
     {
       "acts": [],
@@ -10329,7 +11090,7 @@
       "verdict": "unknown",
       "why": [
         "near Robert Glasper",
-        "Saxophonist and producer blending jazz with hip-hop, funk and vocoder R&B over steady grooves; marked from his records Velvet Portraits and Drones."
+        "Terrace Martin, the saxophonist and producer known from Velvet Portraits, Dinner Party and his work on Kendrick Lamar's records, plays hip-hop and funk grooves with keyboards and vocoder, central in sound but loose in form."
       ]
     },
     {
@@ -10677,7 +11438,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Alto saxophonist Logan Richardson mentoring pianist Nia Castro in an acoustic quartet; intense modern jazz, marked from his record Shift."
+        "Logan Richardson's alto music, known from Shift and Blues People, brings rock and hip-hop weight to post-bop, and Damion Reid's drumming adds intensity, but this is a one-off mentoring quartet with a soloist out front."
       ]
     },
     {
@@ -10953,6 +11714,78 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "Ely Perlman",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz",
+            "nujazz"
+          ],
+          "headliner": true,
+          "name": "Tim Watson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Paul \"Papabear\" Johnson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Dom Gervais",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-11",
+      "doors": "9:00 PM",
+      "ends": "2027-01-11T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "nujazz",
+        "bass",
+        "drums",
+        "guitar"
+      ],
+      "id": "show-bar-lunatico-34470",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Monday, January 11",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-11T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2027/1/11/ely-perlman-amp-friends-ft-tim-watson-paul-papa-bear-johnson-dom-gervais",
+      "title": "Ely Perlman & Friends ft. Tim Watson | Paul \"Papa Bear\" Johnson | Dom Gervais",
+      "uid": "34470@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-11",
       "doors": "9:30 PM",
@@ -11093,7 +11926,8 @@
       "venue": "roulette",
       "verdict": "unknown",
       "why": [
-        "Festival bill led by Damon Locks' Black Monument Ensemble: singers, samples and percussion in groove-based songs; marked from their record NOW."
+        "near Alabaster Deplume",
+        "Damon Locks's Black Monument Ensemble, known from Where Future Unfolds and NOW, sets a choir over samples and percussion grooves, with gospel-soul voices and poetry sharing the night, so it is strong on outside sources but a large vocal ensemble and not a small instrumental band."
       ]
     },
     {
@@ -11121,22 +11955,20 @@
       ],
       "id": "show-pocket-3397",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, January 12",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-12T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-30/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3397@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -11188,21 +12020,19 @@
       ],
       "id": "show-django-27293",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, January 12",
       "particulars": [
         "sets 7:00 PM · 8:45 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-12T19:00:00-05:00",
       "tickets": "https://www.thedjangonyc.com/events/helio-alves-33-copy/?selected_date=2027-01-12",
       "title": "Helio Alves Trio",
       "uid": "27293@nycjazz",
       "venue": "django",
       "verdict": "jazz",
-      "why": [
-        "Brazilian pianist's trio playing samba- and baião-based jazz with lyrical themes; known to me from his work in the Brazilian Trio."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -11225,7 +12055,8 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "Pianist-composer whose sectional, cinematic pieces mix acoustic jazz with keyboards; marked from his record Pure Heart, not tonight's quartet."
+        "near Vijay Iyer",
+        "James Carney is a pianist and composer of involved, through-arranged modern jazz with some electric keyboard colour, but the quartet's players are not printed, so this rests on his general idiom."
       ]
     },
     {
@@ -11362,7 +12193,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist's trio with Robert Hurst and Johnathan Blake playing her angular, arranged pieces over shifting grooves; marked from Run the Gauntlet."
+        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
       ]
     },
     {
@@ -11427,7 +12258,7 @@
       "venue": "the-stone",
       "verdict": "unknown",
       "why": [
-        "I do not know this act; the listing alone shows four singing multi-instrumentalists with Vietnamese and Middle Eastern instruments and synthesizer."
+        "An unfamiliar four-piece at The Stone, marked from the listing only: a small named group with synthesizer, sound effects, darbukka, Vietnamese guitar and drums and ryuteki flute central to the line-up."
       ]
     },
     {
@@ -11681,13 +12512,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "fusion"
+          ],
+          "headliner": true,
+          "name": "Xiomara Laugart",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-13",
       "doors": "7:00 PM",
       "ends": "2027-01-13T20:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "vocals"
+      ],
       "id": "show-arthurs-tavern-31525",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Wednesday, January 13",
       "particulars": [],
@@ -11697,7 +12543,7 @@
       "title": "Xiomara Laugart",
       "uid": "31525@nycjazz",
       "venue": "arthurs-tavern",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -11788,7 +12634,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist's trio with Robert Hurst and Johnathan Blake playing her angular, arranged pieces over shifting grooves; marked from Run the Gauntlet."
+        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
       ]
     },
     {
@@ -12103,21 +12949,19 @@
       ],
       "id": "show-lpr-2657",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, January 14",
       "particulars": [
         "Main Space"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-14T18:30:00-05:00",
       "tickets": "https://lpr.com/lpr_events/wjz27nyc/",
       "title": "Lakecia Benjamin, Sullivan Fortner, Tyreek McDole, Davell Crawford + Georgia Heers",
       "uid": "2657@nycjazz",
       "venue": "lpr",
       "verdict": "jazz",
-      "why": [
-        "A shared bill led off by alto saxophonist Lakecia Benjamin, whose band plays high-energy, funk-edged post-bop; marked from her record Phoenix."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -12243,7 +13087,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist-composer's trio with Sam Minaie on bass; composed, looping pieces near minimalism, marked from his records Filters and Abiding Memory."
+        "Phillip Golub is known as a composer-pianist of intricate, loop-minded new music, here in a trio with Tigran Hamasyan's former bassist Sam Minaie and the textural drummer Satoshi Takeishi; the marks rest on his general idiom, not on a record by this trio."
       ]
     },
     {
@@ -12269,22 +13113,19 @@
       ],
       "id": "show-django-19077",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, January 14",
       "particulars": [
         "sets 7:00 PM · 8:45 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-14T19:00:00-05:00",
       "tickets": "https://www.thedjangonyc.com/events/tyler-blanton-26/?selected_date=2027-01-14",
       "title": "Tyler Blanton Quartet",
       "uid": "19077@nycjazz",
       "venue": "django",
       "verdict": "jazz",
-      "why": [
-        "near Nate Wood",
-        "Vibraphonist whose record Gotham sets arranged originals over driving grooves; tonight's roster is not printed, so the marks follow that record."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -12579,7 +13420,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist's trio with Robert Hurst and Johnathan Blake playing her angular, arranged pieces over shifting grooves; marked from Run the Gauntlet."
+        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
       ]
     },
     {
@@ -12604,6 +13445,63 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "keys",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "BIGYUKI",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "experimental",
+            "fusion",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Jharis Yokley",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "9:00 PM",
+      "ends": "2027-01-14T23:45:00-05:00",
+      "genres": [
+        "experimental",
+        "fusion",
+        "jazz",
+        "drums",
+        "keys"
+      ],
+      "id": "show-bar-lunatico-34471",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Thursday, January 14",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-14T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2023/6/28/bigyuki-with-currency-k4h9g-yar9a-c3ec8-9259r-3jkds-258xk-9h9gs-frfrl-p4b9g-r36ps",
+      "title": "BIGYUKI X Jharis Yokley",
+      "uid": "34471@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": [
+        "near Robert Glasper",
+        "BIGYUKI's synth-heavy keyboards, known from his own records and his hip-hop work, meet Jharis Yokley's explosive drumming in an electric duo of beat music and electronica that builds hard but is a looser meeting of leaders than a through-arranged band."
+      ]
     },
     {
       "acts": [],
@@ -12995,7 +13893,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist's trio with Robert Hurst and Johnathan Blake playing her angular, arranged pieces over shifting grooves; marked from Run the Gauntlet."
+        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
       ]
     },
     {
@@ -13322,7 +14220,8 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "Berne's small bands play long, knotty, through-composed pieces that build to high intensity on angular lines; known from Snakeoil and later groups."
+        "near Mary Halvorson",
+        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
       ]
     },
     {
@@ -13498,7 +14397,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "Chordless saxophone trio mixing swing with hip-hop and Afro-Cuban rhythm in originals and reworked covers; known to me from their videos."
+        "near Kendrick Lamar",
+        "New Jazz Underground is a working chordless saxophone trio known for its hip-hop reworkings and originals, with bass and drums as loud as the horn, though its language stays rooted in swinging post-bop."
       ]
     },
     {
@@ -13588,7 +14488,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist's trio with Robert Hurst and Johnathan Blake playing her angular, arranged pieces over shifting grooves; marked from Run the Gauntlet."
+        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
       ]
     },
     {
@@ -13745,7 +14645,7 @@
       "verdict": "unknown",
       "why": [
         "near Robert Glasper",
-        "Vibraphonist Nikara Warren's project mixing jazz with hip-hop, R&B and funk, with rap and vocals; marked from the record Black Wall Street."
+        "Vibraphonist Nikara Warren's own project, known from her album Black Wall Street, sets jazz over hip-hop and R&B grooves with vocals, so the outside sources are strong but the metres are ordinary."
       ]
     },
     {
@@ -14164,7 +15064,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Pianist's trio with Robert Hurst and Johnathan Blake playing her angular, arranged pieces over shifting grooves; marked from Run the Gauntlet."
+        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
       ]
     },
     {
@@ -14890,22 +15790,20 @@
       ],
       "id": "show-pocket-3400",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, January 19",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-19T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-31/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3400@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -14936,22 +15834,20 @@
       ],
       "id": "show-birdland-3138",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, January 19",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
         "Birdland Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-19T19:00:00-05:00",
       "tickets": "https://www.birdlandjazz.com/tm-event/ms-lisa-fischer-featuring-orrin-evans-trio/",
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3138@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
-      "why": [
-        "Lisa Fischer sings rebuilt rock, soul and standards with wide dynamics, here with Orrin Evans's trio; a singer out front of a jazz trio."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -15143,13 +16039,13 @@
       ],
       "id": "show-blue-note-18698",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Tuesday, January 19",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-19T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/special-quartet-nir-felder-x-matt-penman-x-keith-carlock-featuring-chris-potter/",
       "title": "Special Quartet: Nir Felder × Matt Penman × Keith Carlock featuring Chris Potter",
@@ -15157,8 +16053,8 @@
       "venue": "blue-note",
       "verdict": "jazz",
       "why": [
-        "near Nate Wood",
-        "Nir Felder's rock-toned guitar trio with Chris Potter as guest; marked from Felder's records as a one-off meeting, even-eighth and loud."
+        "near Rudder",
+        "Keith Carlock, billed as a co-leader, was the drummer in Rudder and also played in Wayne Krantz's trio, and he joins Felder's rock-tinged guitar and Potter's intense tenor in a one-off meeting of leaders."
       ]
     },
     {
@@ -15239,6 +16135,127 @@
       "uid": "3536@nycjazz",
       "venue": "ornithology",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "Richard Julian",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trombone"
+          ],
+          "headliner": false,
+          "name": "J. Walter Hawkes",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "John Ellis",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": false,
+          "name": "Kenyatta Beasley",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "double-bass",
+            "electric-bass",
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Chris Morrissey",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Dan Rieser",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "jazz",
+            "vocal-jazz"
+          ],
+          "headliner": false,
+          "name": "Vanisha Gould",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Sami Stevens",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-19",
+      "doors": "9:00 PM",
+      "ends": "2027-01-19T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "vocal-jazz",
+        "bass",
+        "double-bass",
+        "drums",
+        "electric-bass",
+        "guitar",
+        "tenor-sax",
+        "trombone",
+        "trumpet",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-34472",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, January 19",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-19T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2025/3/27/richard-julian-band-ft-the-gentle-reminders-4af28-39s6h",
+      "title": "Richard Julian Band ft. The Gentle Reminders",
+      "uid": "34472@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -15503,31 +16520,44 @@
       ],
       "id": "show-birdland-3143",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, January 20",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
         "Birdland Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-20T19:00:00-05:00",
       "tickets": "https://www.birdlandjazz.com/tm-event/ms-lisa-fischer-featuring-orrin-evans-trio-3/",
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3143@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
-      "why": [
-        "Lisa Fischer sings rebuilt rock, soul and standards with wide dynamics, here with Orrin Evans's trio; a singer out front of a jazz trio."
-      ]
+      "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "fusion"
+          ],
+          "headliner": true,
+          "name": "Xiomara Laugart",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-20",
       "doors": "7:00 PM",
       "ends": "2027-01-20T20:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "fusion",
+        "vocals"
+      ],
       "id": "show-arthurs-tavern-31594",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Wednesday, January 20",
       "particulars": [],
@@ -15537,7 +16567,7 @@
       "title": "Xiomara Laugart",
       "uid": "31594@nycjazz",
       "venue": "arthurs-tavern",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -15790,6 +16820,74 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Tim Norton",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Jay Sawyer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabriel Guerrero",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone"
+          ],
+          "headliner": true,
+          "name": "Seth Trachy",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-20",
+      "doors": "9:00 PM",
+      "ends": "2027-01-20T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "piano",
+        "saxophone"
+      ],
+      "id": "show-bar-lunatico-34473",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 20",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-20T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2027/1/20/seth-trachy-quartet-ft-gabriel-guerrero-jay-sawyer-tim-norton",
+      "title": "Seth Trachy Quartet ft. Gabriel Guerrero | Jay Sawyer | Tim Norton",
+      "uid": "34473@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-20",
       "doors": "10:00 PM",
@@ -15968,22 +17066,20 @@
       ],
       "id": "show-birdland-3148",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, January 21",
       "particulars": [
         "sets 7:00 PM · 9:30 PM",
         "Birdland Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-21T19:00:00-05:00",
       "tickets": "https://www.birdlandjazz.com/tm-event/ms-lisa-fischer-featuring-orrin-evans-trio-5/",
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3148@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
-      "why": [
-        "Lisa Fischer sings rebuilt rock, soul and standards with wide dynamics, here with Orrin Evans's trio; a singer out front of a jazz trio."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -16302,6 +17398,88 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals"
+          ],
+          "headliner": true,
+          "name": "Sarah Cabral",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Guilherme Monteiro",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "percussion"
+          ],
+          "headliner": true,
+          "name": "Mauro Refosco",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Eduardo Belo",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Alex Kautz",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-21",
+      "doors": "9:00 PM",
+      "ends": "2027-01-21T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "guitar",
+        "percussion",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-34474",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 21",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-21T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2017/3/1/sarah-cabral-with-vitor-gonalves-c8l5c-xg4sw-7sfkc-f6erj-sbb4l-2jwg4-at7yl-p3j2d-kwss8-7rfcn-yy3c7-2sk2a-fhsbt-3dbt8-b8dtb-ascax-8d7s5",
+      "title": "Sarah Cabral w/Guilherme Monteiro | Mauro Refosco | Eduardo Belo | Alex Kautz",
+      "uid": "34474@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-21",
       "doors": "9:00 PM",
@@ -16559,12 +17737,12 @@
       "genres": [],
       "id": "show-lpr-2654",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, January 22",
       "particulars": [
         "Main Space"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-22T19:30:00-05:00",
       "tickets": "https://lpr.com/lpr_events/ca27nyc/",
       "title": "corto.alto",
@@ -16572,8 +17750,8 @@
       "venue": "lpr",
       "verdict": "unknown",
       "why": [
-        "near Jaga Jazzist",
-        "corto.alto is Liam Shortall's Glasgow band, known from 'Bad With Names': jazz horns over broken-beat, dub and electronic production."
+        "near Snarky Puppy",
+        "Liam Shortall's Glasgow band, known from the album Bad with Names, plays his own produced and arranged pieces on broken-beat, hip-hop and electronic grooves with horn themes and strong builds, though mostly in ordinary metres."
       ]
     },
     {
@@ -16779,7 +17957,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "Katalyst is an Inglewood collective mixing soul jazz, funk and hip-hop, known from their Jazz Is Dead record; a large groove band."
+        "near Robert Glasper",
+        "Going by their general idiom, this Los Angeles collective plays its own jazz-funk with hip-hop and soul at the centre, a large group riding level even-eighth grooves rather than intricate written metres."
       ]
     },
     {
@@ -16867,22 +18046,126 @@
       ],
       "id": "show-birdland-3153",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Friday, January 22",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
         "Birdland Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-22T20:30:00-05:00",
       "tickets": "https://www.birdlandjazz.com/tm-event/ms-lisa-fischer-featuring-orrin-evans-trio-7/",
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3153@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
-      "why": [
-        "Lisa Fischer sings rebuilt rock, soul and standards with wide dynamics, here with Orrin Evans's trio; a singer out front of a jazz trio."
-      ]
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals"
+          ],
+          "headliner": false,
+          "name": "Leah Siegel",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "percussion"
+          ],
+          "headliner": false,
+          "name": "Moses Patrou",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Chris Cheek",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "keys"
+          ],
+          "headliner": false,
+          "name": "Andrew Sherman",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": false,
+          "name": "Luca Benedetti",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "soul"
+          ],
+          "headliner": false,
+          "name": "Tony Mason",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Andy Hess",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "9:00 PM",
+      "ends": "2027-01-22T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "soul",
+        "bass",
+        "drums",
+        "guitar",
+        "keys",
+        "percussion",
+        "saxophone",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-34475",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-22T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2024/3/3/brooklyn-boogaloo-blowout-tg9sm-hh87z-6d37h-g6dhm-mr35x-na8kc-fw89l",
+      "title": "Brooklyn Boogaloo Blowout",
+      "uid": "34475@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": []
     },
     {
       "acts": [],
@@ -17055,7 +18338,8 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "Berne's small bands play long, knotty, through-composed pieces that build to high intensity on angular lines; known from Snakeoil and later groups."
+        "near Mary Halvorson",
+        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
       ]
     },
     {
@@ -17438,7 +18722,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "Katalyst is an Inglewood collective mixing soul jazz, funk and hip-hop, known from their Jazz Is Dead record; a large groove band."
+        "near Robert Glasper",
+        "Going by their general idiom, this Los Angeles collective plays its own jazz-funk with hip-hop and soul at the centre, a large group riding level even-eighth grooves rather than intricate written metres."
       ]
     },
     {
@@ -17492,22 +18777,20 @@
       ],
       "id": "show-birdland-3158",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, January 23",
       "particulars": [
         "sets 8:30 PM · 10:30 PM",
         "Birdland Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-23T20:30:00-05:00",
       "tickets": "https://www.birdlandjazz.com/tm-event/ms-lisa-fischer-featuring-orrin-evans-trio-9/",
       "title": "Ms. Lisa Fischer featuring Orrin Evans Trio",
       "uid": "3158@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
-      "why": [
-        "Lisa Fischer sings rebuilt rock, soul and standards with wide dynamics, here with Orrin Evans's trio; a singer out front of a jazz trio."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -18009,7 +19292,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "Katalyst is an Inglewood collective mixing soul jazz, funk and hip-hop, known from their Jazz Is Dead record; a large groove band."
+        "near Robert Glasper",
+        "Going by their general idiom, this Los Angeles collective plays its own jazz-funk with hip-hop and soul at the centre, a large group riding level even-eighth grooves rather than intricate written metres."
       ]
     },
     {
@@ -18168,6 +19452,28 @@
       "uid": "3166@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-25",
+      "doors": "7:00 PM",
+      "ends": "2027-01-25T20:30:00-05:00",
+      "genres": [],
+      "id": "show-birdland-33782",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 25",
+      "particulars": [
+        "Birdland Jazz Club"
+      ],
+      "pick": null,
+      "starts": "2027-01-25T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/an-evening-with-liz-gillies-2/",
+      "title": "AN EVENING WITH LIZ GILLIES",
+      "uid": "33782@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -18502,19 +19808,17 @@
       "genres": [],
       "id": "show-iridium-3660",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Monday, January 25",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-25T20:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/he-ed-palermo-big-band-iridium-tickets/14447074",
       "title": "Ed Palermo Big Band: What's So Damn Funny?",
       "uid": "3660@nycjazz",
       "venue": "iridium",
       "verdict": "unknown",
-      "why": [
-        "Ed Palermo's big band plays his detailed charts of Frank Zappa and other rock writers, known from its records; a large band, loud and intricate."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -18681,22 +19985,20 @@
       ],
       "id": "show-pocket-3404",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, January 26",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-01-26T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-32/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3404@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -18803,13 +20105,13 @@
       "genres": [],
       "id": "show-blue-note-7930",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Tuesday, January 26",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-26T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/",
       "title": "Stanley Clarke",
@@ -18818,7 +20120,7 @@
       "verdict": "unknown",
       "why": [
         "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "Stanley Clarke leads an electric fusion band with the bass out front, known from 'School Days' onward; funk-rock grooves and big builds."
+        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
       ]
     },
     {
@@ -19097,13 +20399,13 @@
       "genres": [],
       "id": "show-blue-note-7898",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Wednesday, January 27",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-27T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/",
       "title": "Stanley Clarke",
@@ -19112,7 +20414,7 @@
       "verdict": "unknown",
       "why": [
         "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "Stanley Clarke leads an electric fusion band with the bass out front, known from 'School Days' onward; funk-rock grooves and big builds."
+        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
       ]
     },
     {
@@ -19563,13 +20865,13 @@
       "genres": [],
       "id": "show-blue-note-7888",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Thursday, January 28",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-28T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/",
       "title": "Stanley Clarke",
@@ -19578,7 +20880,7 @@
       "verdict": "unknown",
       "why": [
         "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "Stanley Clarke leads an electric fusion band with the bass out front, known from 'School Days' onward; funk-rock grooves and big builds."
+        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
       ]
     },
     {
@@ -20033,13 +21335,13 @@
       "genres": [],
       "id": "show-blue-note-7931",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, January 29",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-29T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/",
       "title": "Stanley Clarke",
@@ -20048,7 +21350,7 @@
       "verdict": "unknown",
       "why": [
         "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "Stanley Clarke leads an electric fusion band with the bass out front, known from 'School Days' onward; funk-rock grooves and big builds."
+        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
       ]
     },
     {
@@ -20339,7 +21641,8 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "Berne's small bands play long, knotty, through-composed pieces that build to high intensity on angular lines; known from Snakeoil and later groups."
+        "near Mary Halvorson",
+        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
       ]
     },
     {
@@ -20622,13 +21925,13 @@
       "genres": [],
       "id": "show-blue-note-7885",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Saturday, January 30",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-30T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/",
       "title": "Stanley Clarke",
@@ -20637,7 +21940,7 @@
       "verdict": "unknown",
       "why": [
         "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "Stanley Clarke leads an electric fusion band with the bass out front, known from 'School Days' onward; funk-rock grooves and big builds."
+        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
       ]
     },
     {
@@ -21120,13 +22423,13 @@
       "genres": [],
       "id": "show-blue-note-7914",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Sunday, January 31",
       "particulars": [
         "sets 8:00 PM · 10:30 PM",
         "Blue Note Jazz Club"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-01-31T20:00:00-05:00",
       "tickets": "https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/",
       "title": "Stanley Clarke",
@@ -21135,7 +22438,7 @@
       "verdict": "unknown",
       "why": [
         "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "Stanley Clarke leads an electric fusion band with the bass out front, known from 'School Days' onward; funk-rock grooves and big builds."
+        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
       ]
     },
     {
@@ -21595,22 +22898,20 @@
       ],
       "id": "show-pocket-3406",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, February 2",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-02T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-33/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3406@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -21662,7 +22963,7 @@
       "verdict": "jazz",
       "why": [
         "near Wayne Krantz",
-        "Electric jazz-rock fusion: bop lines and rock guitar over funk and swing, with long solo builds; marked from Stern's records and live band."
+        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
       ]
     },
     {
@@ -21925,7 +23226,7 @@
       "verdict": "jazz",
       "why": [
         "near Wayne Krantz",
-        "Electric jazz-rock fusion: bop lines and rock guitar over funk and swing, with long solo builds; marked from Stern's records and live band."
+        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
       ]
     },
     {
@@ -21949,8 +23250,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "Statman's long-standing trio joins Hasidic melody, klezmer and bluegrass to open jazz improvising on clarinet and mandolin; known from his records."
+        "Andy Statman's long-running trio with Jim Whitney and Larry Eagle mixes klezmer and Hasidic melody with bluegrass and free-leaning jazz on clarinet and mandolin, strong on folk tunes but loose in form."
       ]
     },
     {
@@ -22253,8 +23553,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Esperanza Spalding",
-        "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
+        "near Robert Glasper",
+        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
       ]
     },
     {
@@ -22307,7 +23607,7 @@
       "verdict": "jazz",
       "why": [
         "near Wayne Krantz",
-        "Electric jazz-rock fusion: bop lines and rock guitar over funk and swing, with long solo builds; marked from Stern's records and live band."
+        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
       ]
     },
     {
@@ -22385,10 +23685,10 @@
       ],
       "id": "show-the-stone-3592",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Thursday, February 4",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-02-04T20:30:00-05:00",
       "tickets": "http://thestonenyc.com/calendar.php?month=2",
       "title": "Jon Madof Trio",
@@ -22396,8 +23696,8 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Tigran Hamasyan",
-        "Electric guitar trio playing Jewish melodies with a rock rhythm section; marked from Madof's Rashanim records, as this line-up is new to me."
+        "near Avishai Cohen Trio",
+        "Madof is known from his power trio Rashanim, which puts Jewish melody over rock grooves with loud builds, and this trio with Fruchter and Rappaport is read in that idiom."
       ]
     },
     {
@@ -22483,8 +23783,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Esperanza Spalding",
-        "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
+        "near Robert Glasper",
+        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
       ]
     },
     {
@@ -22532,7 +23832,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "A singer and multi-instrumentalist's R&B and indie-pop songs with some jazz playing; marked from the Blue Note album Karpeh."
+        "near Robert Glasper",
+        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
       ]
     },
     {
@@ -22607,7 +23908,7 @@
       "verdict": "jazz",
       "why": [
         "near Wayne Krantz",
-        "Electric jazz-rock fusion: bop lines and rock guitar over funk and swing, with long solo builds; marked from Stern's records and live band."
+        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
       ]
     },
     {
@@ -22618,19 +23919,17 @@
       "genres": [],
       "id": "show-iridium-3662",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Friday, February 5",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-05T20:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/special-efx-featuring-chieli-minucci-iridium-tickets/14404564",
       "title": "Special EFX featuring Chieli Minucci",
       "uid": "3662@nycjazz",
       "venue": "iridium",
       "verdict": "unknown",
-      "why": [
-        "Guitar-led contemporary jazz with pop-cast themes over even grooves and world percussion; marked from Special EFX's records."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -22698,12 +23997,12 @@
       "genres": [],
       "id": "show-barbes-31791",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, February 5",
       "particulars": [
         "$22.90"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-02-05T22:00:00-05:00",
       "tickets": "https://www.viewcy.com/event/big_lazy_55",
       "title": "Big Lazy",
@@ -22711,7 +24010,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "Stephen Ulrich's guitar trio plays composed noir instrumentals drawing on twang, surf and film music, guitar in front; known from their records."
+        "Big Lazy, known from its records, is Stephen Ulrich's working instrumental guitar trio playing compact, tuneful noir originals drawn from surf, twang and film music, with rock and slow-groove time rather than odd metres."
       ]
     },
     {
@@ -22819,8 +24118,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Esperanza Spalding",
-        "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
+        "near Robert Glasper",
+        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
       ]
     },
     {
@@ -22868,7 +24167,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "A singer and multi-instrumentalist's R&B and indie-pop songs with some jazz playing; marked from the Blue Note album Karpeh."
+        "near Robert Glasper",
+        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
       ]
     },
     {
@@ -22965,7 +24265,7 @@
       "verdict": "jazz",
       "why": [
         "near Wayne Krantz",
-        "Electric jazz-rock fusion: bop lines and rock guitar over funk and swing, with long solo builds; marked from Stern's records and live band."
+        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
       ]
     },
     {
@@ -23051,7 +24351,7 @@
       "verdict": "jazz",
       "why": [
         "near Avishai Cohen",
-        "Guitar, saxophone, bass, drums and percussion from New York's Jewish-music scene; marked from Madof's Zion80 and Wall's Hasidic New Wave."
+        "Madof leads a quintet of players from New York's radical Jewish music scene, and from Rashanim and Zion80 one expects Jewish melody over rock and Afrobeat grooves, though this particular line-up is known only from the listing."
       ]
     },
     {
@@ -23190,8 +24490,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Esperanza Spalding",
-        "A singer-bassist's band playing her own songs across funk, soul and jazz; marked from The Omnichord Real Book and her live band."
+        "near Robert Glasper",
+        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
       ]
     },
     {
@@ -23239,7 +24539,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "A singer and multi-instrumentalist's R&B and indie-pop songs with some jazz playing; marked from the Blue Note album Karpeh."
+        "near Robert Glasper",
+        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
       ]
     },
     {
@@ -23701,22 +25002,20 @@
       ],
       "id": "show-pocket-3408",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, February 9",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-09T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-36/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3408@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -23762,7 +25061,8 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "A bassist-composer's band playing his intricate originals; marked from the record Disciplinary Architecture, as no roster is printed."
+        "near Kurt Rosenwinkel",
+        "Bassist Matt Pavolka's own quartet plays his knotty, metrically shifting originals in the Brooklyn modern-jazz idiom; judged from his general work as a bassist-composer, since no roster is printed."
       ]
     },
     {
@@ -23862,7 +25162,7 @@
       "venue": "the-stone",
       "verdict": "unknown",
       "why": [
-        "Four players on laptops; I do not know the act, so only the listing is marked: a small group with electronics at its centre."
+        "Four unfamiliar players all on laptops at The Stone; only the listing was relied on, and it shows a small group with electronics at its centre."
       ]
     },
     {
@@ -24215,12 +25515,12 @@
       ],
       "id": "show-jazz-gallery-3263",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Thursday, February 11",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-02-11T19:00:00-05:00",
       "tickets": "https://jazzgallery.org/calendar/stephan-crump-passerine-feb-11-2027",
       "title": "Stephan Crump's Passerine - Album Release",
@@ -24229,7 +25529,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Vijay Iyer's longtime bassist leads a quartet with trumpet, reeds and percussion; marked from his Rhombal and Rosetta Trio records, not this album."
+        "Stephan Crump, long the bassist in Vijay Iyer's trio, leads a chordless quartet in his own compositions; marked from his other bands and the roster, as the Passerine record itself is not one I know."
       ]
     },
     {
@@ -24452,7 +25752,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "A singer and multi-instrumentalist's R&B and indie-pop songs with some jazz playing; marked from the Blue Note album Karpeh."
+        "near Robert Glasper",
+        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
       ]
     },
     {
@@ -24648,19 +25949,17 @@
       "genres": [],
       "id": "show-iridium-3663",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Friday, February 12",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-12T20:30:00-05:00",
       "tickets": "https://www.ticketweb.com/search?q=jeff+lorber&loc=new-york-ny",
       "title": "Jeff Lorber",
       "uid": "3663@nycjazz",
       "venue": "iridium",
       "verdict": "unknown",
-      "why": [
-        "Keyboard-led jazz-funk fusion: tight funk grooves, riff themes and solos at an even level; marked from Jeff Lorber Fusion records."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -24747,7 +26046,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "Saxophone with synthesizers, percussion, drums and Stephan Crump on bass; marked from Grand's records and the line-up, not this group."
+        "Saxophonist María Grand, known for M-Base-leaning work around Steve Coleman, meets synthesizers, hand percussion and Iyer's former bassist Stephan Crump in what looks like a one-off, largely open Stone date."
       ]
     },
     {
@@ -24856,7 +26155,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "A singer and multi-instrumentalist's R&B and indie-pop songs with some jazz playing; marked from the Blue Note album Karpeh."
+        "near Robert Glasper",
+        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
       ]
     },
     {
@@ -25179,7 +26479,8 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "A singer and multi-instrumentalist's R&B and indie-pop songs with some jazz playing; marked from the Blue Note album Karpeh."
+        "near Robert Glasper",
+        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
       ]
     },
     {
@@ -25690,22 +26991,20 @@
       ],
       "id": "show-pocket-3410",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, February 16",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-16T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-34/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3410@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -25729,8 +27028,8 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "A Cameroonian bassist and singer's songs, joining Central African melody to jazz-fusion grooves; marked from his records and live band."
+        "near Victor Wooten",
+        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
       ]
     },
     {
@@ -25880,7 +27179,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "A trumpeter-composer whose bands play his own arranged pieces with folk and hymn strains; no roster printed, marked from his quintet records."
+        "near Donny McCaslin",
+        "Trumpeter Dave Douglas, known from his many records of original small-group writing with folk and electronic edges; no roster or project is printed, so this marks his usual working band, composed but led by the horn and only partly groove-built."
       ]
     },
     {
@@ -25905,8 +27205,8 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "A Cameroonian bassist and singer's songs, joining Central African melody to jazz-fusion grooves; marked from his records and live band."
+        "near Victor Wooten",
+        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
       ]
     },
     {
@@ -25977,20 +27277,17 @@
       ],
       "id": "show-the-stone-3599",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, February 17",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-17T20:30:00-05:00",
       "tickets": "http://thestonenyc.com/calendar.php?month=2",
       "title": "Duo",
       "uid": "3599@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz",
-      "why": [
-        "near Tigran Hamasyan",
-        "Violin and voice rooted in Arabic maqam with piano, harpsichord and synthesizers; marked from Chaker's Sarafand records, not this duo."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -26098,7 +27395,8 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "A trumpeter-composer whose bands play his own arranged pieces with folk and hymn strains; no roster printed, marked from his quintet records."
+        "near Donny McCaslin",
+        "Trumpeter Dave Douglas, known from his many records of original small-group writing with folk and electronic edges; no roster or project is printed, so this marks his usual working band, composed but led by the horn and only partly groove-built."
       ]
     },
     {
@@ -26123,8 +27421,8 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "A Cameroonian bassist and singer's songs, joining Central African melody to jazz-fusion grooves; marked from his records and live band."
+        "near Victor Wooten",
+        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
       ]
     },
     {
@@ -26270,19 +27568,17 @@
       ],
       "id": "show-ornithology-3537",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, February 18",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-18T21:00:00-05:00",
       "tickets": null,
       "title": "Duduka Da Fonseca Trio",
       "uid": "3537@nycjazz",
       "venue": "ornithology",
       "verdict": "jazz",
-      "why": [
-        "A Brazilian jazz trio: samba and bossa rhythms under songs by Brazilian composers and originals; marked from the trio's records."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -26489,7 +27785,8 @@
       "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": [
-        "A drummer's band playing her tuneful, groove-based compositions, here as a septet with a new line-up; marked from its records."
+        "near The Bad Plus",
+        "Drummer Allison Miller's own band, known from records such as Otis Was a Polar Bear and Glitter Wolf, plays arranged, groove-driven originals with high energy, here in an enlarged seven-piece line-up closer to modern jazz than to rock or electronica."
       ]
     },
     {
@@ -26636,8 +27933,8 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "A Cameroonian bassist and singer's songs, joining Central African melody to jazz-fusion grooves; marked from his records and live band."
+        "near Victor Wooten",
+        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
       ]
     },
     {
@@ -26738,8 +28035,8 @@
       "venue": "jazz-gallery",
       "verdict": "unknown",
       "why": [
-        "near Nate Wood",
-        "An electronic trio of wind synth, keys and drums with samples plus a second EWI; marked from Colón's band Secret Mall and the line-up."
+        "near Louis Cole and Genevieve Artadi",
+        "Saxophonist Alfredo Colón is known for his EWI and electric projects, and the listing of two EWIs, diosynth, key bass and samples points to an electronic groove band, though this particular project is judged mainly from the line-up."
       ]
     },
     {
@@ -26912,19 +28209,17 @@
       ],
       "id": "show-the-stone-3602",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, February 20",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-20T20:30:00-05:00",
       "tickets": "http://thestonenyc.com/calendar.php?month=2",
       "title": "Penumbra III",
       "uid": "3602@nycjazz",
       "venue": "the-stone",
       "verdict": "jazz",
-      "why": [
-        "Composed pieces for piano, harpsichord and synthesizers, intricate and electronic in cast; marked from the Penumbra record with Lillinger."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -26948,8 +28243,8 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "A Cameroonian bassist and singer's songs, joining Central African melody to jazz-fusion grooves; marked from his records and live band."
+        "near Victor Wooten",
+        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
       ]
     },
     {
@@ -27306,22 +28601,20 @@
       ],
       "id": "show-pocket-3412",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, February 23",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$25"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-23T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/arturo-ofarrill-the-afro-latin-jazz-orchestra-35/",
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3412@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
-      "why": [
-        "A large Afro-Latin jazz orchestra playing through-arranged works on Afro-Cuban rhythm; known from its records, and a big band rather than a small unit."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -27387,21 +28680,19 @@
       ],
       "id": "show-village-vanguard-2896",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Tuesday, February 23",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-23T20:00:00-05:00",
       "tickets": "https://vv.squadup.com/artists",
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2896@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz",
-      "why": [
-        "A suite after James Weldon Johnson's novel: long written lines for two horns over even-eighth time, cool in temper; marked from the record."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -27411,22 +28702,20 @@
       "genres": [],
       "id": "show-pocket-31502",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, February 24",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$30"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-24T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/brandee-younger-2/",
       "title": "Brandee Younger",
       "uid": "31502@nycjazz",
       "venue": "pocket",
       "verdict": "unknown",
-      "why": [
-        "A harpist's trio in the line of Dorothy Ashby and Alice Coltrane with soul and hip-hop grooves; marked from Brand New Life."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -27491,21 +28780,19 @@
       ],
       "id": "show-village-vanguard-2897",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Wednesday, February 24",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-24T20:00:00-05:00",
       "tickets": "https://vv.squadup.com/artists",
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2897@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz",
-      "why": [
-        "A suite after James Weldon Johnson's novel: long written lines for two horns over even-eighth time, cool in temper; marked from the record."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -27605,22 +28892,20 @@
       "genres": [],
       "id": "show-pocket-31489",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, February 25",
       "particulars": [
         "sets 7:00 PM · 9:00 PM",
         "$30"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-25T19:00:00-05:00",
       "tickets": "https://thepocketnyc.com/event/brandee-younger-2/",
       "title": "Brandee Younger",
       "uid": "31489@nycjazz",
       "venue": "pocket",
       "verdict": "unknown",
-      "why": [
-        "A harpist's trio in the line of Dorothy Ashby and Alice Coltrane with soul and hip-hop grooves; marked from Brand New Life."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -27685,21 +28970,19 @@
       ],
       "id": "show-village-vanguard-2898",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Thursday, February 25",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-25T20:00:00-05:00",
       "tickets": "https://vv.squadup.com/artists",
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2898@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz",
-      "why": [
-        "A suite after James Weldon Johnson's novel: long written lines for two horns over even-eighth time, cool in temper; marked from the record."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -27813,7 +29096,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "A trumpeter's quartet playing his own through-shaped pieces, from hushed to fierce, with hip-hop at the edges; marked from his Blue Note records."
+        "Judged on his long-running quartet and records such as On the Tender Spot of Every Calloused Moment, this is original, elastic music with wide dynamics and hip-hop at the edges, though the pulse is often loose rather than a written groove."
       ]
     },
     {
@@ -27864,22 +29147,19 @@
       ],
       "id": "show-jazz-gallery-3265",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Friday, February 26",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-26T19:00:00-05:00",
       "tickets": "https://jazzgallery.org/calendar/yuhan-su-feb-26-2027",
       "title": "Yuhan Su: Sundog",
       "uid": "3265@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "jazz",
-      "why": [
-        "near Vijay Iyer",
-        "A vibraphonist's trio with Dezron Douglas and Tyshawn Sorey playing her intricate pieces; marked from Liberated Gesture, not this project."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -27922,21 +29202,19 @@
       ],
       "id": "show-village-vanguard-2899",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Friday, February 26",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-26T20:00:00-05:00",
       "tickets": "https://vv.squadup.com/artists",
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2899@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz",
-      "why": [
-        "A suite after James Weldon Johnson's novel: long written lines for two horns over even-eighth time, cool in temper; marked from the record."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -28022,7 +29300,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "A trumpeter's quartet playing his own through-shaped pieces, from hushed to fierce, with hip-hop at the edges; marked from his Blue Note records."
+        "Judged on his long-running quartet and records such as On the Tender Spot of Every Calloused Moment, this is original, elastic music with wide dynamics and hip-hop at the edges, though the pulse is often loose rather than a written groove."
       ]
     },
     {
@@ -28073,22 +29351,19 @@
       ],
       "id": "show-jazz-gallery-19103",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, February 27",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-27T19:00:00-05:00",
       "tickets": "https://jazzgallery.org/calendar/yuhan-su-feb-26-2027",
       "title": "Yuhan Su: Sundog",
       "uid": "19103@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "jazz",
-      "why": [
-        "near Vijay Iyer",
-        "A vibraphonist's trio with Dezron Douglas and Tyshawn Sorey playing her intricate pieces; marked from Liberated Gesture, not this project."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -28098,22 +29373,19 @@
       "genres": [],
       "id": "show-barbes-2755",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, February 27",
       "particulars": [
         "$22.90"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-27T20:00:00-05:00",
       "tickets": "https://www.viewcy.com/event/lucian_ban_and_mat_ma_22",
       "title": "Lucian Ban and Mat Maneri: TRANSYLVANIAN DANCE",
       "uid": "2755@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "near Tigran Hamasyan",
-        "Piano and viola reworking Transylvanian folk songs Bartók collected, with vamps and laments; marked from the ECM record Transylvanian Dance."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -28156,21 +29428,19 @@
       ],
       "id": "show-village-vanguard-2900",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, February 27",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-27T20:00:00-05:00",
       "tickets": "https://vv.squadup.com/artists",
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2900@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz",
-      "why": [
-        "A suite after James Weldon Johnson's novel: long written lines for two horns over even-eighth time, cool in temper; marked from the record."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -28316,7 +29586,7 @@
       "verdict": "jazz",
       "why": [
         "near Vijay Iyer",
-        "A trumpeter's quartet playing his own through-shaped pieces, from hushed to fierce, with hip-hop at the edges; marked from his Blue Note records."
+        "Judged on his long-running quartet and records such as On the Tender Spot of Every Calloused Moment, this is original, elastic music with wide dynamics and hip-hop at the edges, though the pulse is often loose rather than a written groove."
       ]
     },
     {
@@ -28360,21 +29630,19 @@
       ],
       "id": "show-village-vanguard-2901",
       "label": "JAZZ",
-      "liking": "maybe",
+      "liking": null,
       "night": "Sunday, February 28",
       "particulars": [
         "sets 8:00 PM · 10:00 PM"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-02-28T20:00:00-05:00",
       "tickets": "https://vv.squadup.com/artists",
       "title": "Mark Turner Quintet: Autobiography of an Ex-Colored Man",
       "uid": "2901@nycjazz",
       "venue": "village-vanguard",
       "verdict": "jazz",
-      "why": [
-        "A suite after James Weldon Johnson's novel: long written lines for two horns over even-eighth time, cool in temper; marked from the record."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -28478,8 +29746,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "Statman's long-standing trio joins Hasidic melody, klezmer and bluegrass to open jazz improvising on clarinet and mandolin; known from his records."
+        "Andy Statman's long-running trio with Jim Whitney and Larry Eagle mixes klezmer and Hasidic melody with bluegrass and free-leaning jazz on clarinet and mandolin, strong on folk tunes but loose in form."
       ]
     },
     {
@@ -28566,7 +29833,7 @@
       "verdict": "unknown",
       "why": [
         "near Robert Glasper",
-        "A trumpeter's band joining Chicago hard bop to hip-hop and R&B grooves; no roster printed, marked from Modern Flows and his Blacktet."
+        "Known from Modern Flows and his Blacktet, trumpeter Hill sets lyrical original tunes over hip-hop and R&B grooves, close to Glasper but in ordinary metres and with a soloist up front."
       ]
     },
     {
@@ -28597,12 +29864,12 @@
       "genres": [],
       "id": "show-barbes-31819",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, March 5",
       "particulars": [
         "$22.90"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-03-05T22:00:00-05:00",
       "tickets": "https://www.viewcy.com/event/big_lazy_56",
       "title": "Big Lazy",
@@ -28610,7 +29877,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "Stephen Ulrich's guitar trio plays composed noir instrumentals drawing on twang, surf and film music, guitar in front; known from their records."
+        "Big Lazy, known from its records, is Stephen Ulrich's working instrumental guitar trio playing compact, tuneful noir originals drawn from surf, twang and film music, with rock and slow-groove time rather than odd metres."
       ]
     },
     {
@@ -28658,7 +29925,7 @@
       "verdict": "unknown",
       "why": [
         "near Robert Glasper",
-        "A trumpeter's band joining Chicago hard bop to hip-hop and R&B grooves; no roster printed, marked from Modern Flows and his Blacktet."
+        "Known from Modern Flows and his Blacktet, trumpeter Hill sets lyrical original tunes over hip-hop and R&B grooves, close to Glasper but in ordinary metres and with a soloist up front."
       ]
     },
     {
@@ -28684,7 +29951,7 @@
       "verdict": "unknown",
       "why": [
         "near Robert Glasper",
-        "A trumpeter's band joining Chicago hard bop to hip-hop and R&B grooves; no roster printed, marked from Modern Flows and his Blacktet."
+        "Known from Modern Flows and his Blacktet, trumpeter Hill sets lyrical original tunes over hip-hop and R&B grooves, close to Glasper but in ordinary metres and with a soloist up front."
       ]
     },
     {
@@ -28876,7 +30143,8 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "A saxophone, organ and drums trio playing short originals in a surf-rock and vintage R&B vein; marked from Here's Hearing Things."
+        "near Rudder",
+        "Hearing Things is the Brooklyn trio of Matt Bauder, JP Schlegelmilch and Vinnie Sperrazza, known from its own records: sax, organ and drums playing original surf, garage and vintage R&B grooves that are catchy and danceable but in plain metres and fairly level."
       ]
     },
     {
@@ -28937,8 +30205,8 @@
       "venue": "roulette",
       "verdict": "unknown",
       "why": [
-        "near Esbjörn Svensson",
-        "Ambarchi, Berthling and Werliin: long hypnotic pieces on cycling bass ostinatos with treated guitar; marked from the Ghosted records."
+        "near Jaga Jazzist",
+        "Known from the Ghosted records on Drag City, the trio builds long pieces on Berthling's repeating, often odd-metre bass ostinatos with Werliin's layered drums and Ambarchi's electronically treated guitar, hypnotic rather than climactic and with little theme; the second set is a freer meeting of improvisers."
       ]
     },
     {
@@ -29255,7 +30523,7 @@
       "verdict": "unknown",
       "why": [
         "near Vijay Iyer",
-        "A composer's nonet: interlocking rhythmic patterns and new-music textures, written through; marked from Clockwise and Idiom, not this album."
+        "Anna Webber, known from Clockwise and Idiom, writes through-composed music on intricate cycles and polyrhythm with a contemporary-classical edge, but this is a nine-piece ensemble with abstract rather than singable lines."
       ]
     },
     {
@@ -29317,7 +30585,7 @@
       "verdict": "unknown",
       "why": [
         "near Avishai Cohen",
-        "A guitarist whose bands draw on Balkan and other folk melody and metre; marked from his earlier records, as I do not know this project."
+        "Guitarist Brad Shepik is known from the Tiny Bell Trio, Pachora and his own records for Balkan and Middle Eastern melody in odd metres, but the Amblur project itself is unfamiliar and no roster is printed, so the marks rest on his general idiom."
       ]
     },
     {
@@ -29504,22 +30772,19 @@
       "genres": [],
       "id": "show-barbes-2757",
       "label": "UNFILED",
-      "liking": "maybe",
+      "liking": null,
       "night": "Saturday, March 27",
       "particulars": [
         "$22.90"
       ],
-      "pick": "MAYBE",
+      "pick": null,
       "starts": "2027-03-27T20:00:00-04:00",
       "tickets": "https://www.viewcy.com/event/lucian_ban_and_mat_ma_23",
       "title": "Lucian Ban and Mat Maneri: TRANSYLVANIAN DANCE",
       "uid": "2757@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "near Tigran Hamasyan",
-        "Piano and viola reworking Transylvanian folk songs Bartók collected, with vamps and laments; marked from the ECM record Transylvanian Dance."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -29688,7 +30953,8 @@
       "venue": "lpr",
       "verdict": "unknown",
       "why": [
-        "Shabaka Hutchings on flutes and reeds with electronics, meditative folk-like melody over gentle pulse; marked from Perceive Its Beauty."
+        "near Alabaster Deplume",
+        "Shabaka Hutchings, known from Sons of Kemet and The Comet Is Coming, now leads under his own name with shakuhachi and other flutes, electronics and beats, a more meditative and looser music than those groove bands."
       ]
     },
     {
@@ -29866,7 +31132,7 @@
       "ahead": "80 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -29874,7 +31140,7 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -29882,15 +31148,15 @@
       "ahead": "96 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
     {
-      "ahead": "4 shows ahead",
+      "ahead": "16 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -29898,15 +31164,15 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
     {
-      "ahead": "155 shows ahead",
+      "ahead": "156 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -29914,7 +31180,7 @@
       "ahead": "58 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -29922,7 +31188,7 @@
       "ahead": "6 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -29930,7 +31196,7 @@
       "ahead": "7 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -29938,7 +31204,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -29946,7 +31212,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -29954,7 +31220,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -29970,7 +31236,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -29986,7 +31252,7 @@
       "ahead": "16 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -29994,7 +31260,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -30002,7 +31268,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -30010,7 +31276,7 @@
       "ahead": "19 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -30018,7 +31284,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -30026,7 +31292,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -30034,7 +31300,7 @@
       "ahead": "17 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -30042,7 +31308,7 @@
       "ahead": "56 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -30050,7 +31316,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -30058,7 +31324,7 @@
       "ahead": "25 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -30066,7 +31332,7 @@
       "ahead": "65 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -30074,7 +31340,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -30082,7 +31348,7 @@
       "ahead": "65 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -30090,7 +31356,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -30098,7 +31364,7 @@
       "ahead": "36 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 7:23 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
