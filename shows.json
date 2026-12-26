@@ -439,28 +439,6 @@
     {
       "acts": [],
       "date": "2026-12-26",
-      "doors": "3:00 PM",
-      "ends": "2026-12-26T16:30:00-05:00",
-      "genres": [],
-      "id": "show-barbes-31810",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Saturday, December 26",
-      "particulars": [
-        "$21.84"
-      ],
-      "pick": null,
-      "starts": "2026-12-26T15:00:00-05:00",
-      "tickets": "https://www.viewcy.com/event/dirty_desmonds_35",
-      "title": "Dirty Desmonds",
-      "uid": "31810@nycjazz",
-      "venue": "barbes",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-26",
       "doors": "5:30 PM",
       "ends": "2026-12-27T00:00:00-05:00",
       "genres": [],
@@ -479,112 +457,6 @@
       "uid": "222@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alto-sax",
-            "flute",
-            "soprano-sax",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Tia Fuller",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alto-sax",
-            "flute",
-            "saxophone",
-            "tenor-sax",
-            "bebop",
-            "hard-bop",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Vincent Herring",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano"
-          ],
-          "headliner": true,
-          "name": "Eric Scott Reed",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "double-bass",
-            "hard-bop",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Gerald Cannon",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums",
-            "free-jazz",
-            "fusion",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Willie Jones III",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-26",
-      "doors": "6:00 PM",
-      "ends": "2026-12-26T23:30:00-05:00",
-      "genres": [
-        "bebop",
-        "free-jazz",
-        "fusion",
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "alto-sax",
-        "bass",
-        "double-bass",
-        "drums",
-        "flute",
-        "piano",
-        "saxophone",
-        "soprano-sax",
-        "tenor-sax"
-      ],
-      "id": "show-smoke-31280",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Saturday, December 26",
-      "particulars": [
-        "sets 6:00 PM · 8:00 PM · 10:00 PM"
-      ],
-      "pick": null,
-      "starts": "2026-12-26T18:00:00-05:00",
-      "tickets": "https://tickets.smokejazz.com/shows/13843/2026-12-26",
-      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Tia Fuller with the Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed",
-      "uid": "31280@nycjazz",
-      "venue": "smoke",
-      "verdict": "jazz",
       "why": []
     },
     {
@@ -623,8 +495,7 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "near Slow Six",
-        "Dana Lyn is a Brooklyn violinist and composer who joins Irish traditional fiddle to chamber and experimental writing, known from Mother Octopus and her duo with Kyle Sanna; folk melody and composed form are strong, but no band is printed and the grooves are gentler than the anchors'."
+        "near Slow Six"
       ]
     },
     {
@@ -949,9 +820,7 @@
       "uid": "3232@nycjazz",
       "venue": "dizzys",
       "verdict": "unknown",
-      "why": [
-        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -1175,6 +1044,112 @@
         {
           "filing": "strong",
           "genres": [
+            "alto-sax",
+            "flute",
+            "soprano-sax",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Tia Fuller",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax",
+            "flute",
+            "saxophone",
+            "tenor-sax",
+            "bebop",
+            "hard-bop",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Vincent Herring",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Eric Scott Reed",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "double-bass",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Gerald Cannon",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "free-jazz",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Willie Jones III",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-26",
+      "doors": "8:00 PM",
+      "ends": "2026-12-26T23:30:00-05:00",
+      "genres": [
+        "bebop",
+        "free-jazz",
+        "fusion",
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "double-bass",
+        "drums",
+        "flute",
+        "piano",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax"
+      ],
+      "id": "show-smoke-31280",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, December 26",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM"
+      ],
+      "pick": null,
+      "starts": "2026-12-26T20:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13843/2026-12-26",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: Tia Fuller with the Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed",
+      "uid": "31280@nycjazz",
+      "venue": "smoke",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "saxophone"
           ],
           "headliner": false,
@@ -1303,8 +1278,7 @@
       "venue": "bar-bayeux",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Pianist Marta Sanchez writes contrapuntal, metrically shifting originals for her quintet records such as SAAM, and alto player Alex LoRe shares that modern idiom; it is intricate acoustic jazz with little from outside the tradition, and the rhythm section is not printed."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -1568,8 +1542,7 @@
       "venue": "bar-lunatico",
       "verdict": "jazz",
       "why": [
-        "near Avishai Cohen",
-        "Flutist Itai Kriss's Telavana blends Afro-Cuban groove with Middle Eastern and Israeli melody, known from its self-titled record; it shares the bassist Cohen's melodic sources and Latin undertow, but plays them as dance-minded Latin jazz with solos."
+        "near Avishai Cohen"
       ]
     },
     {
@@ -2078,9 +2051,7 @@
       "uid": "3233@nycjazz",
       "venue": "dizzys",
       "verdict": "unknown",
-      "why": [
-        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -2204,7 +2175,7 @@
       ],
       "date": "2026-12-27",
       "doors": "6:00 PM",
-      "ends": "2026-12-27T21:30:00-05:00",
+      "ends": "2026-12-27T23:30:00-05:00",
       "genres": [
         "bebop",
         "contemporary",
@@ -2230,7 +2201,7 @@
       "liking": null,
       "night": "Sunday, December 27",
       "particulars": [
-        "sets 6:00 PM · 8:00 PM"
+        "sets 6:00 PM · 8:00 PM · 10:00 PM"
       ],
       "pick": null,
       "starts": "2026-12-27T18:00:00-05:00",
@@ -3350,9 +3321,7 @@
       "uid": "3234@nycjazz",
       "venue": "dizzys",
       "verdict": "unknown",
-      "why": [
-        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -3399,8 +3368,7 @@
       "venue": "zinc-bar",
       "verdict": "unknown",
       "why": [
-        "near The Bad Plus",
-        "ELEW is Eric Lewis, the pianist known for percussive solo 'rockjazz' covers, but his trio record with Reginald Veal and Jeff 'Tain' Watts leans to hard-driving swing, so the rock sits at the edges and the intensity is the main draw."
+        "near The Bad Plus"
       ]
     },
     {
@@ -4122,9 +4090,7 @@
       "uid": "3235@nycjazz",
       "venue": "dizzys",
       "verdict": "unknown",
-      "why": [
-        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -4408,8 +4374,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Potter's quartet with Craig Taborn, Scott Colley and Marcus Gilmore: muscular post-bop with long builds, as on Got the Keys to the Kingdom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -4714,9 +4679,7 @@
       "uid": "3236@nycjazz",
       "venue": "dizzys",
       "verdict": "unknown",
-      "why": [
-        "The Jazz at Lincoln Center bassist's nonet plays his own Afro-Latin jazz, known from The Bronx Pyramid and Dizzy Con Clave: clave-driven, horn-heavy and well arranged, but closer to a Latin big band than to a small band working as one instrument."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -4784,8 +4747,7 @@
       "venue": "django",
       "verdict": "unknown",
       "why": [
-        "near Wayne Krantz",
-        "Fima Ephron is the electric bassist of Lost Tribe and Screaming Headless Torsos, so his own band most likely plays groove-based, rock- and funk-inflected originals, though the listing prints no roster to confirm it."
+        "near Wayne Krantz"
       ]
     },
     {
@@ -4951,8 +4913,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Potter's quartet with Craig Taborn, Scott Colley and Marcus Gilmore: muscular post-bop with long builds, as on Got the Keys to the Kingdom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -5514,8 +5475,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Potter's quartet with Craig Taborn, Scott Colley and Marcus Gilmore: muscular post-bop with long builds, as on Got the Keys to the Kingdom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -5607,8 +5567,7 @@
       "venue": "bar-lunatico",
       "verdict": "jazz",
       "why": [
-        "near Shakti",
-        "Saha Gnawa sets Benjaafar's guembri and Gnawa chant cycles against Freedman's drums and Lindner's synths, so layered trance ostinatos inside an electric jazz band build to high intensity, though the material is largely traditional song."
+        "near Shakti"
       ]
     },
     {
@@ -6138,8 +6097,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Potter's quartet with Craig Taborn, Scott Colley and Marcus Gilmore: muscular post-bop with long builds, as on Got the Keys to the Kingdom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -6162,9 +6120,7 @@
       "uid": "31811@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Big Lazy, known from its records, is Stephen Ulrich's working instrumental guitar trio playing compact, tuneful noir originals drawn from surf, twang and film music, with rock and slow-groove time rather than odd metres."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -6268,8 +6224,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Donny McCaslin",
-        "Bassist Dezron Douglas leads a post-bop-rooted quartet with the like Donny McCaslin featured on sax rather than leading; the late Phish after-party slot and Adam Rogers's guitar suggest groove and intensity, judged from the players' known work and not from a record of this project."
+        "near Donny McCaslin"
       ]
     },
     {
@@ -6382,8 +6337,7 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -6677,8 +6631,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Potter's quartet with Craig Taborn, Scott Colley and Marcus Gilmore: muscular post-bop with long builds, as on Got the Keys to the Kingdom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -7144,8 +7097,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Potter's quartet with Craig Taborn, Scott Colley and Marcus Gilmore: muscular post-bop with long builds, as on Got the Keys to the Kingdom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -7321,8 +7273,7 @@
       "venue": "bar-lunatico",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Trumpeter Wayne Tucker's sextet plays his own tuneful, groove-based pieces with pop, funk and soul in them, good-natured and catchy but built around soloists more than written odd-metre rhythm; judged from his general idiom."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -7545,8 +7496,7 @@
       "venue": "zinc-bar",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Alto saxophonist and composer whose bands Alula and Portals build pieces on intricate shifting rhythm, synths at the edges; known from those records."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -7961,9 +7911,7 @@
       "uid": "34466@nycjazz",
       "venue": "bar-lunatico",
       "verdict": "unknown",
-      "why": [
-        "Kora player Yacouba Sissoko leads a Mandé group of kora, n'goni, talking drum, bass and drums, with interlocking ostinatos and singable folk melody, but it plays its home tradition rather than fusing it into a jazz band."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -8251,8 +8199,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Cory Henry, organist and keyboardist on Snarky Puppy's records, leads his own gospel-rooted funk and soul with synths and long, rising jams, known from his Funk Apostles band and The Revival."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -8559,8 +8506,7 @@
       "venue": "terraza-7",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "Bassist Pedro Giraudo's tango quartet, known from its records such as Vigor Tanguero, plays through-composed contemporary tango with singable melody and tight ensemble writing, though its rhythm is tango marcato and not odd-metre groove."
+        "near Avishai Cohen"
       ]
     },
     {
@@ -8665,8 +8611,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Cory Henry, organist and keyboardist on Snarky Puppy's records, leads his own gospel-rooted funk and soul with synths and long, rising jams, known from his Funk Apostles band and The Revival."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -8689,9 +8634,7 @@
       "uid": "31747@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Andy Statman's long-running trio with Jim Whitney and Larry Eagle mixes klezmer and Hasidic melody with bluegrass and free-leaning jazz on clarinet and mandolin, strong on folk tunes but loose in form."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -9111,8 +9054,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Cory Henry, organist and keyboardist on Snarky Puppy's records, leads his own gospel-rooted funk and soul with synths and long, rising jams, known from his Funk Apostles band and The Revival."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -9156,8 +9098,7 @@
       "venue": "iridium",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Mark Lettieri, long-time Snarky Puppy guitarist, leads his own instrumental band in riff-built funk and rock originals, known from records such as Spark and Echo and Deep: The Baritone Sessions."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -9770,8 +9711,7 @@
       "venue": "terraza-7",
       "verdict": "jazz",
       "why": [
-        "near Chick Corea",
-        "Known from his trio records and New Cuban Express, Valera plays his own tightly arranged Cuban-rooted piano trio music with even-eighth grooves and some odd metres, though the language stays close to modern Latin jazz."
+        "near Chick Corea"
       ]
     },
     {
@@ -9898,8 +9838,7 @@
       "venue": "iridium",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Mark Lettieri, long-time Snarky Puppy guitarist, leads his own instrumental band in riff-built funk and rock originals, known from records such as Spark and Echo and Deep: The Baritone Sessions."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -10100,8 +10039,7 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -10248,8 +10186,7 @@
       "venue": "jazz-gallery",
       "verdict": "unknown",
       "why": [
-        "near Tigran Hamasyan",
-        "Charles Altura, guitarist in Tigran Hamasyan's band and with Chick Corea, leads his own fluid contemporary quartet with Vijay Iyer's drummer Jeremy Dutton, so the pulse is modern and even-eighth with fusion at the edges."
+        "near Tigran Hamasyan"
       ]
     },
     {
@@ -10378,8 +10315,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Terrace Martin, the saxophonist and producer known from Velvet Portraits, Dinner Party and his work on Kendrick Lamar's records, plays hip-hop and funk grooves with keyboards and vocoder, central in sound but loose in form."
+        "near Robert Glasper"
       ]
     },
     {
@@ -10649,8 +10585,7 @@
       "venue": "bar-lunatico",
       "verdict": "unknown",
       "why": [
-        "near Chick Corea",
-        "César Orozco, a Cuban-Venezuelan pianist known for Kamarata Jazz, leads a percussion-heavy sextet whose arranged originals likely mix Cuban and Venezuelan rhythm with jazz, judged from his idiom and the listed line-up."
+        "near Chick Corea"
       ]
     },
     {
@@ -11089,8 +11024,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Terrace Martin, the saxophonist and producer known from Velvet Portraits, Dinner Party and his work on Kendrick Lamar's records, plays hip-hop and funk grooves with keyboards and vocoder, central in sound but loose in form."
+        "near Robert Glasper"
       ]
     },
     {
@@ -11437,8 +11371,7 @@
       "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Logan Richardson's alto music, known from Shift and Blues People, brings rock and hip-hop weight to post-bop, and Damion Reid's drumming adds intensity, but this is a one-off mentoring quartet with a soloist out front."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -11926,8 +11859,7 @@
       "venue": "roulette",
       "verdict": "unknown",
       "why": [
-        "near Alabaster Deplume",
-        "Damon Locks's Black Monument Ensemble, known from Where Future Unfolds and NOW, sets a choir over samples and percussion grooves, with gospel-soul voices and poetry sharing the night, so it is strong on outside sources but a large vocal ensemble and not a small instrumental band."
+        "near Alabaster Deplume"
       ]
     },
     {
@@ -12055,8 +11987,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Vijay Iyer",
-        "James Carney is a pianist and composer of involved, through-arranged modern jazz with some electric keyboard colour, but the quartet's players are not printed, so this rests on his general idiom."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -12192,8 +12123,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -12257,9 +12187,7 @@
       "uid": "3611@nycjazz",
       "venue": "the-stone",
       "verdict": "unknown",
-      "why": [
-        "An unfamiliar four-piece at The Stone, marked from the listing only: a small named group with synthesizer, sound effects, darbukka, Vietnamese guitar and drums and ryuteki flute central to the line-up."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -12633,8 +12561,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -12842,8 +12769,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Freely improvised guitar duo, abstract and without a set pulse or themes; marked from their duo record Traversing Orbits."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -13086,8 +13012,7 @@
       "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Phillip Golub is known as a composer-pianist of intricate, loop-minded new music, here in a trio with Tigran Hamasyan's former bassist Sam Minaie and the textural drummer Satoshi Takeishi; the marks rest on his general idiom, not on a record by this trio."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -13419,8 +13344,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -13499,8 +13423,7 @@
       "venue": "bar-lunatico",
       "verdict": "jazz",
       "why": [
-        "near Robert Glasper",
-        "BIGYUKI's synth-heavy keyboards, known from his own records and his hip-hop work, meet Jharis Yokley's explosive drumming in an electric duo of beat music and electronica that builds hard but is a looser meeting of leaders than a through-arranged band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -13576,8 +13499,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Improvised guitar duo drawing on rock, noise and free jazz without a fixed pulse; marked from both players' records, as no programme is printed."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -13892,8 +13814,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -14087,8 +14008,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "An improvised guitar duo with Mary Halvorson in her Stone residency, abstract and without a set pulse; marked from her duo records, as the other guitarist is new to me."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -14220,8 +14140,7 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -14397,8 +14316,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Kendrick Lamar",
-        "New Jazz Underground is a working chordless saxophone trio known for its hip-hop reworkings and originals, with bass and drums as loud as the horn, though its language stays rooted in swinging post-bop."
+        "near Kendrick Lamar"
       ]
     },
     {
@@ -14487,8 +14405,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -14644,8 +14561,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Vibraphonist Nikara Warren's own project, known from her album Black Wall Street, sets jazz over hip-hop and R&B grooves with vocals, so the outside sources are strong but the metres are ordinary."
+        "near Robert Glasper"
       ]
     },
     {
@@ -14702,8 +14618,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Two guitarists in a quiet, lyrical duo with effects at the edges; marked from their duo record The Maid with the Flaxen Hair."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -14972,8 +14887,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Vijay Iyer leads a quartet with no players printed; marked from his trio and sextet records, where cycles and polyrhythm carry the pieces."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -15063,8 +14977,7 @@
       "venue": "village-vanguard",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Kris Davis's trio with Robert Hurst and Johnathan Blake, known from Run the Gauntlet, plays her own angular, rhythmically layered pieces with prepared-piano touches as a tight unit, but with abstract themes instead of singable ones."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -15761,8 +15674,7 @@
       "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "A vinyl listening session with drummer Justin Brown and Vijay Iyer, going by the series title; records are played, so no performance is marked."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -16053,8 +15965,7 @@
       "venue": "blue-note",
       "verdict": "jazz",
       "why": [
-        "near Rudder",
-        "Keith Carlock, billed as a co-leader, was the drummer in Rudder and also played in Wayne Krantz's trio, and he joins Felder's rock-tinged guitar and Potter's intense tenor in a one-off meeting of leaders."
+        "near Rudder"
       ]
     },
     {
@@ -16487,8 +16398,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Drummer Marcus Gilmore, of Vijay Iyer's trio, leads his own project; marked from his layered polyrhythmic playing, as I do not know this band."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -16717,8 +16627,7 @@
       "venue": "blue-note",
       "verdict": "jazz",
       "why": [
-        "near Nate Wood",
-        "Nir Felder's trio plays his rock-toned, song-like pieces over Keith Carlock's backbeat; marked from Felder's records 'Golden Age' and 'III'."
+        "near Nate Wood"
       ]
     },
     {
@@ -17033,8 +16942,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Drummer Marcus Gilmore, of Vijay Iyer's trio, leads his own project; marked from his layered polyrhythmic playing, as I do not know this band."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -17233,8 +17141,7 @@
       "venue": "blue-note",
       "verdict": "jazz",
       "why": [
-        "near Nate Wood",
-        "Nir Felder's rock-toned writing with Kneebody's Ben Wendel on saxophone and Keith Carlock on drums; marked from their records, not this project."
+        "near Nate Wood"
       ]
     },
     {
@@ -17750,8 +17657,7 @@
       "venue": "lpr",
       "verdict": "unknown",
       "why": [
-        "near Snarky Puppy",
-        "Liam Shortall's Glasgow band, known from the album Bad with Names, plays his own produced and arranged pieces on broken-beat, hip-hop and electronic grooves with horn themes and strong builds, though mostly in ordinary metres."
+        "near Snarky Puppy"
       ]
     },
     {
@@ -17957,8 +17863,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Going by their general idiom, this Los Angeles collective plays its own jazz-funk with hip-hop and soul at the centre, a large group riding level even-eighth grooves rather than intricate written metres."
+        "near Robert Glasper"
       ]
     },
     {
@@ -18338,8 +18243,7 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -18722,8 +18626,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Going by their general idiom, this Los Angeles collective plays its own jazz-funk with hip-hop and soul at the centre, a large group riding level even-eighth grooves rather than intricate written metres."
+        "near Robert Glasper"
       ]
     },
     {
@@ -19292,8 +19195,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Going by their general idiom, this Los Angeles collective plays its own jazz-funk with hip-hop and soul at the centre, a large group riding level even-eighth grooves rather than intricate written metres."
+        "near Robert Glasper"
       ]
     },
     {
@@ -20119,8 +20021,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
+        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty"
       ]
     },
     {
@@ -20413,8 +20314,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
+        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty"
       ]
     },
     {
@@ -20879,8 +20779,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
+        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty"
       ]
     },
     {
@@ -21349,8 +21248,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
+        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty"
       ]
     },
     {
@@ -21641,8 +21539,7 @@
       "venue": "barbes",
       "verdict": "jazz",
       "why": [
-        "near Mary Halvorson",
-        "Tim Berne's small groups, known from Snakeoil and Science Friction, play long, knotty composed forms that build to high intensity, but the lines are abstract rather than singable and the pulse often dissolves."
+        "near Mary Halvorson"
       ]
     },
     {
@@ -21939,8 +21836,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
+        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty"
       ]
     },
     {
@@ -22437,8 +22333,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty",
-        "The Return to Forever bassist, one third of the Rite of Strings trio among his likes, leads his own band in bass-forward electric and acoustic fusion with funk and rock grooves and high-intensity playing."
+        "near Stanley Clarke, Al Di Meola & Jean-Luc Ponty"
       ]
     },
     {
@@ -22962,8 +22857,7 @@
       "venue": "birdland",
       "verdict": "jazz",
       "why": [
-        "near Wayne Krantz",
-        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
+        "near Wayne Krantz"
       ]
     },
     {
@@ -23225,8 +23119,7 @@
       "venue": "birdland",
       "verdict": "jazz",
       "why": [
-        "near Wayne Krantz",
-        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
+        "near Wayne Krantz"
       ]
     },
     {
@@ -23249,9 +23142,7 @@
       "uid": "31818@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Andy Statman's long-running trio with Jim Whitney and Larry Eagle mixes klezmer and Hasidic melody with bluegrass and free-leaning jazz on clarinet and mandolin, strong on folk tunes but loose in form."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -23553,8 +23444,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
+        "near Robert Glasper"
       ]
     },
     {
@@ -23606,8 +23496,7 @@
       "venue": "birdland",
       "verdict": "jazz",
       "why": [
-        "near Wayne Krantz",
-        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
+        "near Wayne Krantz"
       ]
     },
     {
@@ -23696,8 +23585,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Avishai Cohen Trio",
-        "Madof is known from his power trio Rashanim, which puts Jewish melody over rock grooves with loud builds, and this trio with Fruchter and Rappaport is read in that idiom."
+        "near Avishai Cohen Trio"
       ]
     },
     {
@@ -23783,8 +23671,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
+        "near Robert Glasper"
       ]
     },
     {
@@ -23832,8 +23719,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -23907,8 +23793,7 @@
       "venue": "birdland",
       "verdict": "jazz",
       "why": [
-        "near Wayne Krantz",
-        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
+        "near Wayne Krantz"
       ]
     },
     {
@@ -24009,9 +23894,7 @@
       "uid": "31791@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Big Lazy, known from its records, is Stephen Ulrich's working instrumental guitar trio playing compact, tuneful noir originals drawn from surf, twang and film music, with rock and slow-groove time rather than odd metres."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -24118,8 +24001,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
+        "near Robert Glasper"
       ]
     },
     {
@@ -24167,8 +24049,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -24264,8 +24145,7 @@
       "venue": "birdland",
       "verdict": "jazz",
       "why": [
-        "near Wayne Krantz",
-        "Stern's long-running fusion band, known from his records and live sets, plays his own tunes with rock guitar and funk backbeats, building hard, but as heads with a queue of solos rather than composed grooves."
+        "near Wayne Krantz"
       ]
     },
     {
@@ -24350,8 +24230,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Avishai Cohen",
-        "Madof leads a quintet of players from New York's radical Jewish music scene, and from Rashanim and Zion80 one expects Jewish melody over rock and Afrobeat grooves, though this particular line-up is known only from the listing."
+        "near Avishai Cohen"
       ]
     },
     {
@@ -24490,8 +24369,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Meshell Ndegeocello's working band, known from The Omnichord Real Book, builds arranged songs on bass-led funk, soul and hip-hop grooves, though it is centred on voices and simmers more than it erupts."
+        "near Robert Glasper"
       ]
     },
     {
@@ -24539,8 +24417,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -25061,8 +24938,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Kurt Rosenwinkel",
-        "Bassist Matt Pavolka's own quartet plays his knotty, metrically shifting originals in the Brooklyn modern-jazz idiom; judged from his general work as a bassist-composer, since no roster is printed."
+        "near Kurt Rosenwinkel"
       ]
     },
     {
@@ -25161,9 +25037,7 @@
       "uid": "31675@nycjazz",
       "venue": "the-stone",
       "verdict": "unknown",
-      "why": [
-        "Four unfamiliar players all on laptops at The Stone; only the listing was relied on, and it shows a small group with electronics at its centre."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -25528,8 +25402,7 @@
       "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Stephan Crump, long the bassist in Vijay Iyer's trio, leads a chordless quartet in his own compositions; marked from his other bands and the roster, as the Passerine record itself is not one I know."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -25752,8 +25625,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -26045,8 +25917,7 @@
       "venue": "the-stone",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Saxophonist María Grand, known for M-Base-leaning work around Steve Coleman, meets synthesizers, hand percussion and Iyer's former bassist Stephan Crump in what looks like a one-off, largely open Stone date."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -26155,8 +26026,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -26479,8 +26349,7 @@
       "venue": "blue-note",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Cautious Clay is a singer, flutist and saxophonist whose Blue Note album Karpeh mixes R&B, indie pop and jazz, with singable songs over even grooves but a voice in front of a backing band."
+        "near Robert Glasper"
       ]
     },
     {
@@ -27028,8 +26897,7 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Victor Wooten",
-        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
+        "near Victor Wooten"
       ]
     },
     {
@@ -27179,8 +27047,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Donny McCaslin",
-        "Trumpeter Dave Douglas, known from his many records of original small-group writing with folk and electronic edges; no roster or project is printed, so this marks his usual working band, composed but led by the horn and only partly groove-built."
+        "near Donny McCaslin"
       ]
     },
     {
@@ -27205,8 +27072,7 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Victor Wooten",
-        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
+        "near Victor Wooten"
       ]
     },
     {
@@ -27395,8 +27261,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Donny McCaslin",
-        "Trumpeter Dave Douglas, known from his many records of original small-group writing with folk and electronic edges; no roster or project is printed, so this marks his usual working band, composed but led by the horn and only partly groove-built."
+        "near Donny McCaslin"
       ]
     },
     {
@@ -27421,8 +27286,7 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Victor Wooten",
-        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
+        "near Victor Wooten"
       ]
     },
     {
@@ -27785,8 +27649,7 @@
       "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": [
-        "near The Bad Plus",
-        "Drummer Allison Miller's own band, known from records such as Otis Was a Polar Bear and Glitter Wolf, plays arranged, groove-driven originals with high energy, here in an enlarged seven-piece line-up closer to modern jazz than to rock or electronica."
+        "near The Bad Plus"
       ]
     },
     {
@@ -27933,8 +27796,7 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Victor Wooten",
-        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
+        "near Victor Wooten"
       ]
     },
     {
@@ -28035,8 +27897,7 @@
       "venue": "jazz-gallery",
       "verdict": "unknown",
       "why": [
-        "near Louis Cole and Genevieve Artadi",
-        "Saxophonist Alfredo Colón is known for his EWI and electric projects, and the listing of two EWIs, diosynth, key bass and samples points to an electronic groove band, though this particular project is judged mainly from the line-up."
+        "near Louis Cole and Genevieve Artadi"
       ]
     },
     {
@@ -28243,8 +28104,7 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": [
-        "near Victor Wooten",
-        "Cameroonian bassist and singer Richard Bona, known from his own records and his work with Pat Metheny, plays singable West African song over Afro-Latin and funk grooves with his voice and bass in front."
+        "near Victor Wooten"
       ]
     },
     {
@@ -29095,8 +28955,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Judged on his long-running quartet and records such as On the Tender Spot of Every Calloused Moment, this is original, elastic music with wide dynamics and hip-hop at the edges, though the pulse is often loose rather than a written groove."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -29299,8 +29158,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Judged on his long-running quartet and records such as On the Tender Spot of Every Calloused Moment, this is original, elastic music with wide dynamics and hip-hop at the edges, though the pulse is often loose rather than a written groove."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -29585,8 +29443,7 @@
       "venue": "pocket",
       "verdict": "jazz",
       "why": [
-        "near Vijay Iyer",
-        "Judged on his long-running quartet and records such as On the Tender Spot of Every Calloused Moment, this is original, elastic music with wide dynamics and hip-hop at the edges, though the pulse is often loose rather than a written groove."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -29745,9 +29602,7 @@
       "uid": "31754@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Andy Statman's long-running trio with Jim Whitney and Larry Eagle mixes klezmer and Hasidic melody with bluegrass and free-leaning jazz on clarinet and mandolin, strong on folk tunes but loose in form."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -29832,8 +29687,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Known from Modern Flows and his Blacktet, trumpeter Hill sets lyrical original tunes over hip-hop and R&B grooves, close to Glasper but in ordinary metres and with a soloist up front."
+        "near Robert Glasper"
       ]
     },
     {
@@ -29876,9 +29730,7 @@
       "uid": "31819@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
-      "why": [
-        "Big Lazy, known from its records, is Stephen Ulrich's working instrumental guitar trio playing compact, tuneful noir originals drawn from surf, twang and film music, with rock and slow-groove time rather than odd metres."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -29924,8 +29776,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Known from Modern Flows and his Blacktet, trumpeter Hill sets lyrical original tunes over hip-hop and R&B grooves, close to Glasper but in ordinary metres and with a soloist up front."
+        "near Robert Glasper"
       ]
     },
     {
@@ -29950,8 +29801,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Robert Glasper",
-        "Known from Modern Flows and his Blacktet, trumpeter Hill sets lyrical original tunes over hip-hop and R&B grooves, close to Glasper but in ordinary metres and with a soloist up front."
+        "near Robert Glasper"
       ]
     },
     {
@@ -30057,8 +29907,7 @@
       "venue": "pocket",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "A Cuban drummer's quartet: his own tightly arranged pieces on layered claves and shifting metres; marked from the Sí o Sí Quartet records."
+        "near Avishai Cohen"
       ]
     },
     {
@@ -30143,8 +29992,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Rudder",
-        "Hearing Things is the Brooklyn trio of Matt Bauder, JP Schlegelmilch and Vinnie Sperrazza, known from its own records: sax, organ and drums playing original surf, garage and vintage R&B grooves that are catchy and danceable but in plain metres and fairly level."
+        "near Rudder"
       ]
     },
     {
@@ -30205,8 +30053,7 @@
       "venue": "roulette",
       "verdict": "unknown",
       "why": [
-        "near Jaga Jazzist",
-        "Known from the Ghosted records on Drag City, the trio builds long pieces on Berthling's repeating, often odd-metre bass ostinatos with Werliin's layered drums and Ambarchi's electronically treated guitar, hypnotic rather than climactic and with little theme; the second set is a freer meeting of improvisers."
+        "near Jaga Jazzist"
       ]
     },
     {
@@ -30522,8 +30369,7 @@
       "venue": "roulette",
       "verdict": "unknown",
       "why": [
-        "near Vijay Iyer",
-        "Anna Webber, known from Clockwise and Idiom, writes through-composed music on intricate cycles and polyrhythm with a contemporary-classical edge, but this is a nine-piece ensemble with abstract rather than singable lines."
+        "near Vijay Iyer"
       ]
     },
     {
@@ -30584,8 +30430,7 @@
       "venue": "barbes",
       "verdict": "unknown",
       "why": [
-        "near Avishai Cohen",
-        "Guitarist Brad Shepik is known from the Tiny Bell Trio, Pachora and his own records for Balkan and Middle Eastern melody in odd metres, but the Amblur project itself is unfamiliar and no roster is printed, so the marks rest on his general idiom."
+        "near Avishai Cohen"
       ]
     },
     {
@@ -30677,8 +30522,7 @@
       "venue": "lpr",
       "verdict": "unknown",
       "why": [
-        "near Nate Wood",
-        "A Los Angeles quintet building interlocking synth, guitar and saxophone loops over motorik grooves, largely improvised; marked from its records."
+        "near Nate Wood"
       ]
     },
     {
@@ -30953,8 +30797,7 @@
       "venue": "lpr",
       "verdict": "unknown",
       "why": [
-        "near Alabaster Deplume",
-        "Shabaka Hutchings, known from Sons of Kemet and The Comet Is Coming, now leads under his own name with shakuhachi and other flutes, electronics and beats, a more meditative and looser music than those groove bands."
+        "near Alabaster Deplume"
       ]
     },
     {
@@ -30998,8 +30841,7 @@
       "venue": "lpr",
       "verdict": "unknown",
       "why": [
-        "near GoGo Penguin",
-        "A Manchester piano trio playing composed, electronica-derived grooves with minimalist piano and long builds; marked from its records."
+        "near GoGo Penguin"
       ]
     },
     {
@@ -31100,9 +30942,7 @@
       "uid": "3559@nycjazz",
       "venue": "ibeam",
       "verdict": "jazz",
-      "why": [
-        "A mandolin, violin and bass trio playing Joe Brent's through-written pieces between chamber music, folk and jazz; marked from Omegah."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -31132,7 +30972,7 @@
       "ahead": "80 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -31140,15 +30980,15 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
     {
-      "ahead": "96 shows ahead",
+      "ahead": "95 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -31156,7 +30996,7 @@
       "ahead": "16 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -31164,7 +31004,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -31172,7 +31012,7 @@
       "ahead": "156 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -31180,7 +31020,7 @@
       "ahead": "58 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -31188,7 +31028,7 @@
       "ahead": "6 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -31196,7 +31036,7 @@
       "ahead": "7 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -31204,7 +31044,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -31212,7 +31052,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -31220,7 +31060,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -31236,7 +31076,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -31252,7 +31092,7 @@
       "ahead": "16 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -31260,7 +31100,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -31268,7 +31108,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -31276,7 +31116,7 @@
       "ahead": "19 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -31284,7 +31124,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -31292,7 +31132,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -31300,7 +31140,7 @@
       "ahead": "17 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -31308,7 +31148,7 @@
       "ahead": "56 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -31316,7 +31156,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -31324,7 +31164,7 @@
       "ahead": "25 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -31332,7 +31172,7 @@
       "ahead": "65 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -31340,7 +31180,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -31348,7 +31188,7 @@
       "ahead": "65 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -31356,7 +31196,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -31364,7 +31204,7 @@
       "ahead": "36 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
