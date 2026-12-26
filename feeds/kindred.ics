@@ -8,598 +8,6 @@ X-WR-CALNAME:NYC Jazz · soul\, funk & Latin too
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:3026@nycjazz
-DTSTAMP:20261224T234940Z
-DTSTART:20261224T183000Z
-DTEND:20261224T200000Z
-SUMMARY:The World Famous Harlem Gospel Choir @ Blue Note
-LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:Sets: 1:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.
- bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-70/
-URL:https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospe
- l-choir-70/
-END:VEVENT
-BEGIN:VEVENT
-UID:31620@nycjazz
-DTSTAMP:20261224T235009Z
-DTSTART:20261224T193000Z
-DTEND:20261224T210000Z
-SUMMARY:Closed 24th-25th - HAPPY HOLIDAYS! @ Bar Bayeux
-LOCATION:Bar Bayeux\, 1066 Nostrand Ave\, Brooklyn\, NY 11225
-DESCRIPTION:Sets: 2:30 PM\nRoster: Closed 24th-25th (HAPPY HOLIDAYS!)\nTick
- ets: https://www.barbayeux.com/jazz/r9w5ehp1e66jm14txexrrk2tnv3fcd
-URL:https://www.barbayeux.com/jazz/r9w5ehp1e66jm14txexrrk2tnv3fcd
-END:VEVENT
-BEGIN:VEVENT
-UID:3504@nycjazz
-DTSTAMP:20261224T235008Z
-DTSTART:20261224T220000Z
-DTEND:20261224T233000Z
-SUMMARY:Aeterna Fuse @ Arthur's Tavern
-LOCATION:Arthur's Tavern\, 57 Grove St\, New York\, NY 10014
-DESCRIPTION:Sets: 5:00 PM\nTickets: https://arthurstavern.nyc/events/aftert
- ones/?id=9458&date=2026-12-24&begin=17:00:00&endtime=18:30:00
-URL:https://arthurstavern.nyc/events/aftertones/?id=9458&date=2026-12-24&be
- gin=17:00:00&endtime=18:30:00
-END:VEVENT
-BEGIN:VEVENT
-UID:213@nycjazz
-DTSTAMP:20261224T234941Z
-DTSTART:20261224T223000Z
-DTEND:20261225T050000Z
-SUMMARY:Christmas with Champian Fulton @ Birdland
-LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:Sets: 5:30 PM · 8:30 PM · 10:30 PM\nRoom: Birdland Jazz Club\
- nTickets: https://www.birdlandjazz.com/tm-event/christmas-with-champian-fu
- lton-7/
-URL:https://www.birdlandjazz.com/tm-event/christmas-with-champian-fulton-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:31315@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261224T230000Z
-DTEND:20261225T020000Z
-SUMMARY:Carlos Abadie Quartet @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 6:00 PM · 7:30 PM\nRoom: Smalls\nRoster: Carlos Abadie (
- Trumpet)\, Maki Nientao (Piano)\, Kyle Colina (Bass)\, Jacob Smith (Drums)
- \nTickets: https://www.smallslive.com/events/35100-carlos-abadie-quartet/
-URL:https://www.smallslive.com/events/35100-carlos-abadie-quartet/
-END:VEVENT
-BEGIN:VEVENT
-UID:31318@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261224T230000Z
-DTEND:20261225T020000Z
-SUMMARY:Marc Devine Trio @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 6:00 PM · 7:30 PM\nRoom: Mezzrow\nRoster: Marc Devine (P
- iano)\, Nat Harris (Guitar)\, Hide Tanaka (Bass)\nTickets: https://www.sma
- llslive.com/events/35209-marc-devine-trio/
-URL:https://www.smallslive.com/events/35209-marc-devine-trio/
-END:VEVENT
-BEGIN:VEVENT
-UID:31608@nycjazz
-DTSTAMP:20261224T235009Z
-DTSTART:20261224T233000Z
-DTEND:20261225T010000Z
-SUMMARY:Ben Meigners Duo @ Ornithology Jazz Club
-LOCATION:Ornithology Jazz Club\, 6 Suydam St\, Brooklyn\, NY 11221
-DESCRIPTION:Sets: 6:30 PM\nRoster: Ben Meigners (b&cello)\, Sacha Perry (p)
-END:VEVENT
-BEGIN:VEVENT
-UID:31660@nycjazz
-DTSTAMP:20261224T235011Z
-DTSTART:20261225T000000Z
-DTEND:20261225T033000Z
-SUMMARY:Baden Goyo Trio @ Terraza 7
-LOCATION:Terraza 7\, 40-19 Gleane St\, Elmhurst\, NY 11373
-DESCRIPTION:MAYBE · near Avishai Cohen · Venezuelan pianist who sets his 
- country's folk rhythms in a jazz trio\; marked from his general idiom\, no
- t from knowing this trio's book.\nSets: 7:00 PM · 9:00 PM\nPrice: $25.63\
- nTickets: https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-gua
- chafita-navidena-venezolana-first-set
-URL:https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-guachafita
- -navidena-venezolana-first-set
-END:VEVENT
-BEGIN:VEVENT
-UID:31570@nycjazz
-DTSTAMP:20261224T235008Z
-DTSTART:20261225T000000Z
-DTEND:20261225T013000Z
-SUMMARY:Charlie Apicella & Iron City @ Arthur's Tavern
-LOCATION:Arthur's Tavern\, 57 Grove St\, New York\, NY 10014
-DESCRIPTION:Sets: 7:00 PM\nTickets: https://arthurstavern.nyc/events/charli
- e-apicella-trio/?id=6935&date=2026-12-24&begin=15:00:00&endtime=18:00:00
-URL:https://arthurstavern.nyc/events/charlie-apicella-trio/?id=6935&date=20
- 26-12-24&begin=15:00:00&endtime=18:00:00
-END:VEVENT
-BEGIN:VEVENT
-UID:3008@nycjazz
-DTSTAMP:20261224T234940Z
-DTSTART:20261225T000000Z
-DTEND:20261225T040000Z
-SUMMARY:Chris Botti @ Blue Note
-LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:Sets: 7:00 PM · 9:30 PM\nRoom: Blue Note Jazz Club\nTickets: h
- ttps://www.bluenotejazz.com/nyc/tm-event/chris-botti-85/
-URL:https://www.bluenotejazz.com/nyc/tm-event/chris-botti-85/
-END:VEVENT
-BEGIN:VEVENT
-UID:31316@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T000000Z
-DTEND:20261225T033000Z
-SUMMARY:Christmas Eve with Noa Chait @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 7:00 PM · 9:00 PM\nRoom: Jazzcultural\nRoster: Noa Chait
-  (Vocalist)\, Jon Boutellier (Tenor Sax)\, Jonathan Thomas (Piano)\, Ahmed
-  McLemore (Bass)\, Aleksi Heinola (Drums)\nTickets: https://www.smallslive
- .com/events/35043-christmas-eve-with-noa-chait/
-URL:https://www.smallslive.com/events/35043-christmas-eve-with-noa-chait/
-END:VEVENT
-BEGIN:VEVENT
-UID:3385@nycjazz
-DTSTAMP:20261224T234944Z
-DTSTART:20261225T000000Z
-DTEND:20261225T033000Z
-SUMMARY:Damien Sneed & Friends gospel Holiday Celebration @ The Pocket
-LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:Sets: 7:00 PM · 9:00 PM\nPrice: $40\nTickets: https://thepocke
- tnyc.com/event/damien-sneed-friends-holiday-celebration/
-URL:https://thepocketnyc.com/event/damien-sneed-friends-holiday-celebration
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:31238@nycjazz
-DTSTAMP:20261224T234941Z
-DTSTART:20261225T000000Z
-DTEND:20261225T040000Z
-SUMMARY:Emma Smith Quartet "Snowbound" @ Birdland
-LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:Sets: 7:00 PM · 9:30 PM\nRoom: Birdland Theater\nTickets: http
- s://www.birdlandjazz.com/tm-event/emma-smith-quartet-7/
-URL:https://www.birdlandjazz.com/tm-event/emma-smith-quartet-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:3231@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T000000Z
-DTEND:20261225T033000Z
-SUMMARY:Marcus Printup’s Ugly Holiday Sweater Party @ Dizzy's Club
-LOCATION:Dizzy's Club\, 10 Columbus Cir\, New York\, NY 10019
-DESCRIPTION:Sets: 7:00 PM · 9:00 PM\nTickets: https://ticketing.jazz.org/2
- 1959/21962
-URL:https://ticketing.jazz.org/21959/21962
-END:VEVENT
-BEGIN:VEVENT
-UID:386@nycjazz
-DTSTAMP:20261216T000005Z
-DTSTART:20261225T010000Z
-DTEND:20261225T043000Z
-SUMMARY:Axel Tosca’s Cuban Jam @ Zinc Bar
-LOCATION:Zinc Bar\, 82 W 3rd St\, New York\, NY 10012
-DESCRIPTION:Sets: 8:00 PM · 10:00 PM\nPrice: $35\nTickets: https://www.zin
- cbar.com/event/axel-toscas-cuban-jam-53/
-URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-53/
-END:VEVENT
-BEGIN:VEVENT
-UID:31278@nycjazz
-DTSTAMP:20261224T234941Z
-DTSTART:20261225T010000Z
-DTEND:20261225T043000Z
-SUMMARY:COUNTDOWN 2027 COLTRANE FESTIVAL: Steve Turre with the Countdown Fe
- stival Quartet featuring Vincent Herring & Eric Scott Reed @ Smoke Jazz Cl
- ub
-LOCATION:Smoke Jazz Club\, 2751 Broadway\, New York\, NY 10025
-DESCRIPTION:Sets: 8:00 PM · 10:00 PM\nRoster: Steve Turre (trombone & seas
- hells)\, Vincent Herring (alto saxophone)\, Eric Scott Reed (piano)\, Gera
- ld Cannon (bass)\, Willie Jones III (drums)\nTickets: https://tickets.smok
- ejazz.com/shows/13840/2026-12-24
-URL:https://tickets.smokejazz.com/shows/13840/2026-12-24
-END:VEVENT
-BEGIN:VEVENT
-UID:2843@nycjazz
-DTSTAMP:20261224T234935Z
-DTSTART:20261225T010000Z
-DTEND:20261225T043000Z
-SUMMARY:Kenny Barron Quartet @ Village Vanguard
-LOCATION:Village Vanguard\, 178 7th Ave S\, New York\, NY 10014
-DESCRIPTION:Sets: 8:00 PM · 10:00 PM\nRoster: Riko Sasaki (Saxophone)\, Ke
- nny Barron (Piano)\, Dezron Douglas (Bass)\, Johnathan Blake (Drums)\nTick
- ets: https://vv.squadup.com/artists/kenny-barron-quartet
-URL:https://vv.squadup.com/artists/kenny-barron-quartet
-END:VEVENT
-BEGIN:VEVENT
-UID:31607@nycjazz
-DTSTAMP:20261224T235009Z
-DTSTART:20261225T020000Z
-DTEND:20261225T033000Z
-SUMMARY:Ai Murakami Quartet @ Ornithology Jazz Club
-LOCATION:Ornithology Jazz Club\, 6 Suydam St\, Brooklyn\, NY 11221
-DESCRIPTION:Sets: 9:00 PM\nRoster: Ai Murakami (d)\, Jacob Chung (saxophone
- )\, Richard Clements (p)\, Chris Haney (b)
-END:VEVENT
-BEGIN:VEVENT
-UID:31314@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T020000Z
-DTEND:20261225T050000Z
-SUMMARY:Asaf Yuria Quartet @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 9:00 PM · 10:30 PM\nRoom: Smalls\nRoster: Asaf Yuria (Te
- nor Sax)\, Eden Ladin (Piano)\, Tamir Shmerling (Bass)\, Eviatar Slivnik (
- Drums)\nTickets: https://www.smallslive.com/events/34625-asaf-yuria-quarte
- t/
-URL:https://www.smallslive.com/events/34625-asaf-yuria-quartet/
-END:VEVENT
-BEGIN:VEVENT
-UID:3676@nycjazz
-DTSTAMP:20261224T235018Z
-DTSTART:20261225T020000Z
-DTEND:20261225T033000Z
-SUMMARY:Matt Darriau presents: WHO IS MANNY BLANC? @ Barbès
-LOCATION:Barbès\, 376 9th St\, Brooklyn\, NY 11215
-DESCRIPTION:MAYBE · Reedman Matt Darriau of Paradox Trio and the Klezmatic
- s with a klezmer-rooted project\; marked from his idiom\, not from knowing
-  this band.\nSets: 9:00 PM\nPrice: $21.95\nTickets: https://www.viewcy.com
- /event/matt_darriau_presents_6
-URL:https://www.viewcy.com/event/matt_darriau_presents_6
-END:VEVENT
-BEGIN:VEVENT
-UID:31319@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T020000Z
-DTEND:20261225T050000Z
-SUMMARY:Miki Yamanaka Trio @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 9:00 PM · 10:30 PM\nRoom: Mezzrow\nRoster: Miki Yamanaka
-  (Piano)\, Tyrone Allen II (Bass)\, Jimmy Macbride (Drums)\nTickets: https
- ://www.smallslive.com/events/35041-miki-yamanaka-trio/
-URL:https://www.smallslive.com/events/35041-miki-yamanaka-trio/
-END:VEVENT
-BEGIN:VEVENT
-UID:3505@nycjazz
-DTSTAMP:20261224T235008Z
-DTSTART:20261225T030000Z
-DTEND:20261225T043000Z
-SUMMARY:Organ Monk Trio @ Arthur's Tavern
-LOCATION:Arthur's Tavern\, 57 Grove St\, New York\, NY 10014
-DESCRIPTION:Sets: 10:00 PM\nTickets: https://arthurstavern.nyc/events/organ
- -monk-trio/?id=9178&date=2026-12-24&begin=22:00:00&endtime=00:30:00
-URL:https://arthurstavern.nyc/events/organ-monk-trio/?id=9178&date=2026-12-
- 24&begin=22:00:00&endtime=00:30:00
-END:VEVENT
-BEGIN:VEVENT
-UID:31317@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T031500Z
-DTEND:20261225T044500Z
-SUMMARY:Jam in the Cafe @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 10:15 PM\nRoom: Jazzcultural\nRoster: TBA (Piano)\nTicket
- s: https://www.smallslive.com/events/35208-jam-in-the-cafe/
-URL:https://www.smallslive.com/events/35208-jam-in-the-cafe/
-END:VEVENT
-BEGIN:VEVENT
-UID:31320@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T045500Z
-DTEND:20261225T062500Z
-SUMMARY:X-MAS EVE JAM hosted by Ben Barnett @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 11:55 PM\nRoom: Smalls\nRoster: Ben Barnett (Trombone)\, 
- Ray Gallon (Piano)\, Ahmed McLemore (Bass)\, Aleksi Heinola (Drums)\nTicke
- ts: https://www.smallslive.com/events/34528-x-mas-eve-jam-hosted-by-ben-ba
- rnett/
-URL:https://www.smallslive.com/events/34528-x-mas-eve-jam-hosted-by-ben-bar
- nett/
-END:VEVENT
-BEGIN:VEVENT
-UID:3027@nycjazz
-DTSTAMP:20261224T234940Z
-DTSTART:20261225T183000Z
-DTEND:20261225T200000Z
-SUMMARY:The World Famous Harlem Gospel Choir @ Blue Note
-LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:Sets: 1:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.
- bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-70/
-URL:https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospe
- l-choir-70/
-END:VEVENT
-BEGIN:VEVENT
-UID:31325@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T190000Z
-DTEND:20261225T203000Z
-SUMMARY:Jam in the Cafe with Panas Athanatos @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 2:00 PM\nRoom: Jazzcultural\nRoster: Panas Athanatos (Gui
- tar)\nTickets: https://www.smallslive.com/events/34800-jam-in-the-cafe-wit
- h-panas-athanatos/
-URL:https://www.smallslive.com/events/34800-jam-in-the-cafe-with-panas-atha
- natos/
-END:VEVENT
-BEGIN:VEVENT
-UID:3506@nycjazz
-DTSTAMP:20261224T235008Z
-DTSTART:20261225T220000Z
-DTEND:20261225T233000Z
-SUMMARY:Yuichi Hirakawa Jazz Group @ Arthur's Tavern
-LOCATION:Arthur's Tavern\, 57 Grove St\, New York\, NY 10014
-DESCRIPTION:Sets: 5:00 PM\nTickets: https://arthurstavern.nyc/events/yuichi
- -hirakawa/?id=6973&date=2026-12-25&begin=17:00:00&endtime=18:30:00
-URL:https://arthurstavern.nyc/events/yuichi-hirakawa/?id=6973&date=2026-12-
- 25&begin=17:00:00&endtime=18:30:00
-END:VEVENT
-BEGIN:VEVENT
-UID:218@nycjazz
-DTSTAMP:20261224T234941Z
-DTSTART:20261225T223000Z
-DTEND:20261226T050000Z
-SUMMARY:Christmas with Champian Fulton @ Birdland
-LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:Sets: 5:30 PM · 8:30 PM · 10:30 PM\nRoom: Birdland Jazz Club\
- nTickets: https://www.birdlandjazz.com/tm-event/christmas-with-champian-fu
- lton-10/
-URL:https://www.birdlandjazz.com/tm-event/christmas-with-champian-fulton-10
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:31279@nycjazz
-DTSTAMP:20261224T234941Z
-DTSTART:20261225T230000Z
-DTEND:20261226T043000Z
-SUMMARY:COUNTDOWN 2027 COLTRANE FESTIVAL: Eddie Henderson with the Countdow
- n Festival Quartet featuring Vincent Herring & Eric Scott Reed @ Smoke Jaz
- z Club
-LOCATION:Smoke Jazz Club\, 2751 Broadway\, New York\, NY 10025
-DESCRIPTION:Sets: 6:00 PM · 8:00 PM · 10:00 PM\nRoster: Eddie Henderson (
- trumpet)\, Vincent Herring (alto saxophone)\, Eric Scott Reed (piano)\, Ge
- rald Cannon (bass)\, Willie Jones III (drums)\nTickets: https://tickets.sm
- okejazz.com/shows/13841/2026-12-25
-URL:https://tickets.smokejazz.com/shows/13841/2026-12-25
-END:VEVENT
-BEGIN:VEVENT
-UID:31324@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T230000Z
-DTEND:20261226T020000Z
-SUMMARY:Imani Rousselle Trio @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 6:00 PM · 7:30 PM\nRoom: Mezzrow\nRoster: Imani Roussell
- e (Vocalist)\, Maki Nientao (Piano)\, Jason Maximo Clotter (Bass)\nTickets
- : https://www.smallslive.com/events/34588-imani-rousselle-trio/
-URL:https://www.smallslive.com/events/34588-imani-rousselle-trio/
-END:VEVENT
-BEGIN:VEVENT
-UID:31328@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261225T230000Z
-DTEND:20261226T020000Z
-SUMMARY:Waldron Mahdi Ricks Quintet @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 6:00 PM · 7:30 PM\nRoom: Smalls\nRoster: Waldron Mahdi R
- icks (Trumpet)\, Dave Mullen (Tenor Sax)\, Kuba Cichocki (Piano)\, Belden 
- Bullock (Bass)\, Steve Johns (Drums)\nTickets: https://www.smallslive.com/
- events/34626-waldron-mahdi-ricks-quintet/
-URL:https://www.smallslive.com/events/34626-waldron-mahdi-ricks-quintet/
-END:VEVENT
-BEGIN:VEVENT
-UID:31610@nycjazz
-DTSTAMP:20261224T235009Z
-DTSTART:20261225T233000Z
-DTEND:20261226T010000Z
-SUMMARY:Daniel Sky Trio @ Ornithology Jazz Club
-LOCATION:Ornithology Jazz Club\, 6 Suydam St\, Brooklyn\, NY 11221
-DESCRIPTION:Sets: 6:30 PM\nRoster: Daniel Sky (tp)\, Andrew Choi (b)\, Alek
- si Heinola (d)
-END:VEVENT
-BEGIN:VEVENT
-UID:320@nycjazz
-DTSTAMP:20261224T234943Z
-DTSTART:20261226T000000Z
-DTEND:20261226T040000Z
-SUMMARY:Bill Saxton & The Harlem All-Stars @ Bill's Place
-LOCATION:Bill's Place\, 148 W 133rd St\, New York\, NY 10030
-DESCRIPTION:Sets: 7:00 PM · 9:30 PM\nTickets: https://billsplaceharlem.com
- /products/bill-saxton-the-harlem-all-stars?start=2026-12-01T00:00&select=2
- 026-12-25T19:00
-URL:https://billsplaceharlem.com/products/bill-saxton-the-harlem-all-stars?
- start=2026-12-01T00:00&select=2026-12-25T19:00
-END:VEVENT
-BEGIN:VEVENT
-UID:3009@nycjazz
-DTSTAMP:20261224T234940Z
-DTSTART:20261226T000000Z
-DTEND:20261226T040000Z
-SUMMARY:Chris Botti @ Blue Note
-LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:Sets: 7:00 PM · 9:30 PM\nRoom: Blue Note Jazz Club\nTickets: h
- ttps://www.bluenotejazz.com/nyc/tm-event/chris-botti-85/
-URL:https://www.bluenotejazz.com/nyc/tm-event/chris-botti-85/
-END:VEVENT
-BEGIN:VEVENT
-UID:3386@nycjazz
-DTSTAMP:20261224T234944Z
-DTSTART:20261226T000000Z
-DTEND:20261226T033000Z
-SUMMARY:Cyrus Chestnut Plays Charlie Brown Christmas @ The Pocket
-LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:Sets: 7:00 PM · 9:00 PM\nPrice: $35\nTickets: https://thepocke
- tnyc.com/event/cyrus-chestnut-plays-charlie-brown-christmas/
-URL:https://thepocketnyc.com/event/cyrus-chestnut-plays-charlie-brown-chris
- tmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:31197@nycjazz
-DTSTAMP:20261224T234941Z
-DTSTART:20261226T000000Z
-DTEND:20261226T040000Z
-SUMMARY:Emma Smith Quartet "Snowbound" @ Birdland
-LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:Sets: 7:00 PM · 9:30 PM\nRoom: Birdland Theater\nTickets: http
- s://www.birdlandjazz.com/tm-event/emma-smith-quartet-9/
-URL:https://www.birdlandjazz.com/tm-event/emma-smith-quartet-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:3507@nycjazz
-DTSTAMP:20261224T235008Z
-DTSTART:20261226T000000Z
-DTEND:20261226T013000Z
-SUMMARY:Tomohiro Mori @ Arthur's Tavern
-LOCATION:Arthur's Tavern\, 57 Grove St\, New York\, NY 10014
-DESCRIPTION:Sets: 7:00 PM\nTickets: https://arthurstavern.nyc/events/tomohi
- ro-mori/?id=9311&date=2026-12-25&begin=17:00:00&endtime=18:30:00
-URL:https://arthurstavern.nyc/events/tomohiro-mori/?id=9311&date=2026-12-25
- &begin=17:00:00&endtime=18:30:00
-END:VEVENT
-BEGIN:VEVENT
-UID:31329@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261226T000000Z
-DTEND:20261226T033000Z
-SUMMARY:Wycliffe Gordon & Friends @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 7:00 PM · 9:00 PM\nRoom: Jazzcultural\nRoster: Wycliffe 
- Gordon (Trombone)\, Joseph Boga (Trumpet)\, William Anderson (Alto Sax)\, 
- Willerm Delisfort (Piano)\, Liany Mateo (Bass)\nTickets: https://www.small
- slive.com/events/34293-wycliffe-gordon-friends/
-URL:https://www.smallslive.com/events/34293-wycliffe-gordon-friends/
-END:VEVENT
-BEGIN:VEVENT
-UID:2844@nycjazz
-DTSTAMP:20261224T234935Z
-DTSTART:20261226T010000Z
-DTEND:20261226T043000Z
-SUMMARY:Kenny Barron Quartet @ Village Vanguard
-LOCATION:Village Vanguard\, 178 7th Ave S\, New York\, NY 10014
-DESCRIPTION:Sets: 8:00 PM · 10:00 PM\nRoster: Riko Sasaki (Saxophone)\, Ke
- nny Barron (Piano)\, Dezron Douglas (Bass)\, Johnathan Blake (Drums)\nTick
- ets: https://vv.squadup.com/artists/kenny-barron-quartet
-URL:https://vv.squadup.com/artists/kenny-barron-quartet
-END:VEVENT
-BEGIN:VEVENT
-UID:3674@nycjazz
-DTSTAMP:20261224T235018Z
-DTSTART:20261226T010000Z
-DTEND:20261226T023000Z
-SUMMARY:Mamady & Mamady - Christmas Edition @ Barbès
-LOCATION:Barbès\, 376 9th St\, Brooklyn\, NY 11215
-DESCRIPTION:Sets: 8:00 PM\nPrice: $22.90\nTickets: https://www.viewcy.com/e
- vent/mamady__mamady__chr_1
-URL:https://www.viewcy.com/event/mamady__mamady__chr_1
-END:VEVENT
-BEGIN:VEVENT
-UID:10120@nycjazz
-DTSTAMP:20261224T235011Z
-DTSTART:20261226T013000Z
-DTEND:20261226T050000Z
-SUMMARY:Maria Raquel Quintet -Salsa @ Terraza 7
-LOCATION:Terraza 7\, 40-19 Gleane St\, Elmhurst\, NY 11373
-DESCRIPTION:Sets: 8:30 PM · 10:30 PM\nPrice: $20.50\nTickets: https://www.
- terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa-first-set-4
-URL:https://www.terraza7.com/detalles-y-registro/maria-raquel-quintet-salsa
- -first-set-4
-END:VEVENT
-BEGIN:VEVENT
-UID:31321@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261226T020000Z
-DTEND:20261226T050000Z
-SUMMARY:Asante Santi Debriano Sextet @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 9:00 PM · 10:30 PM\nRoom: Smalls\nRoster: Asante Santi D
- ebriano (Bass)\, Michael Cruse (Trumpet)\, Tommy Morimoto (Tenor Sax)\, Ra
- y Scro (Baritone Sax)\, Elio Villafranca (Piano)\nTickets: https://www.sma
- llslive.com/events/34627-asante-santi-debriano-sextet/
-URL:https://www.smallslive.com/events/34627-asante-santi-debriano-sextet/
-END:VEVENT
-BEGIN:VEVENT
-UID:3534@nycjazz
-DTSTAMP:20261224T235009Z
-DTSTART:20261226T020000Z
-DTEND:20261226T033000Z
-SUMMARY:Carlos Abadie Quartet @ Ornithology Jazz Club
-LOCATION:Ornithology Jazz Club\, 6 Suydam St\, Brooklyn\, NY 11221
-DESCRIPTION:Sets: 9:00 PM\nRoster: Carlos Abadie (tp)\, Theo Hill (p)\, Ahm
- ed McLemore (b)\, Jacob Smith (d)
-END:VEVENT
-BEGIN:VEVENT
-UID:31322@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261226T020000Z
-DTEND:20261226T050000Z
-SUMMARY:David Kikoski Solo Piano @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 9:00 PM · 10:30 PM\nRoom: Mezzrow\nRoster: David Kikoski
-  (Piano)\nTickets: https://www.smallslive.com/events/34590-david-kikoski-s
- olo-piano/
-URL:https://www.smallslive.com/events/34590-david-kikoski-solo-piano/
-END:VEVENT
-BEGIN:VEVENT
-UID:3508@nycjazz
-DTSTAMP:20261224T235008Z
-DTSTART:20261226T030000Z
-DTEND:20261226T043000Z
-SUMMARY:Bobby Harden with Off Da Hook @ Arthur's Tavern
-LOCATION:Arthur's Tavern\, 57 Grove St\, New York\, NY 10014
-DESCRIPTION:Sets: 10:00 PM\nTickets: https://arthurstavern.nyc/events/bobby
- -harden-with-off-da-hook/?id=6929&date=2026-12-25&begin=22:00:00&endtime=0
- 2:00:00
-URL:https://arthurstavern.nyc/events/bobby-harden-with-off-da-hook/?id=6929
- &date=2026-12-25&begin=22:00:00&endtime=02:00:00
-END:VEVENT
-BEGIN:VEVENT
-UID:31323@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261226T033000Z
-DTEND:20261226T050000Z
-SUMMARY:Greg Glassman Quartet @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 10:30 PM\nRoom: Jazzcultural\nRoster: Greg Glassman (Trum
- pet)\, Miki Yamanaka (Piano)\, Joseph Lepore (Bass)\, Alvester Garnett (Dr
- ums)\nTickets: https://www.smallslive.com/events/34296-greg-glassman-quart
- et/
-URL:https://www.smallslive.com/events/34296-greg-glassman-quartet/
-END:VEVENT
-BEGIN:VEVENT
-UID:31326@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261226T045500Z
-DTEND:20261226T062500Z
-SUMMARY:Round Midnight Solo Piano with Jihee Heo @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 11:55 PM\nRoom: Mezzrow\nRoster: Jihee Heo (Piano)\nTicke
- ts: https://www.smallslive.com/events/34731-round-midnight-solo-piano-with
- -jihee-heo/
-URL:https://www.smallslive.com/events/34731-round-midnight-solo-piano-with-
- jihee-heo/
-END:VEVENT
-BEGIN:VEVENT
-UID:31327@nycjazz
-DTSTAMP:20261224T234942Z
-DTSTART:20261226T045500Z
-DTEND:20261226T062500Z
-SUMMARY:Saul Rubin Zebtet @ Smalls Jazz Club
-LOCATION:Smalls Jazz Club\, 183 W 10th St\, New York\, NY 10014
-DESCRIPTION:Sets: 11:55 PM\nRoom: Smalls\nRoster: Saul Rubin (Guitar)\, Asa
- f Yuria (Tenor Sax)\, James Robbins (Bass)\, Eviatar Slivnik (Drums)\nTick
- ets: https://www.smallslive.com/events/34721-saul-rubin-zebtet/
-URL:https://www.smallslive.com/events/34721-saul-rubin-zebtet/
-END:VEVENT
-BEGIN:VEVENT
-UID:387@nycjazz
-DTSTAMP:20261224T234943Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Club Closed for the Holiday @ Zinc Bar
-LOCATION:Zinc Bar\, 82 W 3rd St\, New York\, NY 10012
-DESCRIPTION:Sets: TBA\nTickets: https://www.zincbar.com/event/club-closed-f
- or-the-holiday-3/
-URL:https://www.zincbar.com/event/club-closed-for-the-holiday-3/
-END:VEVENT
-BEGIN:VEVENT
 UID:3028@nycjazz
 DTSTAMP:20261224T234940Z
 DTSTART:20261226T183000Z
@@ -1929,12 +1337,12 @@ DTSTART:20270101T013000Z
 DTEND:20270101T030000Z
 SUMMARY:New Year's Eve w/Saha Gnawa @ Bar LunÀtico
 LOCATION:Bar LunÀtico\, 486 Halsey St\, Brooklyn\, NY 11233
-DESCRIPTION:PICK · near Avishai Cohen · Moroccan Gnawa song and guembri j
- oined by New York jazz players: trance cycles in layered rhythm\, known fr
- om the band's self-titled record.\nSets: 8:30 PM\nPrice: $35\nTickets: htt
- ps://www.barlunatico.com/calendar/2022/8/6/maalem-hassan-benjaafar-amp-inn
- ov-gnawa-daniel-freedman-jason-lindner-davi-viera-7lrle-y9axx-b3wae-5ta62-
- zletx-zzzkx-maexb-tacd5-6crfk-trwgs-4zea6-mjrs9-yxlb5
+DESCRIPTION:PICK · near Dhafer Youssef · Moroccan Gnawa song and guembri 
+ joined by New York jazz players: trance cycles in layered rhythm\, known f
+ rom the band's self-titled record.\nSets: 8:30 PM\nPrice: $35\nTickets: ht
+ tps://www.barlunatico.com/calendar/2022/8/6/maalem-hassan-benjaafar-amp-in
+ nov-gnawa-daniel-freedman-jason-lindner-davi-viera-7lrle-y9axx-b3wae-5ta62
+ -zletx-zzzkx-maexb-tacd5-6crfk-trwgs-4zea6-mjrs9-yxlb5
 URL:https://www.barlunatico.com/calendar/2022/8/6/maalem-hassan-benjaafar-a
  mp-innov-gnawa-daniel-freedman-jason-lindner-davi-viera-7lrle-y9axx-b3wae-
  5ta62-zletx-zzzkx-maexb-tacd5-6crfk-trwgs-4zea6-mjrs9-yxlb5
@@ -2159,10 +1567,13 @@ DTEND:20270102T062900Z
 SUMMARY:CEG Presents: Dezron Douglas & Kinship featuring Donny McCaslin\, A
  dam Rogers\, Joe Dyson (phish after-party 11:59pm) @ The Pocket
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:Sets: 10:00 PM · 11:59 PM\nRoster: Dezron Douglas (Bass)\, Don
- ny McCaslin (Sax)\, Adam Rogers (Guitar)\, Joe Dyson (Drums)\nPrice: $20\n
- Tickets: https://thepocketnyc.com/event/ceg-presents-dezron-douglas-kinshi
- p-featuring-donny-mccaslin-adam-roges-joe-dyson-with-phish-after-party/
+DESCRIPTION:MAYBE · near Donny McCaslin · Bassist Dezron Douglas with Don
+ ny McCaslin\, Adam Rogers and Joe Dyson: groove-leaning modern jazz\; I kn
+ ow the players\, not this project's book.\nSets: 10:00 PM · 11:59 PM\nRos
+ ter: Dezron Douglas (Bass)\, Donny McCaslin (Sax)\, Adam Rogers (Guitar)\,
+  Joe Dyson (Drums)\nPrice: $20\nTickets: https://thepocketnyc.com/event/ce
+ g-presents-dezron-douglas-kinship-featuring-donny-mccaslin-adam-roges-joe-
+ dyson-with-phish-after-party/
 URL:https://thepocketnyc.com/event/ceg-presents-dezron-douglas-kinship-feat
  uring-donny-mccaslin-adam-roges-joe-dyson-with-phish-after-party/
 END:VEVENT
@@ -2825,10 +2236,10 @@ DTSTART:20270106T010000Z
 DTEND:20270106T050000Z
 SUMMARY:Cory Henry @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · Organist and singer known from Snarky Puppy and the Fu
- nk Apostles: gospel\, funk and soul with long builds\, led from the keyboa
- rd.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https:
- //www.bluenotejazz.com/nyc/tm-event/cory-henry/
+DESCRIPTION:MAYBE · near Snarky Puppy · Organist and singer known from Sn
+ arky Puppy and the Funk Apostles: gospel\, funk and soul with long builds\
+ , led from the keyboard.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz 
+ Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/cory-henry/
 URL:https://www.bluenotejazz.com/nyc/tm-event/cory-henry/
 END:VEVENT
 BEGIN:VEVENT
@@ -2968,10 +2379,10 @@ DTSTART:20270107T010000Z
 DTEND:20270107T050000Z
 SUMMARY:Cory Henry @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · Organist and singer known from Snarky Puppy and the Fu
- nk Apostles: gospel\, funk and soul with long builds\, led from the keyboa
- rd.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https:
- //www.bluenotejazz.com/nyc/tm-event/cory-henry/
+DESCRIPTION:MAYBE · near Snarky Puppy · Organist and singer known from Sn
+ arky Puppy and the Funk Apostles: gospel\, funk and soul with long builds\
+ , led from the keyboard.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz 
+ Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/cory-henry/
 URL:https://www.bluenotejazz.com/nyc/tm-event/cory-henry/
 END:VEVENT
 BEGIN:VEVENT
@@ -3157,10 +2568,10 @@ DTSTART:20270108T010000Z
 DTEND:20270108T050000Z
 SUMMARY:Cory Henry @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · Organist and singer known from Snarky Puppy and the Fu
- nk Apostles: gospel\, funk and soul with long builds\, led from the keyboa
- rd.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https:
- //www.bluenotejazz.com/nyc/tm-event/cory-henry/
+DESCRIPTION:MAYBE · near Snarky Puppy · Organist and singer known from Sn
+ arky Puppy and the Funk Apostles: gospel\, funk and soul with long builds\
+ , led from the keyboard.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz 
+ Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/cory-henry/
 URL:https://www.bluenotejazz.com/nyc/tm-event/cory-henry/
 END:VEVENT
 BEGIN:VEVENT
@@ -3181,10 +2592,10 @@ DTSTART:20270108T013000Z
 DTEND:20270108T030000Z
 SUMMARY:Mark Lettieri @ The Iridium
 LOCATION:The Iridium\, 1650 Broadway\, New York\, NY 10019
-DESCRIPTION:MAYBE · near Nate Wood · Snarky Puppy guitarist leading his o
- wn instrumental funk and rock band in arranged tunes\; marked from his Dee
- p: The Baritone Sessions records.\nSets: 8:30 PM\nTickets: https://www.tic
- ketweb.com/search?q=mark+lettieri
+DESCRIPTION:MAYBE · near Snarky Puppy · Snarky Puppy guitarist leading hi
+ s own instrumental funk and rock band in arranged tunes\; marked from his 
+ Deep: The Baritone Sessions records.\nSets: 8:30 PM\nTickets: https://www.
+ ticketweb.com/search?q=mark+lettieri
 URL:https://www.ticketweb.com/search?q=mark+lettieri
 END:VEVENT
 BEGIN:VEVENT
@@ -3433,10 +2844,10 @@ DTSTART:20270109T013000Z
 DTEND:20270109T030000Z
 SUMMARY:Mark Lettieri @ The Iridium
 LOCATION:The Iridium\, 1650 Broadway\, New York\, NY 10019
-DESCRIPTION:MAYBE · near Nate Wood · Snarky Puppy guitarist leading his o
- wn instrumental funk and rock band in arranged tunes\; marked from his Dee
- p: The Baritone Sessions records.\nSets: 8:30 PM\nTickets: https://www.tic
- ketweb.com/search?q=mark+lettieri
+DESCRIPTION:MAYBE · near Snarky Puppy · Snarky Puppy guitarist leading hi
+ s own instrumental funk and rock band in arranged tunes\; marked from his 
+ Deep: The Baritone Sessions records.\nSets: 8:30 PM\nTickets: https://www.
+ ticketweb.com/search?q=mark+lettieri
 URL:https://www.ticketweb.com/search?q=mark+lettieri
 END:VEVENT
 BEGIN:VEVENT
@@ -3603,10 +3014,11 @@ DTSTART:20270110T010000Z
 DTEND:20270110T050000Z
 SUMMARY:Terrace Martin @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · Saxophonist and producer blending jazz with hip-hop\, 
- funk and vocoder R&B over steady grooves\; marked from his records Velvet 
- Portraits and Drones.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz Clu
- b\nTickets: https://www.bluenotejazz.com/nyc/tm-event/terrace-martin/
+DESCRIPTION:MAYBE · near Robert Glasper · Saxophonist and producer blendi
+ ng jazz with hip-hop\, funk and vocoder R&B over steady grooves\; marked f
+ rom his records Velvet Portraits and Drones.\nSets: 8:00 PM · 10:30 PM\nR
+ oom: Blue Note Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-eve
+ nt/terrace-martin/
 URL:https://www.bluenotejazz.com/nyc/tm-event/terrace-martin/
 END:VEVENT
 BEGIN:VEVENT
@@ -3826,10 +3238,11 @@ DTSTART:20270111T010000Z
 DTEND:20270111T050000Z
 SUMMARY:Terrace Martin @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · Saxophonist and producer blending jazz with hip-hop\, 
- funk and vocoder R&B over steady grooves\; marked from his records Velvet 
- Portraits and Drones.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue Note Jazz Clu
- b\nTickets: https://www.bluenotejazz.com/nyc/tm-event/terrace-martin/
+DESCRIPTION:MAYBE · near Robert Glasper · Saxophonist and producer blendi
+ ng jazz with hip-hop\, funk and vocoder R&B over steady grooves\; marked f
+ rom his records Velvet Portraits and Drones.\nSets: 8:00 PM · 10:30 PM\nR
+ oom: Blue Note Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-eve
+ nt/terrace-martin/
 URL:https://www.bluenotejazz.com/nyc/tm-event/terrace-martin/
 END:VEVENT
 BEGIN:VEVENT
@@ -4440,8 +3853,10 @@ DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Duo @ The Stone
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011
-DESCRIPTION:Sets: TBA\nRoster: Joe Morris (guitar)\, Mary Halvorson (guitar
- )\nTickets: http://thestonenyc.com/calendar.php?month=1
+DESCRIPTION:PICK · near Mary Halvorson · Freely improvised guitar duo\, a
+ bstract and without a set pulse or themes\; marked from their duo record T
+ raversing Orbits.\nSets: TBA\nRoster: Joe Morris (guitar)\, Mary Halvorson
+  (guitar)\nTickets: http://thestonenyc.com/calendar.php?month=1
 URL:http://thestonenyc.com/calendar.php?month=1
 END:VEVENT
 BEGIN:VEVENT
@@ -4632,8 +4047,11 @@ DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Duo @ The Stone
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011
-DESCRIPTION:Sets: TBA\nRoster: Marc Ribot (guitar)\, Mary Halvorson (guitar
- )\nTickets: http://thestonenyc.com/calendar.php?month=1
+DESCRIPTION:PICK · near Mary Halvorson · Improvised guitar duo drawing on
+  rock\, noise and free jazz without a fixed pulse\; marked from both playe
+ rs' records\, as no programme is printed.\nSets: TBA\nRoster: Marc Ribot (
+ guitar)\, Mary Halvorson (guitar)\nTickets: http://thestonenyc.com/calenda
+ r.php?month=1
 URL:http://thestonenyc.com/calendar.php?month=1
 END:VEVENT
 BEGIN:VEVENT
@@ -4831,8 +4249,11 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Duo @ The Stone
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011
-DESCRIPTION:Sets: TBA\nRoster: Emmanuel Michael (guitar)\, Mary Halvorson (
- guitar)\nTickets: http://thestonenyc.com/calendar.php?month=1
+DESCRIPTION:PICK · near Mary Halvorson · An improvised guitar duo with Ma
+ ry Halvorson in her Stone residency\, abstract and without a set pulse\; m
+ arked from her duo records\, as the other guitarist is new to me.\nSets: T
+ BA\nRoster: Emmanuel Michael (guitar)\, Mary Halvorson (guitar)\nTickets: 
+ http://thestonenyc.com/calendar.php?month=1
 URL:http://thestonenyc.com/calendar.php?month=1
 END:VEVENT
 BEGIN:VEVENT
@@ -5056,10 +4477,10 @@ DTSTART:20270117T040000Z
 DTEND:20270117T053000Z
 SUMMARY:NIKARA presents Black Wall Street @ The Pocket
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · Vibraphonist Nikara Warren's project mixing jazz with 
- hip-hop\, R&B and funk\, with rap and vocals\; marked from the record Blac
- k Wall Street.\nSets: 11:00 PM\nPrice: $25\nTickets: https://thepocketnyc.
- com/event/nikara-presents-black-wall-street/
+DESCRIPTION:MAYBE · near Robert Glasper · Vibraphonist Nikara Warren's pr
+ oject mixing jazz with hip-hop\, R&B and funk\, with rap and vocals\; mark
+ ed from the record Black Wall Street.\nSets: 11:00 PM\nPrice: $25\nTickets
+ : https://thepocketnyc.com/event/nikara-presents-black-wall-street/
 URL:https://thepocketnyc.com/event/nikara-presents-black-wall-street/
 END:VEVENT
 BEGIN:VEVENT
@@ -5069,8 +4490,10 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Duo @ The Stone
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011
-DESCRIPTION:Sets: TBA\nRoster: Bill Frisell (guitar)\, Mary Halvorson (guit
- ar)\nTickets: http://thestonenyc.com/calendar.php?month=1
+DESCRIPTION:PICK · near Mary Halvorson · Two guitarists in a quiet\, lyri
+ cal duo with effects at the edges\; marked from their duo record The Maid 
+ with the Flaxen Hair.\nSets: TBA\nRoster: Bill Frisell (guitar)\, Mary Hal
+ vorson (guitar)\nTickets: http://thestonenyc.com/calendar.php?month=1
 URL:http://thestonenyc.com/calendar.php?month=1
 END:VEVENT
 BEGIN:VEVENT
@@ -6017,10 +5440,10 @@ DTSTART:20270123T003000Z
 DTEND:20270123T020000Z
 SUMMARY:corto.alto @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Nate Wood · corto.alto is Liam Shortall's Glasgo
- w band\, known from 'Bad With Names': jazz horns over broken-beat\, dub an
- d electronic production.\nSets: 7:30 PM\nRoom: Main Space\nTickets: https:
- //lpr.com/lpr_events/ca27nyc/
+DESCRIPTION:MAYBE · near Jaga Jazzist · corto.alto is Liam Shortall's Gla
+ sgow band\, known from 'Bad With Names': jazz horns over broken-beat\, dub
+  and electronic production.\nSets: 7:30 PM\nRoom: Main Space\nTickets: htt
+ ps://lpr.com/lpr_events/ca27nyc/
 URL:https://lpr.com/lpr_events/ca27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -6702,11 +6125,11 @@ DTSTART:20270127T010000Z
 DTEND:20270127T050000Z
 SUMMARY:Stanley Clarke @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Avishai Cohen · Stanley Clarke leads an electric
-  fusion band with the bass out front\, known from 'School Days' onward\; f
- unk-rock grooves and big builds.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue No
- te Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/stanley-c
- larke/
+DESCRIPTION:MAYBE · near Stanley Clarke\, Al Di Meola & Jean-Luc Ponty · 
+ Stanley Clarke leads an electric fusion band with the bass out front\, kno
+ wn from 'School Days' onward\; funk-rock grooves and big builds.\nSets: 8:
+ 00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.bluenot
+ ejazz.com/nyc/tm-event/stanley-clarke/
 URL:https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/
 END:VEVENT
 BEGIN:VEVENT
@@ -6801,11 +6224,11 @@ DTSTART:20270128T010000Z
 DTEND:20270128T050000Z
 SUMMARY:Stanley Clarke @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Avishai Cohen · Stanley Clarke leads an electric
-  fusion band with the bass out front\, known from 'School Days' onward\; f
- unk-rock grooves and big builds.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue No
- te Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/stanley-c
- larke/
+DESCRIPTION:MAYBE · near Stanley Clarke\, Al Di Meola & Jean-Luc Ponty · 
+ Stanley Clarke leads an electric fusion band with the bass out front\, kno
+ wn from 'School Days' onward\; funk-rock grooves and big builds.\nSets: 8:
+ 00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.bluenot
+ ejazz.com/nyc/tm-event/stanley-clarke/
 URL:https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/
 END:VEVENT
 BEGIN:VEVENT
@@ -6957,11 +6380,11 @@ DTSTART:20270129T010000Z
 DTEND:20270129T050000Z
 SUMMARY:Stanley Clarke @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Avishai Cohen · Stanley Clarke leads an electric
-  fusion band with the bass out front\, known from 'School Days' onward\; f
- unk-rock grooves and big builds.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue No
- te Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/stanley-c
- larke/
+DESCRIPTION:MAYBE · near Stanley Clarke\, Al Di Meola & Jean-Luc Ponty · 
+ Stanley Clarke leads an electric fusion band with the bass out front\, kno
+ wn from 'School Days' onward\; funk-rock grooves and big builds.\nSets: 8:
+ 00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.bluenot
+ ejazz.com/nyc/tm-event/stanley-clarke/
 URL:https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/
 END:VEVENT
 BEGIN:VEVENT
@@ -7114,11 +6537,11 @@ DTSTART:20270130T010000Z
 DTEND:20270130T050000Z
 SUMMARY:Stanley Clarke @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Avishai Cohen · Stanley Clarke leads an electric
-  fusion band with the bass out front\, known from 'School Days' onward\; f
- unk-rock grooves and big builds.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue No
- te Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/stanley-c
- larke/
+DESCRIPTION:MAYBE · near Stanley Clarke\, Al Di Meola & Jean-Luc Ponty · 
+ Stanley Clarke leads an electric fusion band with the bass out front\, kno
+ wn from 'School Days' onward\; funk-rock grooves and big builds.\nSets: 8:
+ 00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.bluenot
+ ejazz.com/nyc/tm-event/stanley-clarke/
 URL:https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/
 END:VEVENT
 BEGIN:VEVENT
@@ -7316,11 +6739,11 @@ DTSTART:20270131T010000Z
 DTEND:20270131T050000Z
 SUMMARY:Stanley Clarke @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Avishai Cohen · Stanley Clarke leads an electric
-  fusion band with the bass out front\, known from 'School Days' onward\; f
- unk-rock grooves and big builds.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue No
- te Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/stanley-c
- larke/
+DESCRIPTION:MAYBE · near Stanley Clarke\, Al Di Meola & Jean-Luc Ponty · 
+ Stanley Clarke leads an electric fusion band with the bass out front\, kno
+ wn from 'School Days' onward\; funk-rock grooves and big builds.\nSets: 8:
+ 00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.bluenot
+ ejazz.com/nyc/tm-event/stanley-clarke/
 URL:https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/
 END:VEVENT
 BEGIN:VEVENT
@@ -7496,11 +6919,11 @@ DTSTART:20270201T010000Z
 DTEND:20270201T050000Z
 SUMMARY:Stanley Clarke @ Blue Note
 LOCATION:Blue Note\, 131 W 3rd St\, New York\, NY 10012
-DESCRIPTION:MAYBE · near Avishai Cohen · Stanley Clarke leads an electric
-  fusion band with the bass out front\, known from 'School Days' onward\; f
- unk-rock grooves and big builds.\nSets: 8:00 PM · 10:30 PM\nRoom: Blue No
- te Jazz Club\nTickets: https://www.bluenotejazz.com/nyc/tm-event/stanley-c
- larke/
+DESCRIPTION:MAYBE · near Stanley Clarke\, Al Di Meola & Jean-Luc Ponty · 
+ Stanley Clarke leads an electric fusion band with the bass out front\, kno
+ wn from 'School Days' onward\; funk-rock grooves and big builds.\nSets: 8:
+ 00 PM · 10:30 PM\nRoom: Blue Note Jazz Club\nTickets: https://www.bluenot
+ ejazz.com/nyc/tm-event/stanley-clarke/
 URL:https://www.bluenotejazz.com/nyc/tm-event/stanley-clarke/
 END:VEVENT
 BEGIN:VEVENT
@@ -7647,11 +7070,11 @@ DTEND:20270203T040000Z
 SUMMARY:Mike Stern Band with Dennis Chambers\, Randy Brecker\, Darryl Jones
  \, Leni Stern @ Birdland
 LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · near Nate Wood · Electric jazz-rock fusion: bop lines
-  and rock guitar over funk and swing\, with long solo builds\; marked from
-  Stern's records and live band.\nSets: 7:00 PM · 9:30 PM\nRoom: Birdland 
- Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-band-
- with-dennis-chambers-randy-brecker-darryl-jones-leni-stern/
+DESCRIPTION:MAYBE · near Wayne Krantz · Electric jazz-rock fusion: bop li
+ nes and rock guitar over funk and swing\, with long solo builds\; marked f
+ rom Stern's records and live band.\nSets: 7:00 PM · 9:30 PM\nRoom: Birdla
+ nd Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-ba
+ nd-with-dennis-chambers-randy-brecker-darryl-jones-leni-stern/
 URL:https://www.birdlandjazz.com/tm-event/mike-stern-band-with-dennis-chamb
  ers-randy-brecker-darryl-jones-leni-stern/
 END:VEVENT
@@ -7720,11 +7143,11 @@ DTEND:20270204T040000Z
 SUMMARY:Mike Stern Band with Dennis Chambers\, Randy Brecker\, Darryl Jones
  \, Leni Stern @ Birdland
 LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · near Nate Wood · Electric jazz-rock fusion: bop lines
-  and rock guitar over funk and swing\, with long solo builds\; marked from
-  Stern's records and live band.\nSets: 7:00 PM · 9:30 PM\nRoom: Birdland 
- Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-band-
- with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-3/
+DESCRIPTION:MAYBE · near Wayne Krantz · Electric jazz-rock fusion: bop li
+ nes and rock guitar over funk and swing\, with long solo builds\; marked f
+ rom Stern's records and live band.\nSets: 7:00 PM · 9:30 PM\nRoom: Birdla
+ nd Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-ba
+ nd-with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-3/
 URL:https://www.birdlandjazz.com/tm-event/mike-stern-band-with-dennis-chamb
  ers-randy-brecker-darryl-jones-leni-stern-3/
 END:VEVENT
@@ -7819,11 +7242,11 @@ DTEND:20270205T040000Z
 SUMMARY:Mike Stern Band with Dennis Chambers\, Randy Brecker\, Darryl Jones
  \, Leni Stern @ Birdland
 LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · near Nate Wood · Electric jazz-rock fusion: bop lines
-  and rock guitar over funk and swing\, with long solo builds\; marked from
-  Stern's records and live band.\nSets: 7:00 PM · 9:30 PM\nRoom: Birdland 
- Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-band-
- with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-5/
+DESCRIPTION:MAYBE · near Wayne Krantz · Electric jazz-rock fusion: bop li
+ nes and rock guitar over funk and swing\, with long solo builds\; marked f
+ rom Stern's records and live band.\nSets: 7:00 PM · 9:30 PM\nRoom: Birdla
+ nd Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-ba
+ nd-with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-5/
 URL:https://www.birdlandjazz.com/tm-event/mike-stern-band-with-dennis-chamb
  ers-randy-brecker-darryl-jones-leni-stern-5/
 END:VEVENT
@@ -7835,10 +7258,11 @@ DTEND:20270205T033000Z
 SUMMARY:meshell ndegeocello presented by jill newman productions @ The Pock
  et
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A singer-bassist's band playing her own songs across f
- unk\, soul and jazz\; marked from The Omnichord Real Book and her live ban
- d.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTickets: https://thepocketnyc.co
- m/event/jill-newman-productions-presents-meshell-ndegeocello/
+DESCRIPTION:MAYBE · near Esperanza Spalding · A singer-bassist's band pla
+ ying her own songs across funk\, soul and jazz\; marked from The Omnichord
+  Real Book and her live band.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTicke
+ ts: https://thepocketnyc.com/event/jill-newman-productions-presents-meshel
+ l-ndegeocello/
 URL:https://thepocketnyc.com/event/jill-newman-productions-presents-meshell
  -ndegeocello/
 END:VEVENT
@@ -7910,10 +7334,11 @@ DTEND:20270206T033000Z
 SUMMARY:meshell ndegeocello presented by jill newman productions @ The Pock
  et
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A singer-bassist's band playing her own songs across f
- unk\, soul and jazz\; marked from The Omnichord Real Book and her live ban
- d.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTickets: https://thepocketnyc.co
- m/event/jill-newman-productions-presents-meshell-ndegeocello/
+DESCRIPTION:MAYBE · near Esperanza Spalding · A singer-bassist's band pla
+ ying her own songs across funk\, soul and jazz\; marked from The Omnichord
+  Real Book and her live band.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTicke
+ ts: https://thepocketnyc.com/event/jill-newman-productions-presents-meshel
+ l-ndegeocello/
 URL:https://thepocketnyc.com/event/jill-newman-productions-presents-meshell
  -ndegeocello/
 END:VEVENT
@@ -7949,11 +7374,11 @@ DTEND:20270206T050000Z
 SUMMARY:Mike Stern Band with Dennis Chambers\, Randy Brecker\, Darryl Jones
  \, Leni Stern @ Birdland
 LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · near Nate Wood · Electric jazz-rock fusion: bop lines
-  and rock guitar over funk and swing\, with long solo builds\; marked from
-  Stern's records and live band.\nSets: 8:30 PM · 10:30 PM\nRoom: Birdland
-  Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-band
- -with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-7/
+DESCRIPTION:MAYBE · near Wayne Krantz · Electric jazz-rock fusion: bop li
+ nes and rock guitar over funk and swing\, with long solo builds\; marked f
+ rom Stern's records and live band.\nSets: 8:30 PM · 10:30 PM\nRoom: Birdl
+ and Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-b
+ and-with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-7/
 URL:https://www.birdlandjazz.com/tm-event/mike-stern-band-with-dennis-chamb
  ers-randy-brecker-darryl-jones-leni-stern-7/
 END:VEVENT
@@ -8050,10 +7475,11 @@ DTEND:20270207T033000Z
 SUMMARY:meshell ndegeocello presented by jill newman productions @ The Pock
  et
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A singer-bassist's band playing her own songs across f
- unk\, soul and jazz\; marked from The Omnichord Real Book and her live ban
- d.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTickets: https://thepocketnyc.co
- m/event/jill-newman-productions-presents-meshell-ndegeocello/
+DESCRIPTION:MAYBE · near Esperanza Spalding · A singer-bassist's band pla
+ ying her own songs across funk\, soul and jazz\; marked from The Omnichord
+  Real Book and her live band.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTicke
+ ts: https://thepocketnyc.com/event/jill-newman-productions-presents-meshel
+ l-ndegeocello/
 URL:https://thepocketnyc.com/event/jill-newman-productions-presents-meshell
  -ndegeocello/
 END:VEVENT
@@ -8099,11 +7525,11 @@ DTEND:20270207T050000Z
 SUMMARY:Mike Stern Band with Dennis Chambers\, Randy Brecker\, Darryl Jones
  \, Leni Stern @ Birdland
 LOCATION:Birdland\, 315 W 44th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · near Nate Wood · Electric jazz-rock fusion: bop lines
-  and rock guitar over funk and swing\, with long solo builds\; marked from
-  Stern's records and live band.\nSets: 8:30 PM · 10:30 PM\nRoom: Birdland
-  Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-band
- -with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-9/
+DESCRIPTION:MAYBE · near Wayne Krantz · Electric jazz-rock fusion: bop li
+ nes and rock guitar over funk and swing\, with long solo builds\; marked f
+ rom Stern's records and live band.\nSets: 8:30 PM · 10:30 PM\nRoom: Birdl
+ and Jazz Club\nTickets: https://www.birdlandjazz.com/tm-event/mike-stern-b
+ and-with-dennis-chambers-randy-brecker-darryl-jones-leni-stern-9/
 URL:https://www.birdlandjazz.com/tm-event/mike-stern-band-with-dennis-chamb
  ers-randy-brecker-darryl-jones-leni-stern-9/
 END:VEVENT
@@ -8182,10 +7608,11 @@ DTEND:20270208T033000Z
 SUMMARY:meshell ndegeocello presented by jill newman productions @ The Pock
  et
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A singer-bassist's band playing her own songs across f
- unk\, soul and jazz\; marked from The Omnichord Real Book and her live ban
- d.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTickets: https://thepocketnyc.co
- m/event/jill-newman-productions-presents-meshell-ndegeocello/
+DESCRIPTION:MAYBE · near Esperanza Spalding · A singer-bassist's band pla
+ ying her own songs across funk\, soul and jazz\; marked from The Omnichord
+  Real Book and her live band.\nSets: 7:00 PM · 9:00 PM\nPrice: $45\nTicke
+ ts: https://thepocketnyc.com/event/jill-newman-productions-presents-meshel
+ l-ndegeocello/
 URL:https://thepocketnyc.com/event/jill-newman-productions-presents-meshell
  -ndegeocello/
 END:VEVENT
@@ -9855,10 +9282,10 @@ DTSTART:20270306T000000Z
 DTEND:20270306T033000Z
 SUMMARY:Marquis Hill @ The Pocket
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A trumpeter's band joining Chicago hard bop to hip-hop
-  and R&B grooves\; no roster printed\, marked from Modern Flows and his Bl
- acktet.\nSets: 7:00 PM · 9:00 PM\nPrice: $35\nTickets: https://thepocketn
- yc.com/event/marquis-hill/
+DESCRIPTION:MAYBE · near Robert Glasper · A trumpeter's band joining Chic
+ ago hard bop to hip-hop and R&B grooves\; no roster printed\, marked from 
+ Modern Flows and his Blacktet.\nSets: 7:00 PM · 9:00 PM\nPrice: $35\nTick
+ ets: https://thepocketnyc.com/event/marquis-hill/
 URL:https://thepocketnyc.com/event/marquis-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -9905,10 +9332,10 @@ DTSTART:20270307T000000Z
 DTEND:20270307T033000Z
 SUMMARY:Marquis Hill @ The Pocket
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A trumpeter's band joining Chicago hard bop to hip-hop
-  and R&B grooves\; no roster printed\, marked from Modern Flows and his Bl
- acktet.\nSets: 7:00 PM · 9:00 PM\nPrice: $35\nTickets: https://thepocketn
- yc.com/event/marquis-hill/
+DESCRIPTION:MAYBE · near Robert Glasper · A trumpeter's band joining Chic
+ ago hard bop to hip-hop and R&B grooves\; no roster printed\, marked from 
+ Modern Flows and his Blacktet.\nSets: 7:00 PM · 9:00 PM\nPrice: $35\nTick
+ ets: https://thepocketnyc.com/event/marquis-hill/
 URL:https://thepocketnyc.com/event/marquis-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -9918,10 +9345,10 @@ DTSTART:20270308T000000Z
 DTEND:20270308T033000Z
 SUMMARY:Marquis Hill @ The Pocket
 LOCATION:The Pocket\, 130 W 46th St\, New York\, NY 10036
-DESCRIPTION:MAYBE · A trumpeter's band joining Chicago hard bop to hip-hop
-  and R&B grooves\; no roster printed\, marked from Modern Flows and his Bl
- acktet.\nSets: 7:00 PM · 9:00 PM\nPrice: $35\nTickets: https://thepocketn
- yc.com/event/marquis-hill/
+DESCRIPTION:MAYBE · near Robert Glasper · A trumpeter's band joining Chic
+ ago hard bop to hip-hop and R&B grooves\; no roster printed\, marked from 
+ Modern Flows and his Blacktet.\nSets: 7:00 PM · 9:00 PM\nPrice: $35\nTick
+ ets: https://thepocketnyc.com/event/marquis-hill/
 URL:https://thepocketnyc.com/event/marquis-hill/
 END:VEVENT
 BEGIN:VEVENT
@@ -10363,10 +9790,10 @@ DTSTART:20270511T230000Z
 DTEND:20270512T003000Z
 SUMMARY:GoGo Penguin @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:PICK · near Esbjörn Svensson · A Manchester piano trio playi
- ng composed\, electronica-derived grooves with minimalist piano and long b
- uilds\; marked from its records.\nSets: 7:00 PM\nRoom: Main Space\nTickets
- : https://lpr.com/lpr_events/gogo27nyc/
+DESCRIPTION:PICK · near GoGo Penguin · A Manchester piano trio playing co
+ mposed\, electronica-derived grooves with minimalist piano and long builds
+ \; marked from its records.\nSets: 7:00 PM\nRoom: Main Space\nTickets: htt
+ ps://lpr.com/lpr_events/gogo27nyc/
 URL:https://lpr.com/lpr_events/gogo27nyc/
 END:VEVENT
 BEGIN:VEVENT
