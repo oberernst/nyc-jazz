@@ -289,7 +289,11 @@ const render = (data) => {
       { class: "where" },
       h("a", { class: "venue", href: venues[show.venue].url }, venues[show.venue].name),
       " ",
-      h("span", { class: "hood" }, venues[show.venue].neighborhood),
+      h(
+        "a",
+        { class: "hood", href: `map.html#room-${show.venue}`, title: "On the map" },
+        venues[show.venue].neighborhood,
+      ),
     );
 
   const article = ({ show, opening, returns }) =>

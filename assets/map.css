@@ -1,0 +1,388 @@
+:root {
+  --sign-uptown: #9a4a1c;
+  --sign-midtown: #a3262c;
+  --sign-village: #2f6a3a;
+  --sign-downtown: #2f4f86;
+  --sign-queens: #6b3b86;
+  --sign-williamsburg: #7a5a08;
+  --sign-bedstuy: #17665a;
+  --sign-brownstone: #8a3a1c;
+  --ink: #17171a;
+  --quiet: #4a4a52;
+  --water: #d3e3e7;
+  --wave: #a9c4cc;
+  --aside: #b9b6b0;
+  --coast: #5b6f77;
+  --land: #f6f1e4;
+  --gridline: #b9ccd2;
+  --uptown: #f3e3c3;
+  --midtown: #f4dcd1;
+  --village: #dfe8c9;
+  --downtown: #dbe3ee;
+  --queens: #ebdfee;
+  --williamsburg: #f6e6b8;
+  --bedstuy: #d3e8dd;
+  --brownstone: #f1d8c4;
+  --park: #bcd6a4;
+  --leaf: #6f9a58;
+  --leafshade: #4f7a3f;
+  --stop: #ffffff;
+  --tie: #17171a;
+  --bus: #0a3a75;
+  --lamp: #ffc93c;
+  --unlit: #5d6470;
+  --wall: #fbf7ee;
+  --shade: #cfc6b6;
+  --roof: #8a5a44;
+  --trim: #e6dcc8;
+  --awning: #a8322a;
+  --den: #8d8676;
+  --paper: #ffffff;
+  --trunk-seventh: #d0202c;
+  --trunk-lexington: #007a43;
+  --trunk-flushing: #9a38a1;
+  --trunk-eighth: #0055b8;
+  --trunk-sixth: #b84c00;
+  --trunk-crosstown: #4c7a1f;
+  --trunk-nassau: #85552f;
+  --trunk-canarsie: #666b70;
+  --trunk-broadway: #f6bc26;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --sign-uptown: #f0b27a;
+    --sign-midtown: #f2a39b;
+    --sign-village: #a7d59a;
+    --sign-downtown: #a9c4f2;
+    --sign-queens: #d5b2ea;
+    --sign-williamsburg: #ecc961;
+    --sign-bedstuy: #8edac8;
+    --sign-brownstone: #f0a98a;
+    --ink: #f1f1f4;
+    --quiet: #c3c3cc;
+    --water: #0c1722;
+    --wave: #1d3142;
+    --aside: #45474f;
+    --coast: #6d8794;
+    --land: #1d2024;
+    --gridline: #1c2f3e;
+    --uptown: #2b2519;
+    --midtown: #2e2020;
+    --village: #1f2919;
+    --downtown: #1b2430;
+    --queens: #292030;
+    --williamsburg: #2d2714;
+    --bedstuy: #172a23;
+    --brownstone: #2e221a;
+    --park: #1d3a1f;
+    --leaf: #4d7a44;
+    --leafshade: #335a30;
+    --stop: #0c0c0e;
+    --tie: #f1f1f4;
+    --bus: #a9d0ff;
+    --lamp: #ffd257;
+    --unlit: #11141a;
+    --wall: #59606c;
+    --shade: #3b414b;
+    --roof: #7a5140;
+    --trim: #767d89;
+    --awning: #b5463c;
+    --den: #2a2520;
+    --paper: #15181d;
+  }
+}
+
+:root[data-theme="dark"] {
+  --sign-uptown: #f0b27a;
+  --sign-midtown: #f2a39b;
+  --sign-village: #a7d59a;
+  --sign-downtown: #a9c4f2;
+  --sign-queens: #d5b2ea;
+  --sign-williamsburg: #ecc961;
+  --sign-bedstuy: #8edac8;
+  --sign-brownstone: #f0a98a;
+  --ink: #f1f1f4;
+  --quiet: #c3c3cc;
+  --water: #0c1722;
+  --wave: #1d3142;
+  --aside: #45474f;
+  --coast: #6d8794;
+  --land: #1d2024;
+  --gridline: #1c2f3e;
+  --uptown: #2b2519;
+  --midtown: #2e2020;
+  --village: #1f2919;
+  --downtown: #1b2430;
+  --queens: #292030;
+  --williamsburg: #2d2714;
+  --bedstuy: #172a23;
+  --brownstone: #2e221a;
+  --park: #1d3a1f;
+  --leaf: #4d7a44;
+  --leafshade: #335a30;
+  --stop: #0c0c0e;
+  --tie: #f1f1f4;
+  --bus: #a9d0ff;
+  --lamp: #ffd257;
+  --unlit: #11141a;
+  --wall: #59606c;
+  --shade: #3b414b;
+  --roof: #7a5140;
+  --trim: #767d89;
+  --awning: #b5463c;
+  --den: #2a2520;
+  --paper: #15181d;
+}
+
+.trunk-seventh { --trunk: var(--trunk-seventh); --letter: #ffffff; }
+.trunk-lexington { --trunk: var(--trunk-lexington); --letter: #ffffff; }
+.trunk-flushing { --trunk: var(--trunk-flushing); --letter: #ffffff; }
+.trunk-eighth { --trunk: var(--trunk-eighth); --letter: #ffffff; }
+.trunk-sixth { --trunk: var(--trunk-sixth); --letter: #ffffff; }
+.trunk-crosstown { --trunk: var(--trunk-crosstown); --letter: #ffffff; }
+.trunk-nassau { --trunk: var(--trunk-nassau); --letter: #ffffff; }
+.trunk-canarsie { --trunk: var(--trunk-canarsie); --letter: #ffffff; }
+.trunk-broadway { --trunk: var(--trunk-broadway); --letter: #17171a; }
+
+.land-uptown { --ground-tint: var(--uptown); --sign: var(--sign-uptown); --roof: #8a5a44; --awning: #b5532a; }
+.land-midtown { --ground-tint: var(--midtown); --sign: var(--sign-midtown); --roof: #6b5876; --awning: #c2352b; }
+.land-village { --ground-tint: var(--village); --sign: var(--sign-village); --roof: #7c4a3c; --awning: #2f7a55; }
+.land-downtown { --ground-tint: var(--downtown); --sign: var(--sign-downtown); --roof: #56657c; --awning: #b5532a; }
+.land-queens { --ground-tint: var(--queens); --sign: var(--sign-queens); --roof: #7a5a86; --awning: #c2352b; }
+.land-williamsburg { --ground-tint: var(--williamsburg); --sign: var(--sign-williamsburg); --roof: #7d6a3a; --awning: #1f6f86; }
+.land-bedstuy { --ground-tint: var(--bedstuy); --sign: var(--sign-bedstuy); --roof: #7a4b3c; --awning: #c2352b; }
+.land-brownstone { --ground-tint: var(--brownstone); --sign: var(--sign-brownstone); --roof: #8a4b36; --awning: #2f6f55; }
+
+.map-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 356px;
+  grid-template-rows: auto auto auto auto;
+  grid-template-areas: "masthead masthead" "controls controls" "drawing index" "footer footer";
+  column-gap: 24px;
+  max-width: 1880px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.map-controls {
+  grid-area: controls;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  padding: 12px 0;
+}
+.nights, .bullets, .bus-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.map-controls .chip[aria-pressed="true"] { border-color: var(--text); background: var(--text); color: var(--ground); }
+.bus-pick { gap: 10px; }
+.bus-pick label { font: 600 var(--size-label)/1 var(--face); }
+.bus-pick select {
+  min-height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  background: var(--ground);
+  color: var(--text);
+  font: 400 var(--size-body)/1.2 var(--face);
+}
+.told { flex: 1 1 260px; margin: 0; font: 400 var(--size-text)/1.4 var(--face); }
+
+.bullet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--trunk);
+  color: var(--letter);
+  font: 700 var(--size-small)/1 var(--face);
+}
+button.bullet { width: 32px; min-height: 32px; padding: 0; font-size: var(--size-text); cursor: pointer; }
+button.bullet:hover { box-shadow: 0 0 0 2px var(--ground), 0 0 0 3px var(--text); }
+button.bullet[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--ground), 0 0 0 5px var(--text); }
+
+.drawing { grid-area: drawing; position: relative; min-width: 0; }
+.paper { overflow: auto; overscroll-behavior: contain; border: 1px solid var(--coast); border-radius: 4px; background: var(--water); }
+.zoom { display: flex; gap: 6px; }
+.zoom .chip { justify-content: center; width: 36px; padding: 0; font-size: var(--size-night); }
+
+.sheet { display: block; width: 100%; min-width: 1100px; height: auto; font-family: var(--face); }
+.sheet[data-zoom="1"] { width: 1500px; max-width: none; }
+.sheet[data-zoom="2"] { width: 2100px; max-width: none; }
+
+.water { fill: var(--water); }
+.wave { fill: none; stroke: var(--wave); stroke-width: 1; }
+.shore { fill: var(--land); stroke: var(--wave); stroke-width: 14; stroke-linejoin: round; }
+.coast { fill: none; stroke: var(--coast); stroke-width: 1.5; stroke-linejoin: round; }
+.land { fill: var(--ground-tint); stroke: var(--coast); stroke-width: 1; stroke-dasharray: 10 4 2 4; }
+.grid { fill: none; stroke: var(--gridline); stroke-width: 1; }
+.grid-name { fill: var(--ink); font: 600 15px/1 var(--face); text-anchor: middle; }
+.frame { fill: none; stroke: var(--ink); stroke-width: 2; }
+
+.park { fill: var(--park); stroke: var(--leaf); stroke-width: 1.5; }
+.park-name { fill: var(--ink); font: 400 15px/1 var(--face); font-style: italic; text-anchor: middle; }
+.stem { stroke: var(--roof, #7a5140); stroke-width: 2; }
+.leaves { fill: var(--leaf); }
+.leaves-shade { fill: var(--leafshade); }
+.land-title { fill: var(--sign); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; paint-order: stroke; font: 800 27px/1 var(--face); text-anchor: middle; }
+
+.deck { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.tower { fill: none; stroke: var(--ink); stroke-width: 5; }
+.cable { fill: none; stroke: var(--ink); stroke-width: 1.25; }
+.ferry { fill: #e8731c; }
+.ferry-house { fill: #f39a4a; }
+.ferry-line { stroke: var(--ink); stroke-width: 3; stroke-dasharray: 4 3; }
+.ferry-stack { fill: var(--ink); }
+.wake { fill: none; stroke: var(--coast); stroke-width: 1.5; }
+
+.casing { fill: none; stroke: var(--paper); stroke-width: 8; stroke-linecap: butt; stroke-linejoin: round; }
+.way { fill: none; stroke: var(--trunk); stroke-width: 5; stroke-linejoin: round; }
+
+.hop-way { fill: none; stroke: var(--bus); stroke-width: 2.5; stroke-dasharray: 7 5; }
+.flag-plate { fill: var(--bus); }
+.flag-name { fill: var(--water); font: 700 15px/1 var(--face); text-anchor: middle; }
+
+.transfer { fill: none; stroke: var(--ink); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.transfer-core { fill: none; stroke: var(--stop); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.stop-edge { fill: none; stroke: var(--ink); stroke-width: 14; stroke-linecap: round; }
+.stop { fill: none; stroke: var(--stop); stroke-width: 9; stroke-linecap: round; }
+.station-name {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font: 500 15px/1 var(--face);
+}
+
+.line-bullet circle { fill: var(--trunk); stroke: var(--paper); stroke-width: 1.5; }
+.line-bullet text { fill: var(--letter); font: 700 15px/1 var(--face); text-anchor: middle; }
+
+.tie-line { fill: none; stroke: var(--tie); stroke-width: 1.25; }
+.tie-tick { fill: none; stroke: var(--tie); stroke-width: 2.5; }
+.walk-time {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font: 700 15px/1 var(--face);
+  text-anchor: middle;
+}
+
+.room { cursor: pointer; text-decoration: none; }
+.room:focus { outline: none; }
+.plot { fill: var(--paper); stroke: var(--coast); stroke-width: 1; }
+.room polygon { stroke: var(--ink); stroke-width: 0.75; stroke-linejoin: round; }
+.house-left { fill: var(--wall); }
+.house-right { fill: var(--shade); }
+.house-roof { fill: var(--roof); }
+.house-trim { fill: var(--trim); }
+.house-awning { fill: var(--awning); }
+.house-den { fill: var(--den); }
+.house-floor { fill: var(--roof); }
+.house-leg { fill: var(--ink); }
+.house-lamp { fill: var(--unlit); }
+.room[data-on] .house-lamp { fill: var(--lamp); }
+.badge { fill: var(--ink); stroke: var(--paper); stroke-width: 1.5; }
+.number { fill: var(--paper); font: 700 15px/1 var(--face); text-anchor: middle; }
+.room-name {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font: 700 16px/1 var(--face);
+}
+.sign { display: none; }
+.room[data-on] .sign { display: inline; }
+.sign-plate { fill: var(--lamp); stroke: #17171a; stroke-width: 1.5; }
+.sign-text { fill: #17171a; font: 700 15px/1 var(--face); text-anchor: middle; }
+
+.room:hover .plot { stroke: var(--ink); stroke-width: 2.5; }
+.room[data-chosen] .plot { fill: var(--lamp); stroke: var(--ink); stroke-width: 3; }
+.room:focus-visible .plot { stroke: var(--focus); stroke-width: 4; }
+.tie[data-chosen] .tie-line { stroke-width: 3; }
+
+.way[data-off], .hop[data-off] .hop-way { stroke: var(--aside); }
+.line-bullet[data-off] circle { fill: var(--aside); }
+.line-bullet[data-off] text { fill: var(--ink); }
+.flag[data-off], .tie[data-off], .walk[data-off] { display: none; }
+.room[data-off] polygon { fill: var(--ground-tint); stroke: var(--coast); }
+.room[data-off] .plot { fill: none; }
+.room[data-off] .badge { fill: var(--quiet); }
+.room[data-off] .room-name { font-weight: 400; }
+.room[data-off] .sign { display: none; }
+
+.key-plate { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
+.key-rule { fill: none; stroke: var(--ink); stroke-width: 1; }
+.key-title { fill: var(--ink); font: 800 30px/1 var(--face); }
+.key-label { fill: var(--ink); font: 700 15px/1 var(--face); }
+.key-text { fill: var(--ink); font: 400 15px/1 var(--face); }
+.compass-ring { fill: none; stroke: var(--ink); stroke-width: 1; }
+.compass-ticks { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.compass-half { fill: var(--ink); }
+.compass-rest { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
+.compass-name { fill: var(--ink); font: 800 18px/1 var(--face); text-anchor: middle; }
+
+.index { grid-area: index; align-self: start; position: sticky; top: 0; max-height: 100vh; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding: 0 4px 24px 2px; }
+.index:focus { outline: none; }
+.index-land { margin-bottom: 18px; border-left: 6px solid var(--ground-tint); padding-left: 10px; }
+.index-land h2 { margin: 0 0 4px; font: 700 var(--size-night)/1.4 var(--face); }
+.entry { border-top: 1px solid var(--rule); }
+.entry summary { display: flex; align-items: center; gap: 10px; min-height: 36px; padding: 4px 6px 4px 2px; cursor: pointer; list-style: none; }
+.entry summary::-webkit-details-marker { display: none; }
+.entry summary:hover { background: var(--raised); }
+.entry-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--text);
+  color: var(--ground);
+  font: 700 var(--size-label)/1 var(--face);
+}
+.entry-name { font: 600 var(--size-body)/1.3 var(--face); }
+.entry-on { margin-left: auto; color: var(--muted); font: 400 var(--size-small)/1.3 var(--face); font-variant-numeric: tabular-nums; text-align: right; }
+.entry[data-on] .entry-on { color: var(--text); font-weight: 600; }
+.entry[data-off] .entry-name { color: var(--muted); font-weight: 400; }
+.entry[data-off] .entry-number { background: var(--edge); }
+.entry[open] { background: var(--raised); }
+.entry-body { padding: 0 10px 12px 36px; }
+.entry-place { margin: 0; color: var(--muted); font-size: var(--size-meta); }
+.entry-body h3 { margin: 12px 0 4px; font: 700 var(--size-label)/1.4 var(--face); }
+.rides, .buses, .entry-nights { margin: 0; padding: 0; list-style: none; }
+.rides li, .buses li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 8px; padding: 5px 0; border-top: 1px solid var(--rule); font: 400 var(--size-meta)/1.35 var(--face); }
+.ride-lines { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 3px; }
+.ride-walk { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.step-free { grid-column: 1 / -1; color: var(--muted); font-size: var(--size-small); }
+.buses li { grid-template-columns: 76px minmax(0, 1fr) auto; }
+.route { justify-self: start; padding: 2px 6px; border-radius: 4px; background: var(--bus); color: var(--ground); font: 700 var(--size-label)/1.3 var(--face); }
+.entry-nights li { padding: 6px 0; border-top: 1px solid var(--rule); font: 400 var(--size-meta)/1.4 var(--face); }
+.entry-when { display: block; color: var(--muted); font-variant-numeric: tabular-nums; }
+.entry-title { font-weight: 600; }
+.entry-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 12px 0 0; font-size: var(--size-meta); }
+
+.map-page .footer { grid-area: footer; margin-top: 20px; }
+
+@media (max-width: 1100px) {
+  .map-page { display: flex; flex-direction: column; padding: 0 16px; }
+  .paper { max-height: 72vh; }
+  .index { position: static; max-height: none; overflow-y: visible; margin-top: 20px; }
+  .map-controls .chip, .zoom .chip, .bus-pick select { min-height: 40px; }
+  button.bullet { width: 40px; min-height: 40px; }
+  .entry summary { min-height: 44px; }
+}
+
+@media print {
+  .map-controls, .zoom, .skip { display: none; }
+  .map-page { display: block; max-width: none; padding: 0; }
+  .paper { overflow: visible; }
+  .paper .sheet { min-width: 0; }
+}
