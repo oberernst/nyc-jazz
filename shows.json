@@ -2954,12 +2954,23 @@
           "name": "Yago Vazquez",
           "note": "Name-only match: an artist of this name is filed this way",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Steven Bowman",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2026-12-29",
       "doors": "10:15 PM",
       "ends": "2026-12-29T23:45:00-05:00",
       "genres": [
+        "bass",
         "piano"
       ],
       "id": "show-smalls-36848",
@@ -8086,7 +8097,7 @@
       "doors": "5:00 PM",
       "ends": "2027-01-08T18:30:00-05:00",
       "genres": [],
-      "id": "show-jazz-gallery-31291",
+      "id": "show-jazz-gallery-37138",
       "label": "UNFILED",
       "liking": null,
       "night": "Friday, January 8",
@@ -8094,8 +8105,8 @@
       "pick": null,
       "starts": "2027-01-08T17:00:00-05:00",
       "tickets": "https://jazzgallery.org/calendar/steve-sussman-exhibition-opening-jan-08-2027",
-      "title": "Steven Sussman presents \"Jazz, Seen\" Exhibition Opening",
-      "uid": "31291@nycjazz",
+      "title": "Steven Sussman presents \"Jazz, Seen: Part 2\" Exhibition Opening",
+      "uid": "37138@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "unknown",
       "why": []
@@ -12289,6 +12300,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-14",
+      "doors": "10:15 PM",
+      "ends": "2027-01-15T01:00:00-05:00",
+      "genres": [],
+      "id": "show-django-37204",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/mark-whitfield-42/?selected_date=2027-01-14",
+      "title": "Mark Whitfield",
+      "uid": "37204@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -13448,6 +13481,28 @@
       "title": "Guachinangos",
       "uid": "31780@nycjazz",
       "venue": "barbes",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-16",
+      "doors": "11:00 PM",
+      "ends": "2027-01-17T01:45:00-05:00",
+      "genres": [],
+      "id": "show-django-37252",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "sets 11:00 PM · 12:15 AM"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T23:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/freddy-deboe-4/?selected_date=2027-01-16",
+      "title": "Freddy DeBoe Band",
+      "uid": "37252@nycjazz",
+      "venue": "django",
       "verdict": "unknown",
       "why": []
     },
@@ -14626,6 +14681,28 @@
       "uid": "3400@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-19",
+      "doors": "7:00 PM",
+      "ends": "2027-01-19T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-37249",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, January 19",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-19T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/mafalda-minnozzi-5/?selected_date=2027-01-19",
+      "title": "Mafalda Minnozzi Quartet",
+      "uid": "37249@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -15815,6 +15892,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-21",
+      "doors": "7:00 PM",
+      "ends": "2027-01-21T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-37206",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 21",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-21T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/darnell-white-30/?selected_date=2027-01-21",
+      "title": "Darnell White Trio",
+      "uid": "37206@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -16436,6 +16535,88 @@
       "title": "Bill Saxton & The Harlem All-Stars",
       "uid": "3297@nycjazz",
       "venue": "bills-place",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Dabin Ryu",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alto-sax"
+          ],
+          "headliner": false,
+          "name": "Nathan Raising",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Kevin Sun",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Benjamin Young",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Willis Edmundson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "7:00 PM",
+      "ends": "2027-01-22T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "alto-sax",
+        "bass",
+        "drums",
+        "piano",
+        "tenor-sax"
+      ],
+      "id": "show-jazz-gallery-37148",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-22T19:00:00-05:00",
+      "tickets": "https://jazzgallery.org/calendar/dabin-jan-2027",
+      "title": "Dabin Ryu \"Discomfort\"",
+      "uid": "37148@nycjazz",
+      "venue": "jazz-gallery",
       "verdict": "jazz",
       "why": []
     },
@@ -17760,6 +17941,28 @@
     },
     {
       "acts": [],
+      "date": "2027-01-23",
+      "doors": "11:00 PM",
+      "ends": "2027-01-24T01:45:00-05:00",
+      "genres": [],
+      "id": "show-django-37233",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "sets 11:00 PM · 12:15 AM"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T23:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/ac-lincoln-22/?selected_date=2027-01-23",
+      "title": "AC Lincoln Quintet",
+      "uid": "37233@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-01-24",
       "doors": "1:30 PM",
       "ends": "2027-01-24T15:00:00-05:00",
@@ -19029,6 +19232,28 @@
     },
     {
       "acts": [],
+      "date": "2027-01-26",
+      "doors": "10:15 PM",
+      "ends": "2027-01-27T01:00:00-05:00",
+      "genres": [],
+      "id": "show-django-37215",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, January 26",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-26T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/ny-flamenco-5/?selected_date=2027-01-26",
+      "title": "The New York Flamenco All-Stars",
+      "uid": "37215@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-01-27",
       "doors": "5:30 PM",
       "ends": "2027-01-27T19:00:00-05:00",
@@ -19069,6 +19294,28 @@
       "title": "Benny Green Trio",
       "uid": "3176@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-27",
+      "doors": "7:00 PM",
+      "ends": "2027-01-27T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-37234",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Wednesday, January 27",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-27T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/brent-canter-5/?selected_date=2027-01-27",
+      "title": "Brent Canter Quartet",
+      "uid": "37234@nycjazz",
+      "venue": "django",
       "verdict": "unknown",
       "why": []
     },
@@ -20752,6 +20999,28 @@
       "uid": "3261@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-30",
+      "doors": "7:30 PM",
+      "ends": "2027-01-30T22:45:00-05:00",
+      "genres": [],
+      "id": "show-django-37218",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "sets 7:30 PM · 9:15 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-30T19:30:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/khailah-johnson-7/?selected_date=2027-01-30",
+      "title": "Khailah Johnson Quartet",
+      "uid": "37218@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -26456,6 +26725,28 @@
     {
       "acts": [],
       "date": "2027-02-18",
+      "doors": "7:00 PM",
+      "ends": "2027-02-18T22:30:00-05:00",
+      "genres": [],
+      "id": "show-jazz-gallery-37157",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, February 18",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM"
+      ],
+      "pick": null,
+      "starts": "2027-02-18T19:00:00-05:00",
+      "tickets": "https://jazzgallery.org/calendar/rhbb-jan-2027-c64lp",
+      "title": "Roy Hargrove Big Band Monthly Residency",
+      "uid": "37157@nycjazz",
+      "venue": "jazz-gallery",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-18",
       "doors": "8:00 PM",
       "ends": "2027-02-18T21:30:00-05:00",
       "genres": [],
@@ -29249,6 +29540,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-03-11",
+      "doors": "7:00 PM",
+      "ends": "2027-03-11T22:30:00-05:00",
+      "genres": [],
+      "id": "show-jazz-gallery-37162",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, March 11",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM"
+      ],
+      "pick": null,
+      "starts": "2027-03-11T19:00:00-05:00",
+      "tickets": "https://jazzgallery.org/calendar/rhbb-march-2027",
+      "title": "Roy Hargrove Big Band Monthly Residency",
+      "uid": "37162@nycjazz",
+      "venue": "jazz-gallery",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "weak",
@@ -30288,7 +30601,7 @@
       "ahead": "74 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -30296,7 +30609,7 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -30304,7 +30617,7 @@
       "ahead": "91 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -30312,7 +30625,7 @@
       "ahead": "21 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -30320,7 +30633,7 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -30328,7 +30641,7 @@
       "ahead": "157 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -30336,7 +30649,7 @@
       "ahead": "54 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -30344,7 +30657,7 @@
       "ahead": "4 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -30352,7 +30665,7 @@
       "ahead": "5 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -30360,7 +30673,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -30368,7 +30681,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -30376,7 +30689,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -30392,7 +30705,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -30408,7 +30721,7 @@
       "ahead": "14 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -30416,7 +30729,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -30424,7 +30737,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -30432,7 +30745,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -30440,7 +30753,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -30448,7 +30761,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -30456,15 +30769,15 @@
       "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "52 shows ahead",
+      "ahead": "60 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -30472,15 +30785,15 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
     {
-      "ahead": "25 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -30488,7 +30801,7 @@
       "ahead": "63 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -30496,7 +30809,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -30504,7 +30817,7 @@
       "ahead": "63 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -30512,7 +30825,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 28, 7:27 AM",
+      "read": "read Dec 28, 1:23 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -30520,7 +30833,7 @@
       "ahead": "35 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 7:26 AM",
+      "read": "read Dec 28, 1:22 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
