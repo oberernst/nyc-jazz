@@ -28,11 +28,19 @@
     },
     {
       "family": "jazz",
+      "slug": "bebop"
+    },
+    {
+      "family": "jazz",
       "slug": "chamber-jazz"
     },
     {
       "family": "jazz",
       "slug": "contemporary"
+    },
+    {
+      "family": "jazz",
+      "slug": "cool-jazz"
     },
     {
       "family": "jazz",
@@ -1764,6 +1772,57 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "jazz",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Vanisha Gould",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Chris McCarthy",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "4:00 PM",
+      "ends": "2026-12-29T17:30:00-05:00",
+      "genres": [
+        "jazz",
+        "vocal-jazz",
+        "piano",
+        "vocals"
+      ],
+      "id": "show-smalls-36846",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "Jazzcultural"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T16:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34787-in-the-cafe-with-vanisha-gould/",
+      "title": "In the Cafe with Vanisha Gould",
+      "uid": "36846@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2026-12-29",
       "doors": "5:00 PM",
@@ -1903,6 +1962,150 @@
       "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
       "uid": "36530@nycjazz",
       "venue": "smoke",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Michael Kanan",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "bebop",
+            "cool-jazz",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Bill Crow",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Steve Little",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "6:00 PM",
+      "ends": "2026-12-29T21:00:00-05:00",
+      "genres": [
+        "bebop",
+        "cool-jazz",
+        "jazz",
+        "bass",
+        "double-bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-36850",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 6:00 PM · 7:30 PM",
+        "Mezzrow"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T18:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34592-michael-kanan-trio/",
+      "title": "Michael Kanan Trio",
+      "uid": "36850@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "saxophone",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Tobias Meinhart",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Eden Ladin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Martin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jochen Rueckert",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "6:00 PM",
+      "ends": "2026-12-29T21:00:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "bass",
+        "drums",
+        "piano",
+        "saxophone",
+        "tenor-sax"
+      ],
+      "id": "show-smalls-36853",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 6:00 PM · 7:30 PM",
+        "Smalls"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T18:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34634-tobias-meinhart-quartet/",
+      "title": "Tobias Meinhart Quartet",
+      "uid": "36853@nycjazz",
+      "venue": "smalls",
       "verdict": "jazz",
       "why": []
     },
@@ -2228,6 +2431,71 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Theo Hill",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "fusion",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Damion Reid",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "double-bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Dezron Douglas",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "7:30 PM",
+      "ends": "2026-12-29T22:30:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "bass",
+        "double-bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-36852",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 7:30 PM · 9:00 PM",
+        "Jazzcultural"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T19:30:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34652-theo-hill-trio/",
+      "title": "Theo Hill Trio",
+      "uid": "36852@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "saxophone",
@@ -2496,6 +2764,153 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Lucas Pino",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Anthony Hervey",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alto-sax",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Alex LoRe",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trombone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Nick Finzer",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "baritone-sax"
+          ],
+          "headliner": false,
+          "name": "Andrew Gutauskas",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "9:00 PM",
+      "ends": "2026-12-30T00:00:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "baritone-sax",
+        "tenor-sax",
+        "trombone",
+        "trumpet"
+      ],
+      "id": "show-smalls-36849",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 9:00 PM · 10:30 PM",
+        "Smalls"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T21:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34635-lucas-pino-nonet/",
+      "title": "Lucas Pino Nonet",
+      "uid": "36849@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "Shai Jaschek",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Martin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Kush Abadey",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "9:00 PM",
+      "ends": "2026-12-30T00:00:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "guitar"
+      ],
+      "id": "show-smalls-36851",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 9:00 PM · 10:30 PM",
+        "Mezzrow"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T21:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34593-shai-jaschek-trio/",
+      "title": "Shai Jaschek Trio",
+      "uid": "36851@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "flute"
@@ -2525,6 +2940,120 @@
       "title": "Itai Kriss Quintet",
       "uid": "7431@nycjazz",
       "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Yago Vazquez",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "10:15 PM",
+      "ends": "2026-12-29T23:45:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-smalls-36848",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "Jazzcultural"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T22:15:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34825-jam-in-the-cafe-with-yago-vazquez/",
+      "title": "Jam in the Cafe with Yago Vazquez",
+      "uid": "36848@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2026-12-29",
+      "doors": "11:30 PM",
+      "ends": "2026-12-30T01:00:00-05:00",
+      "genres": [],
+      "id": "show-smalls-36854",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "Mezzrow"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T23:30:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34479-vinyl-after-hours/",
+      "title": "VINYL AFTER HOURS",
+      "uid": "36854@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Kyle Colina",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Theo Hill",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Jahian Cooper-Monize",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "11:55 PM",
+      "ends": "2026-12-30T01:25:00-05:00",
+      "genres": [
+        "bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-36847",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "Smalls"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T23:55:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34520-jam-session-hosted-by-kyle-colina/",
+      "title": "Jam Session Hosted By Kyle Colina",
+      "uid": "36847@nycjazz",
+      "venue": "smalls",
       "verdict": "unknown",
       "why": []
     },
@@ -29767,7 +30296,7 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -29775,7 +30304,7 @@
       "ahead": "91 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -29783,7 +30312,7 @@
       "ahead": "21 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -29791,7 +30320,7 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -29799,7 +30328,7 @@
       "ahead": "157 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -29807,7 +30336,7 @@
       "ahead": "54 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -29815,7 +30344,7 @@
       "ahead": "4 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -29823,7 +30352,7 @@
       "ahead": "5 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -29831,7 +30360,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -29839,7 +30368,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -29847,7 +30376,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -29863,7 +30392,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -29879,7 +30408,7 @@
       "ahead": "14 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -29887,7 +30416,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -29900,10 +30429,10 @@
       "url": "https://sistasplace.org/"
     },
     {
-      "ahead": "9 shows ahead",
+      "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -29911,7 +30440,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -29919,7 +30448,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -29927,7 +30456,7 @@
       "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -29935,7 +30464,7 @@
       "ahead": "52 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -29943,7 +30472,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -29951,7 +30480,7 @@
       "ahead": "25 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -29959,7 +30488,7 @@
       "ahead": "63 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -29967,7 +30496,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -29975,7 +30504,7 @@
       "ahead": "63 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:37 AM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -29983,7 +30512,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 28, 1:38 AM",
+      "read": "read Dec 28, 7:27 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -29991,7 +30520,7 @@
       "ahead": "35 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 27, 7:42 PM",
+      "read": "read Dec 28, 7:26 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
