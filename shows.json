@@ -510,106 +510,6 @@
         {
           "filing": "strong",
           "genres": [
-            "trumpet",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Nicholas Payton",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "alto-sax",
-            "bass-clarinet",
-            "clarinet",
-            "guitar",
-            "saxophone",
-            "soprano-sax",
-            "trumpet",
-            "fusion",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Mark Turner",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "guitar",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Mike Moreno",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Vicente Archer",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Mark Whitfield Jr.",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-28",
-      "doors": "6:00 PM",
-      "ends": "2026-12-28T23:30:00-05:00",
-      "genres": [
-        "fusion",
-        "jazz",
-        "post-bop",
-        "alto-sax",
-        "bass",
-        "bass-clarinet",
-        "clarinet",
-        "drums",
-        "guitar",
-        "saxophone",
-        "soprano-sax",
-        "tenor-sax",
-        "trumpet"
-      ],
-      "id": "show-smoke-34759",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Monday, December 28",
-      "particulars": [
-        "sets 6:00 PM · 8:00 PM · 10:00 PM"
-      ],
-      "pick": null,
-      "starts": "2026-12-28T18:00:00-05:00",
-      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-28",
-      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
-      "uid": "34759@nycjazz",
-      "venue": "smoke",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "drums",
             "percussion",
             "jazz",
@@ -1032,6 +932,106 @@
       "title": "Todd Coolman \"Birth of the Cool\" Nonet",
       "uid": "35432@nycjazz",
       "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Nicholas Payton",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Mike Moreno",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Vicente Archer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Mark Whitfield Jr.",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-28",
+      "doors": "8:00 PM",
+      "ends": "2026-12-28T23:30:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smoke-34759",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Monday, December 28",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM"
+      ],
+      "pick": null,
+      "starts": "2026-12-28T20:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-28",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
+      "uid": "34759@nycjazz",
+      "venue": "smoke",
       "verdict": "jazz",
       "why": []
     },
@@ -1933,7 +1933,7 @@
       ],
       "date": "2026-12-29",
       "doors": "6:00 PM",
-      "ends": "2026-12-29T21:30:00-05:00",
+      "ends": "2026-12-29T23:30:00-05:00",
       "genres": [
         "fusion",
         "jazz",
@@ -1954,7 +1954,7 @@
       "liking": null,
       "night": "Tuesday, December 29",
       "particulars": [
-        "sets 6:00 PM · 8:00 PM"
+        "sets 6:00 PM · 8:00 PM · 10:00 PM"
       ],
       "pick": null,
       "starts": "2026-12-29T18:00:00-05:00",
@@ -16552,13 +16552,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "alto-sax"
           ],
           "headliner": false,
-          "name": "Nathan Raising",
-          "note": "Looked up and matched to this player",
+          "name": "Nathan Reising",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         },
         {
@@ -16606,19 +16606,21 @@
       ],
       "id": "show-jazz-gallery-37148",
       "label": "JAZZ",
-      "liking": null,
+      "liking": "maybe",
       "night": "Friday, January 22",
       "particulars": [
         "sets 7:00 PM · 9:00 PM"
       ],
-      "pick": null,
+      "pick": "MAYBE",
       "starts": "2027-01-22T19:00:00-05:00",
       "tickets": "https://jazzgallery.org/calendar/dabin-jan-2027",
       "title": "Dabin Ryu \"Discomfort\"",
       "uid": "37148@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "jazz",
-      "why": []
+      "why": [
+        "near Vijay Iyer"
+      ]
     },
     {
       "acts": [
@@ -21510,12 +21512,27 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "trombone",
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Special Guest",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2027-01-31",
       "doors": "5:30 PM",
       "ends": "2027-01-31T19:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-3195",
+      "genres": [
+        "rock",
+        "trombone"
+      ],
+      "id": "show-birdland-37488",
       "label": "UNFILED",
       "liking": null,
       "night": "Sunday, January 31",
@@ -21525,8 +21542,8 @@
       "pick": null,
       "starts": "2027-01-31T17:30:00-05:00",
       "tickets": "https://www.birdlandjazz.com/tm-event/ava-preston/",
-      "title": "Ava Preston",
-      "uid": "3195@nycjazz",
+      "title": "Ava Preston with special guest Dominick Farinacci",
+      "uid": "37488@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
       "why": []
@@ -21905,6 +21922,26 @@
       "uid": "3054@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-01",
+      "doors": "7:00 PM",
+      "ends": "2027-02-01T20:30:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37689",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, February 1",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-02-01T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/andrew-hadro/",
+      "title": "Andrew Hadro",
+      "uid": "37689@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -22318,6 +22355,29 @@
     {
       "acts": [],
       "date": "2027-02-02",
+      "doors": "7:00 PM",
+      "ends": "2027-02-02T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37679",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, February 2",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-02T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/tsutomu-nakai-8/",
+      "title": "Tsutomu Nakai",
+      "uid": "37679@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-02",
       "doors": "8:00 PM",
       "ends": "2027-02-02T23:30:00-05:00",
       "genres": [],
@@ -22501,6 +22561,29 @@
       "uid": "11118@nycjazz",
       "venue": "pocket",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-03",
+      "doors": "7:00 PM",
+      "ends": "2027-02-03T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37694",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Wednesday, February 3",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-03T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/kelly-green-quartet-4/",
+      "title": "Kelly Green Quartet",
+      "uid": "37694@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -22933,6 +23016,42 @@
       ]
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Axel Tosca",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-04",
+      "doors": "8:00 PM",
+      "ends": "2027-02-04T23:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-zinc-bar-37673",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, February 4",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-04T20:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/axel-toscas-cuban-jam-58/",
+      "title": "Axel Tosca’s Cuban Jam",
+      "uid": "37673@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-02-04",
       "doors": "8:00 PM",
@@ -23128,6 +23247,50 @@
       "uid": "8013@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "tenor-sax",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Wayne Escoffery",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-05",
+      "doors": "7:00 PM",
+      "ends": "2027-02-05T22:00:00-05:00",
+      "genres": [
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "saxophone",
+        "tenor-sax"
+      ],
+      "id": "show-zinc-bar-37702",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, February 5",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$40"
+      ],
+      "pick": null,
+      "starts": "2027-02-05T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/wayne-escoffery-quartet-3/",
+      "title": "Wayne Escoffery Quartet",
+      "uid": "37702@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -23371,6 +23534,50 @@
       "uid": "11372@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "tenor-sax",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Wayne Escoffery",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-06",
+      "doors": "5:30 PM",
+      "ends": "2027-02-06T20:30:00-05:00",
+      "genres": [
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "saxophone",
+        "tenor-sax"
+      ],
+      "id": "show-zinc-bar-37682",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, February 6",
+      "particulars": [
+        "sets 5:30 PM · 7:00 PM",
+        "$40"
+      ],
+      "pick": null,
+      "starts": "2027-02-06T17:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/wayne-escoffery-quartet-4/",
+      "title": "Wayne Escoffery Quartet",
+      "uid": "37682@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -23831,6 +24038,29 @@
     {
       "acts": [],
       "date": "2027-02-07",
+      "doors": "7:30 PM",
+      "ends": "2027-02-07T23:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37681",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 7",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-07T19:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/valtinho-anastacio-92/",
+      "title": "Valtinho Anastácio",
+      "uid": "37681@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-07",
       "doors": "8:00 PM",
       "ends": "2027-02-08T00:00:00-05:00",
       "genres": [],
@@ -24036,6 +24266,43 @@
       "uid": "3407@nycjazz",
       "venue": "pocket",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Caelan Cardello",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-08",
+      "doors": "7:30 PM",
+      "ends": "2027-02-08T21:00:00-05:00",
+      "genres": [
+        "jazz",
+        "piano"
+      ],
+      "id": "show-zinc-bar-37676",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Monday, February 8",
+      "particulars": [
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-08T19:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/caelan-cardello-trio-5/",
+      "title": "Caelan Cardello Trio",
+      "uid": "37676@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -24354,6 +24621,28 @@
       "acts": [],
       "date": "2027-02-09",
       "doors": "7:00 PM",
+      "ends": "2027-02-09T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37666",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, February 9",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM"
+      ],
+      "pick": null,
+      "starts": "2027-02-09T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/paul-nedzela-2/",
+      "title": "Paul Nedzela",
+      "uid": "37666@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-09",
+      "doors": "7:00 PM",
       "ends": "2027-02-09T20:30:00-05:00",
       "genres": [],
       "id": "show-barbes-3707",
@@ -24514,6 +24803,29 @@
       "title": "Catherine Russell",
       "uid": "23003@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-10",
+      "doors": "7:00 PM",
+      "ends": "2027-02-10T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37670",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Wednesday, February 10",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-10T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/gabriel-and-eytan-schillinger-hyman-jazz-quartet-2/",
+      "title": "Gabriel and Eytan Schillinger-Hyman Jazz Quartet",
+      "uid": "37670@nycjazz",
+      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -24864,6 +25176,42 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Axel Tosca",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "8:00 PM",
+      "ends": "2027-02-11T23:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-zinc-bar-37680",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, February 11",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-11T20:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/axel-toscas-cuban-jam-59/",
+      "title": "Axel Tosca’s Cuban Jam",
+      "uid": "37680@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "trombone",
@@ -25011,6 +25359,29 @@
       "uid": "28026@nycjazz",
       "venue": "bills-place",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-12",
+      "doors": "7:00 PM",
+      "ends": "2027-02-12T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37684",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, February 12",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$40"
+      ],
+      "pick": null,
+      "starts": "2027-02-12T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/living-language/",
+      "title": "Living Language",
+      "uid": "37684@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -25372,6 +25743,42 @@
       "title": "Gabrielle Stravelli Trio",
       "uid": "31124@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "William Hill III",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-13",
+      "doors": "5:30 PM",
+      "ends": "2027-02-13T20:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-zinc-bar-37693",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, February 13",
+      "particulars": [
+        "sets 5:30 PM · 7:00 PM",
+        "$40"
+      ],
+      "pick": null,
+      "starts": "2027-02-13T17:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/william-hill-iii-trio-15/",
+      "title": "William Hill III Trio",
+      "uid": "37693@nycjazz",
+      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -25757,6 +26164,29 @@
       "title": "Melissa Errico – My Romance: Embracing the American Songbook",
       "uid": "31273@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-14",
+      "doors": "7:30 PM",
+      "ends": "2027-02-14T23:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-37677",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 14",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-14T19:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/valtinho-anastacio-93/",
+      "title": "Valtinho Anastácio",
+      "uid": "37677@nycjazz",
+      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -30601,7 +31031,7 @@
       "ahead": "74 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -30609,7 +31039,7 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -30617,7 +31047,7 @@
       "ahead": "91 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -30625,7 +31055,7 @@
       "ahead": "21 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -30633,7 +31063,7 @@
       "ahead": "16 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -30641,7 +31071,7 @@
       "ahead": "157 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -30649,7 +31079,7 @@
       "ahead": "54 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -30657,7 +31087,7 @@
       "ahead": "4 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -30665,7 +31095,7 @@
       "ahead": "5 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -30673,7 +31103,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -30681,7 +31111,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -30689,7 +31119,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -30705,7 +31135,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -30721,7 +31151,7 @@
       "ahead": "14 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -30729,7 +31159,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:45 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -30737,7 +31167,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -30745,7 +31175,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -30753,7 +31183,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -30761,7 +31191,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -30769,7 +31199,7 @@
       "ahead": "15 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -30777,7 +31207,7 @@
       "ahead": "60 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -30785,7 +31215,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -30793,7 +31223,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -30801,7 +31231,7 @@
       "ahead": "63 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -30809,7 +31239,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -30817,7 +31247,7 @@
       "ahead": "63 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -30825,15 +31255,15 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 28, 1:23 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
     {
-      "ahead": "35 shows ahead",
+      "ahead": "49 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 28, 1:22 PM",
+      "read": "read Dec 28, 7:44 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
