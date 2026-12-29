@@ -2946,6 +2946,49 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Sacha Perry",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Alberto Chiozzi",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "6:30 PM",
+      "ends": "2026-12-31T20:00:00-05:00",
+      "genres": [
+        "jazz",
+        "piano"
+      ],
+      "id": "show-ornithology-39292",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [],
+      "pick": null,
+      "starts": "2026-12-31T18:30:00-05:00",
+      "tickets": null,
+      "title": "Sacha Perry Trio",
+      "uid": "39292@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "trombone",
@@ -3381,6 +3424,71 @@
       "uid": "10930@nycjazz",
       "venue": "terraza-7",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ralph Lalama",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone"
+          ],
+          "headliner": false,
+          "name": "Ralph​ Lalama",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "organ",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jared Gold",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Andy Watson",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "9:00 PM",
+      "ends": "2026-12-31T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "organ",
+        "saxophone"
+      ],
+      "id": "show-ornithology-39291",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [],
+      "pick": null,
+      "starts": "2026-12-31T21:00:00-05:00",
+      "tickets": null,
+      "title": "Ralph​ Lalama Trio",
+      "uid": "39291@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -3927,6 +4035,71 @@
       "why": [
         "near Vijay Iyer"
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ralph Lalama",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone"
+          ],
+          "headliner": false,
+          "name": "Ralph​ Lalama",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "organ",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jared Gold",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Andy Watson",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "9:00 PM",
+      "ends": "2027-01-01T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "organ",
+        "saxophone"
+      ],
+      "id": "show-ornithology-39278",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-01T21:00:00-05:00",
+      "tickets": null,
+      "title": "Ralph​ Lalama Trio",
+      "uid": "39278@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz",
+      "why": []
     },
     {
       "acts": [],
@@ -17936,6 +18109,28 @@
     },
     {
       "acts": [],
+      "date": "2027-01-24",
+      "doors": "10:00 PM",
+      "ends": "2027-01-24T23:30:00-05:00",
+      "genres": [],
+      "id": "show-barbes-39430",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, January 24",
+      "particulars": [
+        "$22.90"
+      ],
+      "pick": null,
+      "starts": "2027-01-24T22:00:00-05:00",
+      "tickets": "https://www.viewcy.com/event/reginald_chapmans_ch_50",
+      "title": "Reginald Chapman's Chaphouse",
+      "uid": "39430@nycjazz",
+      "venue": "barbes",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-01-25",
       "doors": "5:00 PM",
       "ends": "2027-01-25T18:30:00-05:00",
@@ -30904,7 +31099,7 @@
       "ahead": "71 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -30912,15 +31107,15 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
     {
-      "ahead": "91 shows ahead",
+      "ahead": "92 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 29, 7:26 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -30928,7 +31123,7 @@
       "ahead": "20 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 29, 7:26 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -30936,7 +31131,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -30944,7 +31139,7 @@
       "ahead": "157 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -30952,7 +31147,7 @@
       "ahead": "52 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -30960,7 +31155,7 @@
       "ahead": "3 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -30968,7 +31163,7 @@
       "ahead": "4 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -30976,7 +31171,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -30984,7 +31179,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -30992,7 +31187,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -31008,7 +31203,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -31021,10 +31216,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "12 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -31032,7 +31227,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 29, 7:26 AM",
+      "read": "read Dec 29, 1:25 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -31040,7 +31235,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -31048,7 +31243,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -31056,7 +31251,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -31064,7 +31259,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -31072,7 +31267,7 @@
       "ahead": "14 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -31080,7 +31275,7 @@
       "ahead": "58 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -31088,7 +31283,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 7:26 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -31096,7 +31291,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -31104,7 +31299,7 @@
       "ahead": "67 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -31112,7 +31307,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -31120,7 +31315,7 @@
       "ahead": "63 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:23 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -31128,7 +31323,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -31136,7 +31331,7 @@
       "ahead": "48 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 7:25 AM",
+      "read": "read Dec 29, 1:24 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
