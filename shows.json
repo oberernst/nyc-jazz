@@ -220,6 +220,10 @@
     },
     {
       "family": "instrument",
+      "slug": "harmonica"
+    },
+    {
+      "family": "instrument",
       "slug": "keyboards"
     },
     {
@@ -4050,15 +4054,42 @@
           "name": "David Gibson",
           "note": "Looked up and matched to this player",
           "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Cameron Campbell",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Joseph Lepore",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Jay Sawyer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
         }
       ],
       "date": "2027-01-02",
       "doors": "8:00 PM",
       "ends": "2027-01-02T23:00:00-05:00",
       "genres": [
+        "drums",
         "trombone"
       ],
-      "id": "show-bar-bayeux-36035",
+      "id": "show-bar-bayeux-41296",
       "label": "UNFILED",
       "liking": null,
       "night": "Saturday, January 2",
@@ -4069,8 +4100,8 @@
       "pick": null,
       "starts": "2027-01-02T20:00:00-05:00",
       "tickets": "https://www.barbayeux.com/jazz/f4pnrttfkdgyck9-ckf4t-ca2m4-r8kw9-mmeyj-rh83n-s8pct-5elej-lg2mr-h5f5l-sx3ym-kgfce-6s2k5-j5yd7-jk4s5-dz5e4-jhxkc",
-      "title": "David Gibson",
-      "uid": "36035@nycjazz",
+      "title": "David Gibson w/Cameron Campbell, Joseph Lepore, Jay Sawyer",
+      "uid": "41296@nycjazz",
       "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
@@ -5166,6 +5197,28 @@
       "title": "Greg Glassman Trio",
       "uid": "39984@nycjazz",
       "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-04",
+      "doors": "7:00 PM",
+      "ends": "2027-01-04T22:15:00-05:00",
+      "genres": [],
+      "id": "show-django-41002",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 4",
+      "particulars": [
+        "sets 7:00 PM · 8:45 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-04T19:00:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/marcello-cardillo-2/?selected_date=2027-01-04",
+      "title": "Marcello Cardillo Quartet",
+      "uid": "41002@nycjazz",
+      "venue": "django",
       "verdict": "unknown",
       "why": []
     },
@@ -6370,6 +6423,66 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Will Slater Trio",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Melissa Aldana",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Adam Cruz",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-06",
+      "doors": "8:00 PM",
+      "ends": "2027-01-06T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "drums",
+        "tenor-sax"
+      ],
+      "id": "show-bar-bayeux-41298",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 6",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-06T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr-7646k",
+      "title": "Will Slater Trio w/Melissa Aldana, Adam Cruz",
+      "uid": "41298@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "guitar",
@@ -6601,6 +6714,41 @@
       "uid": "31546@nycjazz",
       "venue": "arthurs-tavern",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Max Light",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "5:30 PM",
+      "ends": "2027-01-07T19:00:00-05:00",
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
+      "id": "show-bar-bayeux-41300",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-07T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/3ywyskxsnfbsjjg-424y5-2jzed-tg49n-n554j-fkf8m-5eey5-jdwa6-3dj4z-9yf8k-94g3a-465dn-gms5c-78rcy-kmpda-pt9n7-66t3w-26kxr-kmwl4-glpdz-k8xm4-f9mxf-6ge3r-s73nr",
+      "title": "Happy Hour w/Max Light",
+      "uid": "41300@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -6926,6 +7074,68 @@
       ]
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Elias Stemeseder",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Kayvon Gordon",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Adam Kolker",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jeremy Stratton",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "8:00 PM",
+      "ends": "2027-01-07T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "piano"
+      ],
+      "id": "show-bar-bayeux-41299",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-e93pf",
+      "title": "Elias Stemeseder, Kayvon Gordon, Adam Kolker, Jeremy Stratton",
+      "uid": "41299@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-07",
       "doors": "8:00 PM",
@@ -7213,6 +7423,35 @@
       "title": "Birdland Big Band",
       "uid": "3082@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Peter Watrous",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-08",
+      "doors": "5:30 PM",
+      "ends": "2027-01-08T19:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41301",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 8",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-08T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/2ll2kabgl8lbdpc-9ywdc-txjfp-nwfb5-s885d-4dbp4-e75x4-zhda8-kmfek-ccxjx-mj22h-n8tx8-xp4r3-smjz3-pb7g5-26gcm-g5ck5-tnlca-f7zga-wda3t-gtxxy-ks9s7",
+      "title": "Happy Hour w/Peter Watrous",
+      "uid": "41301@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
     },
@@ -7622,6 +7861,73 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Melissa Aldana",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Alex Ridout",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Pablo Menares",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Colin Stranahan",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-08",
+      "doors": "8:00 PM",
+      "ends": "2027-01-08T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "bass",
+        "tenor-sax"
+      ],
+      "id": "show-bar-bayeux-41302",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 8",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-08T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/p2ec9ylypm7xd6x-r9z6j-j8aen-gndsj-ey276-gnyzy",
+      "title": "Melissa Aldana w/Alex Ridout, Pablo Menares, Colin Stranahan",
+      "uid": "41302@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "vocals",
@@ -7921,6 +8227,43 @@
       "title": "Mark Gross",
       "uid": "12391@nycjazz",
       "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Anthony Pearlman",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Adam Kolker",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "6:00 PM",
+      "ends": "2027-01-09T19:30:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41303",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-09T18:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/a5azj882l9k8mzb-jsmw9",
+      "title": "Duet Set(s) w/Anthony Pearlman and Adam Kolker",
+      "uid": "41303@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
     },
@@ -8240,6 +8583,97 @@
       "uid": "2858@nycjazz",
       "venue": "village-vanguard",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Steven Crammer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trombone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Matt Pavolka",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dave Adewumi",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jason Rigby",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "contemporary",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Jacob Sacks",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "and Steven Crammer",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "8:00 PM",
+      "ends": "2027-01-09T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "contemporary",
+        "jazz",
+        "post-bop",
+        "drums",
+        "piano",
+        "trombone"
+      ],
+      "id": "show-bar-bayeux-41304",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/f4pnrttfkdgyck9-ckf4t-ca2m4-r8kw9-mmeyj-rh83n-s8pct-5elej-lg2mr-h5f5l-sx3ym-kgfce-6s2k5-j5yd7-jk4s5-dz5e4-jhxkc-cse8c",
+      "title": "Matt Pavolka w/Dave Adewumi, Jason Rigby, Jacob Sacks, and Steven Crammer",
+      "uid": "41304@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -8712,6 +9146,37 @@
           "name": "Erena Terakubo",
           "note": "Looked up and matched to this player",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Mike LeDonne",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Jason Clotter",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Tosh Kachad",
+          "note": "Looked up and matched to this player",
+          "time": null
         }
       ],
       "date": "2027-01-10",
@@ -8719,6 +9184,9 @@
       "ends": "2027-01-10T18:30:00-05:00",
       "genres": [
         "jazz",
+        "bass",
+        "drums",
+        "piano",
         "saxophone"
       ],
       "id": "show-saint-peters-3634",
@@ -10754,6 +11222,89 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Vinicius Gomes Quintet",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "vibraphone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Simon Moullier",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Julian Shore",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Harish Raghavan",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Mark Whitfield Jr.",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-13",
+      "doors": "8:00 PM",
+      "ends": "2027-01-13T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "piano",
+        "vibraphone"
+      ],
+      "id": "show-bar-bayeux-41305",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Wednesday, January 13",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-13T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr-7646k-sfyp4",
+      "title": "Vinicius Gomes Quintet w/Simon Moullier, Julian Shore, Harish Raghavan, Mark Whitfield Jr.",
+      "uid": "41305@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": [
+        "near Kurt Rosenwinkel"
+      ]
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "double-bass",
@@ -10977,6 +11528,41 @@
       "uid": "31583@nycjazz",
       "venue": "arthurs-tavern",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Max Light",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "5:30 PM",
+      "ends": "2027-01-14T19:00:00-05:00",
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
+      "id": "show-bar-bayeux-41307",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-14T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/3ywyskxsnfbsjjg-424y5-2jzed-tg49n-n554j-fkf8m-5eey5-jdwa6-3dj4z-9yf8k-94g3a-465dn-gms5c-78rcy-kmpda-pt9n7-66t3w-26kxr-kmwl4-glpdz-k8xm4-f9mxf-6ge3r-s73nr-eppcy",
+      "title": "Happy Hour w/Max Light",
+      "uid": "41307@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -11333,6 +11919,91 @@
       "uid": "12392@nycjazz",
       "venue": "zinc-bar",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Fab Four Tribute",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "contemporary",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Jacob Sacks",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "avant-garde",
+            "contemporary",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Vinnie Sperrazza",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Adam Kolker",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jeremy Stratton",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "8:00 PM",
+      "ends": "2027-01-14T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "contemporary",
+        "fusion",
+        "jazz",
+        "post-bop",
+        "drums",
+        "piano"
+      ],
+      "id": "show-bar-bayeux-41306",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-e93pf-6mjf4",
+      "title": "Fab Four Tribute w/Jacob Sacks, Vinnie Sperrazza, Adam Kolker, Jeremy Stratton",
+      "uid": "41306@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -11773,6 +12444,35 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Peter Watrous",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-15",
+      "doors": "5:30 PM",
+      "ends": "2027-01-15T19:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41309",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 15",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-15T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/2ll2kabgl8lbdpc-9ywdc-txjfp-nwfb5-s885d-4dbp4-e75x4-zhda8-kmfek-ccxjx-mj22h-n8tx8-xp4r3-smjz3-pb7g5-26gcm-g5ck5-tnlca-f7zga-wda3t-gtxxy-ks9s7-t3b59",
+      "title": "Happy Hour w/Peter Watrous",
+      "uid": "41309@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "bass-clarinet",
@@ -12016,6 +12716,101 @@
       "uid": "19059@nycjazz",
       "venue": "django",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Dave Scott",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Sarah Bernstein",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "blues",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Steve Cardenas",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "contemporary",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Jacob Sacks",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dave Ambrosio",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Connor Parks",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-15",
+      "doors": "8:00 PM",
+      "ends": "2027-01-15T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "contemporary",
+        "jazz",
+        "post-bop",
+        "blues",
+        "guitar",
+        "piano",
+        "trumpet"
+      ],
+      "id": "show-bar-bayeux-41308",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 15",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-15T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/p2ec9ylypm7xd6x-r9z6j-j8aen-gndsj-ey276-gnyzy-e9dgr",
+      "title": "Dave Scott w/Sarah Bernstein, Steve Cardenas, Jacob Sacks, Dave Ambrosio, Connor Parks",
+      "uid": "41308@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -12732,6 +13527,38 @@
       "title": "Mark G. Meadows Quintet",
       "uid": "26467@nycjazz",
       "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Corey Wallace",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "8:00 PM",
+      "ends": "2027-01-16T23:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41310",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/f4pnrttfkdgyck9-ckf4t-ca2m4-r8kw9-mmeyj-rh83n-s8pct-5elej-lg2mr-h5f5l-sx3ym-kgfce-6s2k5-j5yd7-jk4s5-dz5e4-jhxkc-cse8c-2ahp3",
+      "title": "Corey Wallace",
+      "uid": "41310@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
     },
@@ -14779,28 +15606,6 @@
       "why": []
     },
     {
-      "acts": [],
-      "date": "2027-01-20",
-      "doors": "7:00 PM",
-      "ends": "2027-01-20T22:15:00-05:00",
-      "genres": [],
-      "id": "show-django-27283",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, January 20",
-      "particulars": [
-        "sets 7:00 PM · 8:45 PM"
-      ],
-      "pick": null,
-      "starts": "2027-01-20T19:00:00-05:00",
-      "tickets": "https://www.thedjangonyc.com/events/abe-fogle-7/?selected_date=2027-01-20",
-      "title": "Abe Fogle and Friends",
-      "uid": "27283@nycjazz",
-      "venue": "django",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
       "acts": [
         {
           "filing": "strong",
@@ -15213,6 +16018,80 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Paul Bedal Quartet",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Caroline Davis",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "cello",
+            "avant-garde",
+            "free-improv",
+            "free-jazz",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Thomas Morgan",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Connor Parks",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-20",
+      "doors": "8:00 PM",
+      "ends": "2027-01-20T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "free-improv",
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "cello",
+        "saxophone"
+      ],
+      "id": "show-bar-bayeux-41311",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 20",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-20T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr-7646k-sfyp4-tflw6",
+      "title": "Paul Bedal Quartet w/Caroline Davis, Thomas Morgan, Connor Parks",
+      "uid": "41311@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "guitar",
@@ -15458,6 +16337,41 @@
       "uid": "31568@nycjazz",
       "venue": "arthurs-tavern",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Max Light",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-21",
+      "doors": "5:30 PM",
+      "ends": "2027-01-21T19:00:00-05:00",
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
+      "id": "show-bar-bayeux-41312",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 21",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-21T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/3ywyskxsnfbsjjg-424y5-2jzed-tg49n-n554j-fkf8m-5eey5-jdwa6-3dj4z-9yf8k-94g3a-465dn-gms5c-78rcy-kmpda-pt9n7-66t3w-26kxr-kmwl4-glpdz-k8xm4-f9mxf-6ge3r-s73nr-eppcy-69yh2",
+      "title": "Happy Hour w/Max Light",
+      "uid": "41312@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -15876,6 +16790,62 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Santiago Liebson",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Adam Kolker",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jeremy Stratton",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Michael Sarin",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-21",
+      "doors": "8:00 PM",
+      "ends": "2027-01-21T23:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41313",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 21",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-21T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-e93pf-6mjf4-9wgt8",
+      "title": "Santiago Liebson, Adam Kolker, Jeremy Stratton, Michael Sarin",
+      "uid": "41313@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "vocals",
@@ -16123,6 +17093,35 @@
       "title": "Birdland Big Band",
       "uid": "3151@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Peter Watrous",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "5:30 PM",
+      "ends": "2027-01-22T19:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41314",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-22T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/2ll2kabgl8lbdpc-9ywdc-txjfp-nwfb5-s885d-4dbp4-e75x4-zhda8-kmfek-ccxjx-mj22h-n8tx8-xp4r3-smjz3-pb7g5-26gcm-g5ck5-tnlca-f7zga-wda3t-gtxxy-ks9s7-t3b59-57e3g",
+      "title": "Happy Hour w/Peter Watrous",
+      "uid": "41314@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
     },
@@ -16709,6 +17708,92 @@
       "why": [
         "near Robert Glasper"
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "harmonica",
+            "organ",
+            "piano",
+            "saxophone",
+            "vocals",
+            "blues",
+            "jazz",
+            "rnb"
+          ],
+          "headliner": true,
+          "name": "Katie Webster",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Abilene Leigh",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "David Macchione",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "avant-garde",
+            "free-jazz",
+            "jazz",
+            "modern-creative",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Tom Rainey",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "8:00 PM",
+      "ends": "2027-01-22T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "modern-creative",
+        "post-bop",
+        "blues",
+        "rnb",
+        "drums",
+        "harmonica",
+        "organ",
+        "piano",
+        "saxophone",
+        "vocals"
+      ],
+      "id": "show-bar-bayeux-41315",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-22T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/p2ec9ylypm7xd6x-r9z6j-j8aen-gndsj-ey276-gnyzy-e9dgr-cjkbl",
+      "title": "Katie Webster w/ Abilene Leigh, David Macchione, Tom Rainey",
+      "uid": "41315@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
     },
     {
       "acts": [
@@ -17652,6 +18737,40 @@
       "venue": "sistas-place",
       "verdict": "unknown",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Yuhan Su",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-23",
+      "doors": "8:00 PM",
+      "ends": "2027-01-23T23:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41316",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Saturday, January 23",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-23T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/f4pnrttfkdgyck9-ckf4t-ca2m4-r8kw9-mmeyj-rh83n-s8pct-5elej-lg2mr-h5f5l-sx3ym-kgfce-6s2k5-j5yd7-jk4s5-dz5e4-jhxkc-cse8c-2ahp3-whwyk",
+      "title": "Yuhan Su",
+      "uid": "41316@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "unknown",
+      "why": [
+        "near Vijay Iyer"
+      ]
     },
     {
       "acts": [
@@ -18980,6 +20099,28 @@
     },
     {
       "acts": [],
+      "date": "2027-01-25",
+      "doors": "10:15 PM",
+      "ends": "2027-01-26T01:00:00-05:00",
+      "genres": [],
+      "id": "show-django-41028",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 25",
+      "particulars": [
+        "sets 10:15 PM · 11:30 PM"
+      ],
+      "pick": null,
+      "starts": "2027-01-25T22:15:00-05:00",
+      "tickets": "https://www.thedjangonyc.com/events/daniel-sky/?selected_date=2027-01-25",
+      "title": "Daniel Sky Quartet",
+      "uid": "41028@nycjazz",
+      "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-01-26",
       "doors": "5:30 PM",
       "ends": "2027-01-26T19:00:00-05:00",
@@ -19669,6 +20810,76 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Glenn Zaleski",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Glenn Zaleski Trio",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": true,
+          "name": "Dave Baron",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": true,
+          "name": "Adam Arruda",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-27",
+      "doors": "8:00 PM",
+      "ends": "2027-01-27T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-bar-bayeux-41317",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 27",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-27T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr-7646k-sfyp4-tflw6-d792g",
+      "title": "Glenn Zaleski Trio w/Dave Baron, Adam Arruda",
+      "uid": "41317@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-27",
       "doors": "8:00 PM",
@@ -19948,6 +21159,41 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Max Light",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-28",
+      "doors": "5:30 PM",
+      "ends": "2027-01-28T19:00:00-05:00",
+      "genres": [
+        "jazz",
+        "guitar"
+      ],
+      "id": "show-bar-bayeux-41318",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 28",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-28T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/3ywyskxsnfbsjjg-424y5-2jzed-tg49n-n554j-fkf8m-5eey5-jdwa6-3dj4z-9yf8k-94g3a-465dn-gms5c-78rcy-kmpda-pt9n7-66t3w-26kxr-kmwl4-glpdz-k8xm4-f9mxf-6ge3r-s73nr-eppcy-69yh2-adpzs",
+      "title": "Happy Hour w/Max Light",
+      "uid": "41318@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-28",
       "doors": "5:30 PM",
@@ -20218,6 +21464,79 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Matt Mitchell",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "electronic",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Jeff Williams",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Adam Kolker",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jeremy Stratton",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-28",
+      "doors": "8:00 PM",
+      "ends": "2027-01-28T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "electronic",
+        "drums",
+        "piano"
+      ],
+      "id": "show-bar-bayeux-41319",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 28",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-28T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-e93pf-6mjf4-9wgt8-7kjsn",
+      "title": "Matt Mitchell, Jeff Williams, Adam Kolker, Jeremy Stratton",
+      "uid": "41319@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-28",
       "doors": "8:00 PM",
@@ -20390,6 +21709,35 @@
       "title": "Birdland Big Band",
       "uid": "3185@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Peter Watrous",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "5:30 PM",
+      "ends": "2027-01-29T19:00:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41320",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-29T17:30:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/2ll2kabgl8lbdpc-9ywdc-txjfp-nwfb5-s885d-4dbp4-e75x4-zhda8-kmfek-ccxjx-mj22h-n8tx8-xp4r3-smjz3-pb7g5-26gcm-g5ck5-tnlca-f7zga-wda3t-gtxxy-ks9s7-t3b59-57e3g-h92gj",
+      "title": "Happy Hour w/Peter Watrous",
+      "uid": "41320@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
     },
@@ -20734,6 +22082,48 @@
       ]
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "violin",
+            "folk",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Tomoko Omura",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "8:00 PM",
+      "ends": "2027-01-29T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "folk",
+        "violin"
+      ],
+      "id": "show-bar-bayeux-41321",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Friday, January 29",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-29T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/p2ec9ylypm7xd6x-r9z6j-j8aen-gndsj-ey276-gnyzy-e9dgr-cjkbl-nx47t",
+      "title": "Tomoko Omura",
+      "uid": "41321@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
+      "why": [
+        "near Avishai Cohen"
+      ]
+    },
+    {
       "acts": [],
       "date": "2027-01-29",
       "doors": "8:30 PM",
@@ -20978,6 +22368,51 @@
       "title": "Ryan Devlin Quartet",
       "uid": "19265@nycjazz",
       "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jon Davis",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Joris Teepe",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Adam Kolker",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "6:00 PM",
+      "ends": "2027-01-30T19:30:00-05:00",
+      "genres": [],
+      "id": "show-bar-bayeux-41322",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-30T18:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/a5azj882l9k8mzb-jsmw9-sdn6j",
+      "title": "Duet Set(s) w/Jon Davis, Joris Teepe and Adam Kolker",
+      "uid": "41322@nycjazz",
+      "venue": "bar-bayeux",
       "verdict": "unknown",
       "why": []
     },
@@ -21338,6 +22773,89 @@
       "uid": "3683@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "avant-garde",
+            "contemporary"
+          ],
+          "headliner": true,
+          "name": "Ralph Alessi",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "avant-garde",
+            "contemporary",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Jacob Sacks",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Sean Conly",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Dan Weiss",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "8:00 PM",
+      "ends": "2027-01-30T23:00:00-05:00",
+      "genres": [
+        "avant-garde",
+        "contemporary",
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "bass",
+        "drums",
+        "piano",
+        "trumpet"
+      ],
+      "id": "show-bar-bayeux-41323",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "sets 8:00 PM · 9:30 PM",
+        "Free"
+      ],
+      "pick": null,
+      "starts": "2027-01-30T20:00:00-05:00",
+      "tickets": "https://www.barbayeux.com/jazz/f4pnrttfkdgyck9-ckf4t-ca2m4-r8kw9-mmeyj-rh83n-s8pct-5elej-lg2mr-h5f5l-sx3ym-kgfce-6s2k5-j5yd7-jk4s5-dz5e4-jhxkc-cse8c-2ahp3-whwyk-9jpmh",
+      "title": "Ralph Alessi w/Jacob Sacks, Sean Conly, Dan Weiss",
+      "uid": "41323@nycjazz",
+      "venue": "bar-bayeux",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -24950,13 +26468,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trombone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Matt Pavolka",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-02-09",
       "doors": "7:00 PM",
       "ends": "2027-02-09T20:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "trombone"
+      ],
       "id": "show-barbes-3707",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": "maybe",
       "night": "Tuesday, February 9",
       "particulars": [
@@ -24968,7 +26501,7 @@
       "title": "The Matt Pavolka Band",
       "uid": "3707@nycjazz",
       "venue": "barbes",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": [
         "near Kurt Rosenwinkel"
       ]
@@ -26556,6 +28089,29 @@
       "acts": [],
       "date": "2027-02-14",
       "doors": "7:00 PM",
+      "ends": "2027-02-14T23:30:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41061",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 14",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM · 10:00 PM",
+        "$40"
+      ],
+      "pick": null,
+      "starts": "2027-02-14T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/georgia-hers-quartet-valentines-day-celebration/",
+      "title": "Georgia Hers Quartet – Valentine’s Day Celebration",
+      "uid": "41061@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-14",
+      "doors": "7:00 PM",
       "ends": "2027-02-14T23:00:00-05:00",
       "genres": [],
       "id": "show-birdland-31273",
@@ -26572,29 +28128,6 @@
       "title": "Melissa Errico – My Romance: Embracing the American Songbook",
       "uid": "31273@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-02-14",
-      "doors": "7:30 PM",
-      "ends": "2027-02-14T23:00:00-05:00",
-      "genres": [],
-      "id": "show-zinc-bar-37677",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Sunday, February 14",
-      "particulars": [
-        "sets 7:30 PM · 9:30 PM",
-        "$35"
-      ],
-      "pick": null,
-      "starts": "2027-02-14T19:30:00-05:00",
-      "tickets": "https://www.zincbar.com/event/valtinho-anastacio-93/",
-      "title": "Valtinho Anastácio",
-      "uid": "37677@nycjazz",
-      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -26821,6 +28354,28 @@
       "title": "Sun Tiger",
       "uid": "2753@nycjazz",
       "venue": "barbes",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-15",
+      "doors": "7:30 PM",
+      "ends": "2027-02-15T21:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41056",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, February 15",
+      "particulars": [
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-15T19:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/luther-allison-trio/",
+      "title": "Luther Allison Trio",
+      "uid": "41056@nycjazz",
+      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -27213,6 +28768,29 @@
     {
       "acts": [],
       "date": "2027-02-16",
+      "doors": "7:00 PM",
+      "ends": "2027-02-16T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41057",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, February 16",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-16T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/the-anthony-bolden-quartet-4/",
+      "title": "The Anthony Bolden Quartet",
+      "uid": "41057@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-16",
       "doors": "8:00 PM",
       "ends": "2027-02-16T21:30:00-05:00",
       "genres": [],
@@ -27349,6 +28927,31 @@
       "verdict": "unknown",
       "why": [
         "near Donny McCaslin"
+      ]
+    },
+    {
+      "acts": [],
+      "date": "2027-02-17",
+      "doors": "7:00 PM",
+      "ends": "2027-02-17T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41070",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Wednesday, February 17",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-02-17T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/misha-piatigorsky-3/",
+      "title": "Misha Piatigorsky",
+      "uid": "41070@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": [
+        "near Brad Mehldau"
       ]
     },
     {
@@ -27609,6 +29212,42 @@
       "title": "Roy Hargrove Big Band Monthly Residency",
       "uid": "37157@nycjazz",
       "venue": "jazz-gallery",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Axel Tosca",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-18",
+      "doors": "8:00 PM",
+      "ends": "2027-02-18T23:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-zinc-bar-41079",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, February 18",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-18T20:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/axel-toscas-cuban-jam-60/",
+      "title": "Axel Tosca’s Cuban Jam",
+      "uid": "41079@nycjazz",
+      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -28012,6 +29651,29 @@
       "uid": "31344@nycjazz",
       "venue": "bills-place",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-19",
+      "doors": "7:00 PM",
+      "ends": "2027-02-19T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41075",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, February 19",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$45"
+      ],
+      "pick": null,
+      "starts": "2027-02-19T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/the-mingus-dynasty-6/",
+      "title": "The Mingus Dynasty",
+      "uid": "41075@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -28561,6 +30223,29 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-02-21",
+      "doors": "7:30 PM",
+      "ends": "2027-02-21T23:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41077",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 21",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-21T19:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/valtinho-anastacio-93/",
+      "title": "Valtinho Anastácio",
+      "uid": "41077@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -28692,6 +30377,31 @@
       "venue": "birdland",
       "verdict": "jazz",
       "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-02-22",
+      "doors": "7:00 PM",
+      "ends": "2027-02-22T22:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41091",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Monday, February 22",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-02-22T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/elew-trio-8/",
+      "title": "Elew Trio",
+      "uid": "41091@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": [
+        "near The Bad Plus"
+      ]
     },
     {
       "acts": [],
@@ -29053,6 +30763,46 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "gospel",
+            "rnb"
+          ],
+          "headliner": true,
+          "name": "Tony Davis",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-23",
+      "doors": "7:00 PM",
+      "ends": "2027-02-23T22:00:00-05:00",
+      "genres": [
+        "gospel",
+        "rnb",
+        "guitar"
+      ],
+      "id": "show-zinc-bar-41073",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, February 23",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-23T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/tony-davis-quartet/",
+      "title": "Tony Davis Quartet",
+      "uid": "41073@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "alto-sax",
@@ -29171,6 +30921,46 @@
       "uid": "34611@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz",
+            "vocal-jazz"
+          ],
+          "headliner": true,
+          "name": "Julia Danielle",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-24",
+      "doors": "7:00 PM",
+      "ends": "2027-02-24T22:00:00-05:00",
+      "genres": [
+        "jazz",
+        "vocal-jazz",
+        "vocals"
+      ],
+      "id": "show-zinc-bar-41104",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, February 24",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-24T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/julia-danielle-quintet-3/",
+      "title": "Julia Danielle Quintet",
+      "uid": "41104@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -29449,6 +31239,42 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Axel Tosca",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-02-25",
+      "doors": "8:00 PM",
+      "ends": "2027-02-25T23:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-zinc-bar-41049",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, February 25",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-25T20:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/axel-toscas-cuban-jam-61/",
+      "title": "Axel Tosca’s Cuban Jam",
+      "uid": "41049@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-02-25",
       "doors": "8:00 PM",
@@ -29720,6 +31546,42 @@
       "title": "Gunhild Carling Family Band",
       "uid": "37934@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": true,
+          "name": "Michael Cruse",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-26",
+      "doors": "7:00 PM",
+      "ends": "2027-02-26T22:00:00-05:00",
+      "genres": [
+        "trumpet"
+      ],
+      "id": "show-zinc-bar-41099",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, February 26",
+      "particulars": [
+        "sets 7:00 PM · 8:30 PM",
+        "$40"
+      ],
+      "pick": null,
+      "starts": "2027-02-26T19:00:00-05:00",
+      "tickets": "https://www.zincbar.com/event/michael-cruse-quintet-2/",
+      "title": "Michael Cruse Quintet",
+      "uid": "41099@nycjazz",
+      "venue": "zinc-bar",
       "verdict": "unknown",
       "why": []
     },
@@ -30355,6 +32217,29 @@
       "why": [
         "near Vijay Iyer"
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-02-28",
+      "doors": "7:30 PM",
+      "ends": "2027-02-28T23:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-41092",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 28",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$35"
+      ],
+      "pick": null,
+      "starts": "2027-02-28T19:30:00-05:00",
+      "tickets": "https://www.zincbar.com/event/valtinho-anastacio-94/",
+      "title": "Valtinho Anastácio",
+      "uid": "41092@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [
@@ -31904,15 +33789,15 @@
       "ahead": "69 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 7:37 PM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
     {
-      "ahead": "4 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -31920,7 +33805,7 @@
       "ahead": "91 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -31928,7 +33813,7 @@
       "ahead": "19 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -31936,7 +33821,7 @@
       "ahead": "18 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -31944,7 +33829,7 @@
       "ahead": "158 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -31952,7 +33837,7 @@
       "ahead": "50 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -31960,7 +33845,7 @@
       "ahead": "43 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -31968,7 +33853,7 @@
       "ahead": "3 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -31976,7 +33861,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -31984,7 +33869,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -31992,7 +33877,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -32008,7 +33893,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -32024,7 +33909,7 @@
       "ahead": "13 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 1:29 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -32032,7 +33917,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -32040,7 +33925,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 29, 7:37 PM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -32048,7 +33933,7 @@
       "ahead": "17 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -32056,7 +33941,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -32064,7 +33949,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -32072,15 +33957,15 @@
       "ahead": "13 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "56 shows ahead",
+      "ahead": "57 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -32088,7 +33973,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -32096,7 +33981,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -32104,7 +33989,7 @@
       "ahead": "66 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -32112,7 +33997,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -32120,7 +34005,7 @@
       "ahead": "62 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:25 AM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -32128,15 +34013,15 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 7:26 AM",
+      "read": "read Dec 30, 1:23 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
     {
-      "ahead": "47 shows ahead",
+      "ahead": "59 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 7:37 PM",
+      "read": "read Dec 30, 1:22 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
