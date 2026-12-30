@@ -104,6 +104,10 @@
     },
     {
       "family": "jazz",
+      "slug": "stride"
+    },
+    {
+      "family": "jazz",
       "slug": "swing"
     },
     {
@@ -125,6 +129,10 @@
     {
       "family": "kindred",
       "slug": "electronic"
+    },
+    {
+      "family": "kindred",
+      "slug": "gospel"
     },
     {
       "family": "kindred",
@@ -427,106 +435,6 @@
         {
           "filing": "strong",
           "genres": [
-            "trumpet",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Nicholas Payton",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "alto-sax",
-            "bass-clarinet",
-            "clarinet",
-            "guitar",
-            "saxophone",
-            "soprano-sax",
-            "trumpet",
-            "fusion",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Mark Turner",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "guitar",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Mike Moreno",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Vicente Archer",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Mark Whitfield Jr.",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "6:00 PM",
-      "ends": "2026-12-29T23:30:00-05:00",
-      "genres": [
-        "fusion",
-        "jazz",
-        "post-bop",
-        "alto-sax",
-        "bass",
-        "bass-clarinet",
-        "clarinet",
-        "drums",
-        "guitar",
-        "saxophone",
-        "soprano-sax",
-        "tenor-sax",
-        "trumpet"
-      ],
-      "id": "show-smoke-36530",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [
-        "sets 6:00 PM · 8:00 PM · 10:00 PM"
-      ],
-      "pick": null,
-      "starts": "2026-12-29T18:00:00-05:00",
-      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-29",
-      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
-      "uid": "36530@nycjazz",
-      "venue": "smoke",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "piano"
           ],
           "headliner": true,
@@ -729,8 +637,7 @@
       "liking": null,
       "night": "Tuesday, December 29",
       "particulars": [
-        "sets 7:00 PM · 9:00 PM",
-        "$25"
+        "sets 7:00 PM · 9:00 PM"
       ],
       "pick": null,
       "starts": "2026-12-29T19:00:00-05:00",
@@ -1133,6 +1040,106 @@
       "why": [
         "near Vijay Iyer"
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Nicholas Payton",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Mike Moreno",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Vicente Archer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Mark Whitfield Jr.",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "8:00 PM",
+      "ends": "2026-12-29T23:30:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smoke-36530",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM"
+      ],
+      "pick": null,
+      "starts": "2026-12-29T20:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-29",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
+      "uid": "36530@nycjazz",
+      "venue": "smoke",
+      "verdict": "jazz",
+      "why": []
     },
     {
       "acts": [
@@ -1797,7 +1804,7 @@
       ],
       "date": "2026-12-30",
       "doors": "6:00 PM",
-      "ends": "2026-12-30T21:30:00-05:00",
+      "ends": "2026-12-30T23:30:00-05:00",
       "genres": [
         "fusion",
         "jazz",
@@ -1818,7 +1825,7 @@
       "liking": null,
       "night": "Wednesday, December 30",
       "particulars": [
-        "sets 6:00 PM · 8:00 PM"
+        "sets 6:00 PM · 8:00 PM · 10:00 PM"
       ],
       "pick": null,
       "starts": "2026-12-30T18:00:00-05:00",
@@ -2685,26 +2692,6 @@
       "doors": "10:00 PM",
       "ends": "2026-12-30T23:30:00-05:00",
       "genres": [],
-      "id": "show-zinc-bar-3364",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T22:00:00-05:00",
-      "tickets": "https://www.zincbar.com/event/bryan-eng-trio-5/",
-      "title": "Bryan Eng Trio",
-      "uid": "3364@nycjazz",
-      "venue": "zinc-bar",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "10:00 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [],
       "id": "show-barbes-2749",
       "label": "UNFILED",
       "liking": null,
@@ -2903,6 +2890,26 @@
     },
     {
       "acts": [],
+      "date": "2026-12-30",
+      "doors": "TBA",
+      "ends": "2026-12-31T00:00:00-05:00",
+      "genres": [],
+      "id": "show-zinc-bar-3364",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Wednesday, December 30",
+      "particulars": [],
+      "pick": null,
+      "starts": null,
+      "tickets": "https://www.zincbar.com/event/bryan-eng-trio-5/",
+      "title": "Bryan Eng Trio",
+      "uid": "3364@nycjazz",
+      "venue": "zinc-bar",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2026-12-31",
       "doors": "1:30 PM",
       "ends": "2026-12-31T15:00:00-05:00",
@@ -2954,6 +2961,14 @@
           "headliner": true,
           "name": "Sacha Perry",
           "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Sean Smith",
+          "note": "Not classified yet",
           "time": null
         },
         {
@@ -3953,6 +3968,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-01",
+      "doors": "7:00 PM",
+      "ends": "2027-01-01T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39977",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/3gsjrnb5cy6wajr3zk5rekzwncd8b6",
+      "title": "Zaid Nasser Quartet",
+      "uid": "39977@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -4227,6 +4264,28 @@
       "why": [
         "near Donny McCaslin"
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-01-01",
+      "doors": "11:30 PM",
+      "ends": "2027-01-02T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39957",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/nicolas-quartet",
+      "title": "Nicolas Quartet",
+      "uid": "39957@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -4513,6 +4572,28 @@
       "title": "Marilyn Maye",
       "uid": "3057@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-02",
+      "doors": "7:00 PM",
+      "ends": "2027-01-02T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39972",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/phil-stewart-quartet-1",
+      "title": "Phil Stewart Quartet",
+      "uid": "39972@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "unknown",
       "why": []
     },
@@ -4845,6 +4926,28 @@
     {
       "acts": [],
       "date": "2027-01-02",
+      "doors": "11:30 PM",
+      "ends": "2027-01-03T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39982",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/nslkjeb9gdt395jjr2pr2ar9ew58a6",
+      "title": "Ai Murakami Quartet",
+      "uid": "39982@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-02",
       "doors": "11:59 PM",
       "ends": "2027-01-03T01:29:00-05:00",
       "genres": [],
@@ -4910,13 +5013,71 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabrielle Stravelli",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "accordion",
+            "organ",
+            "free-jazz",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Gary Versace",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Pat O’Leary",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Matt Wilson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-01-03",
       "doors": "5:00 PM",
       "ends": "2027-01-03T20:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "accordion",
+        "bass",
+        "drums",
+        "organ",
+        "piano",
+        "vocals"
+      ],
       "id": "show-pocket-38187",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Sunday, January 3",
       "particulars": [
@@ -4929,7 +5090,7 @@
       "title": "Gabrielle Stravelli",
       "uid": "38187@nycjazz",
       "venue": "pocket",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -5106,6 +5267,28 @@
       "title": "John Benítez & The Revolution",
       "uid": "31651@nycjazz",
       "venue": "terraza-7",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-03",
+      "doors": "7:00 PM",
+      "ends": "2027-01-03T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39970",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, January 3",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-03T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/nyp3wpse7ne7bzkjawnrjz34gn8jcl",
+      "title": "Johnny O'Neal Trio",
+      "uid": "39970@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "unknown",
       "why": []
     },
@@ -5657,6 +5840,41 @@
       "why": [
         "near Vijay Iyer"
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": true,
+          "name": "Greg Glassman",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-04",
+      "doors": "7:00 PM",
+      "ends": "2027-01-04T20:30:00-05:00",
+      "genres": [
+        "trumpet"
+      ],
+      "id": "show-cellar-dog-39984",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 4",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-04T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/ndpwc9xdmsgst69bnzz8tztsze7akc",
+      "title": "Greg Glassman Trio",
+      "uid": "39984@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -6317,6 +6535,28 @@
     {
       "acts": [],
       "date": "2027-01-05",
+      "doors": "7:00 PM",
+      "ends": "2027-01-05T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39987",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, January 5",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-05T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/vanderlei-pereia-trio",
+      "title": "Vanderlei Pereira Trio",
+      "uid": "39987@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-05",
       "doors": "8:00 PM",
       "ends": "2027-01-05T23:30:00-05:00",
       "genres": [],
@@ -6628,6 +6868,45 @@
       "uid": "31467@nycjazz",
       "venue": "pocket",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Tardo Hammer",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-06",
+      "doors": "7:00 PM",
+      "ends": "2027-01-06T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
+      "id": "show-cellar-dog-39952",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 6",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-06T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/22gb84fr3rlwxzmrh25wcbt6kxezwx",
+      "title": "Tardo Hammer Trio",
+      "uid": "39952@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -7073,6 +7352,28 @@
       "title": "Luz & Lucien",
       "uid": "26835@nycjazz",
       "venue": "barbes",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-07",
+      "doors": "7:00 PM",
+      "ends": "2027-01-07T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39951",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/anderson-brothers-quintet",
+      "title": "Anderson Brothers Quintet",
+      "uid": "39951@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "unknown",
       "why": []
     },
@@ -7741,6 +8042,43 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "organ",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Brian Charette",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-08",
+      "doors": "7:00 PM",
+      "ends": "2027-01-08T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "organ"
+      ],
+      "id": "show-cellar-dog-39964",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 8",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-08T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/brian-charette-quartet",
+      "title": "Brian Charette Quartet",
+      "uid": "39964@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "guitar"
@@ -8212,6 +8550,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-08",
+      "doors": "11:30 PM",
+      "ends": "2027-01-09T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39969",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 8",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-08T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/bkbbxph6wc3pm5rhbjha96ma9h5dz9",
+      "title": "Kyoko Oyobe Quartet",
+      "uid": "39969@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -8462,6 +8822,28 @@
       "why": [
         "near Tigran Hamasyan"
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-01-09",
+      "doors": "7:00 PM",
+      "ends": "2027-01-09T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39986",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/hdyy8seg5ay9mn425we5dy2zewk46r",
+      "title": "Darrell Green Quartet",
+      "uid": "39986@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -8927,6 +9309,43 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Simona Premazzi",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "11:30 PM",
+      "ends": "2027-01-10T01:00:00-05:00",
+      "genres": [
+        "jazz",
+        "piano"
+      ],
+      "id": "show-cellar-dog-39956",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/simona-premazzi-quartet-until-2am",
+      "title": "Simona Premazzi Quartet",
+      "uid": "39956@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-09",
       "doors": "TBA",
@@ -9149,6 +9568,28 @@
       "uid": "17420@nycjazz",
       "venue": "django",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-10",
+      "doors": "7:00 PM",
+      "ends": "2027-01-10T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39966",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, January 10",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-10T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/peter-zak-trio-4",
+      "title": "Peter Zak Trio",
+      "uid": "39966@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -9464,6 +9905,45 @@
       "uid": "31751@nycjazz",
       "venue": "barbes",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Brandi Disterheft",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-11",
+      "doors": "7:00 PM",
+      "ends": "2027-01-11T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "double-bass"
+      ],
+      "id": "show-cellar-dog-39958",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Monday, January 11",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-11T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/pfp8mkan9d79a9zcylgfshlla2t8d5",
+      "title": "Brandi Disterheft Trio",
+      "uid": "39958@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -10265,6 +10745,41 @@
       ]
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "Saul Rubin",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-12",
+      "doors": "7:00 PM",
+      "ends": "2027-01-12T20:30:00-05:00",
+      "genres": [
+        "guitar"
+      ],
+      "id": "show-cellar-dog-39973",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, January 12",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-12T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/dzx9dd8y3l9yx4glfyllthnprjm55a",
+      "title": "Saul Rubin Trio",
+      "uid": "39973@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-12",
       "doors": "7:00 PM",
@@ -10706,6 +11221,43 @@
       "uid": "11914@nycjazz",
       "venue": "pocket",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Nick Hempton",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-13",
+      "doors": "7:00 PM",
+      "ends": "2027-01-13T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "tenor-sax"
+      ],
+      "id": "show-cellar-dog-39954",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 13",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-13T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/9f2sym9yd55mdldcf8t67lrhy3jmg8",
+      "title": "Nick Hempton Trio",
+      "uid": "39954@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -11228,6 +11780,43 @@
       "title": "Lakecia Benjamin, Sullivan Fortner, Tyreek McDole, Davell Crawford + Georgia Heers",
       "uid": "2657@nycjazz",
       "venue": "lpr",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Grant Stewart",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "7:00 PM",
+      "ends": "2027-01-14T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "saxophone"
+      ],
+      "id": "show-cellar-dog-39988",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/grant-stewart-quartet-5",
+      "title": "Grant Stewart Quartet",
+      "uid": "39988@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "jazz",
       "why": []
     },
@@ -12095,6 +12684,28 @@
     {
       "acts": [],
       "date": "2027-01-15",
+      "doors": "7:00 PM",
+      "ends": "2027-01-15T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39975",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 15",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-15T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/will-terrill-quintent",
+      "title": "Will Terrill Quintent",
+      "uid": "39975@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-15",
       "doors": "7:30 PM",
       "ends": "2027-01-15T22:45:00-05:00",
       "genres": [],
@@ -12394,6 +13005,28 @@
       "title": "The Latona Brothers",
       "uid": "19080@nycjazz",
       "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-15",
+      "doors": "11:30 PM",
+      "ends": "2027-01-16T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39983",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 15",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-15T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/nk96hy6zf3ahzafekegwm398jtgt9s",
+      "title": "Jinjoo Yoo Quartet",
+      "uid": "39983@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "unknown",
       "why": []
     },
@@ -12753,6 +13386,41 @@
       ]
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": true,
+          "name": "Wayne Tucker",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "7:00 PM",
+      "ends": "2027-01-16T20:30:00-05:00",
+      "genres": [
+        "trumpet"
+      ],
+      "id": "show-cellar-dog-39947",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/ndy4wgesd269akxk4wmlsnk4defjla",
+      "title": "Wayne Tucker Quintet",
+      "uid": "39947@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-16",
       "doors": "7:30 PM",
@@ -13020,6 +13688,28 @@
       ]
     },
     {
+      "acts": [],
+      "date": "2027-01-16",
+      "doors": "11:30 PM",
+      "ends": "2027-01-17T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39959",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/stefano-doglioni-quartet-1",
+      "title": "Stefano Doglioni Quartet",
+      "uid": "39959@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -13282,6 +13972,28 @@
       "title": "Gabrielle Cavassa",
       "uid": "3130@nycjazz",
       "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-17",
+      "doors": "7:00 PM",
+      "ends": "2027-01-17T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39965",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, January 17",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-17T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/23thbnend26nta9w8czbf9sfg3l4rz",
+      "title": "Nick Biello Trio",
+      "uid": "39965@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "unknown",
       "why": []
     },
@@ -13635,6 +14347,28 @@
       "title": "Julia Keefe indigenous big band",
       "uid": "31472@nycjazz",
       "venue": "pocket",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-18",
+      "doors": "7:00 PM",
+      "ends": "2027-01-18T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39971",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 18",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-18T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/chris-beck-trio-5",
+      "title": "Chris Beck Trio",
+      "uid": "39971@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "unknown",
       "why": []
     },
@@ -14169,6 +14903,45 @@
       "title": "Arturo O’Farrill & The Afro Latin Jazz Orchestra",
       "uid": "3400@nycjazz",
       "venue": "pocket",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "stride",
+            "swing"
+          ],
+          "headliner": true,
+          "name": "Ehud Asherie",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
+      "date": "2027-01-19",
+      "doors": "7:00 PM",
+      "ends": "2027-01-19T20:30:00-05:00",
+      "genres": [
+        "stride",
+        "swing",
+        "piano"
+      ],
+      "id": "show-cellar-dog-39948",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Tuesday, January 19",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-19T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/g8hltfeoqwohuhxug0c17ocm70cfeb",
+      "title": "Ehud Asherie Quartet",
+      "uid": "39948@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "jazz",
       "why": []
     },
@@ -14927,6 +15700,43 @@
         {
           "filing": "strong",
           "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Willerm Delisfort",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-20",
+      "doors": "7:00 PM",
+      "ends": "2027-01-20T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "piano"
+      ],
+      "id": "show-cellar-dog-39945",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, January 20",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-20T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/x5u114sdm9ndo283kzbov57cv9lp1p",
+      "title": "Willerm Delisfort Trio",
+      "uid": "39945@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "vocals",
             "fusion"
           ],
@@ -15486,6 +16296,41 @@
       "uid": "3148@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Richard Clements",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-21",
+      "doors": "7:00 PM",
+      "ends": "2027-01-21T20:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-cellar-dog-39961",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 21",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-21T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/bfrcf3x3sc7slnwa34a9wt5rf9hylx",
+      "title": "Richard Clements Quintet",
+      "uid": "39961@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -16126,6 +16971,28 @@
       "uid": "3297@nycjazz",
       "venue": "bills-place",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-22",
+      "doors": "7:00 PM",
+      "ends": "2027-01-22T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39962",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-22T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/d9x69zphhfrexmd9rma5r9gmbs2hxt",
+      "title": "Cellar Dog All-Stars",
+      "uid": "39962@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -16799,6 +17666,41 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "John Merrill",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "11:30 PM",
+      "ends": "2027-01-23T01:00:00-05:00",
+      "genres": [
+        "guitar"
+      ],
+      "id": "show-cellar-dog-39968",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-22T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/john-merrill-quartet-until-2am",
+      "title": "John Merrill Quartet",
+      "uid": "39968@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-23",
       "doors": "1:00 PM",
@@ -17256,6 +18158,28 @@
     {
       "acts": [],
       "date": "2027-01-23",
+      "doors": "7:00 PM",
+      "ends": "2027-01-23T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39960",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/34n5r2h6drretey5jfsd9yagy6kh9r",
+      "title": "James Austin Quartet",
+      "uid": "39960@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-23",
       "doors": "7:30 PM",
       "ends": "2027-01-23T22:45:00-05:00",
       "genres": [],
@@ -17656,6 +18580,28 @@
     },
     {
       "acts": [],
+      "date": "2027-01-23",
+      "doors": "11:30 PM",
+      "ends": "2027-01-24T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39978",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/tad-shull-quartet-until-2am",
+      "title": "Tad Shull Quartet",
+      "uid": "39978@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-01-24",
       "doors": "1:30 PM",
       "ends": "2027-01-24T15:00:00-05:00",
@@ -17842,6 +18788,43 @@
       "title": "Elan Mehler Quintet with Becca Stevens and Ben Monder",
       "uid": "31230@nycjazz",
       "venue": "birdland",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ned Goold",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-24",
+      "doors": "7:00 PM",
+      "ends": "2027-01-24T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "saxophone"
+      ],
+      "id": "show-cellar-dog-39979",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Sunday, January 24",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-24T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/w36xfhlxf3h8prt2lfafyxkf6kg4db",
+      "title": "Ned Goold Trio",
+      "uid": "39979@nycjazz",
+      "venue": "cellar-dog",
       "verdict": "jazz",
       "why": []
     },
@@ -18205,6 +19188,43 @@
       "uid": "33782@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Dan Aran",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-25",
+      "doors": "7:00 PM",
+      "ends": "2027-01-25T20:30:00-05:00",
+      "genres": [
+        "jazz",
+        "drums"
+      ],
+      "id": "show-cellar-dog-39946",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Monday, January 25",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-25T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/hd2p684wkalczxszkjcfkg7rh58n7b",
+      "title": "Dan Aran Trio",
+      "uid": "39946@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -18829,6 +19849,45 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "gospel",
+            "rnb"
+          ],
+          "headliner": true,
+          "name": "Tony Davis",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-26",
+      "doors": "7:00 PM",
+      "ends": "2027-01-26T20:30:00-05:00",
+      "genres": [
+        "gospel",
+        "rnb",
+        "guitar"
+      ],
+      "id": "show-cellar-dog-39974",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Tuesday, January 26",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-26T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/nm678nb6se85zt7j2k4afa3b8rrc44",
+      "title": "Tony Davis Trio",
+      "uid": "39974@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "piano",
@@ -19138,6 +20197,28 @@
       "uid": "31558@nycjazz",
       "venue": "arthurs-tavern",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-27",
+      "doors": "7:00 PM",
+      "ends": "2027-01-27T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39949",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Wednesday, January 27",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-27T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/noriko-trio",
+      "title": "Noriko Trio",
+      "uid": "39949@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -19623,6 +20704,28 @@
       "acts": [],
       "date": "2027-01-28",
       "doors": "7:00 PM",
+      "ends": "2027-01-28T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39963",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 28",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-28T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/98n5cysj7ftd8cnfw4fzwmc4hezcks",
+      "title": "Brandon Lee Quintet",
+      "uid": "39963@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-28",
+      "doors": "7:00 PM",
       "ends": "2027-01-28T22:15:00-05:00",
       "genres": [],
       "id": "show-django-31369",
@@ -20075,6 +21178,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-29",
+      "doors": "7:00 PM",
+      "ends": "2027-01-29T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39953",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-29T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/hendrik-meurkens-quartet-2",
+      "title": "Hendrik Meurkens Quartet",
+      "uid": "39953@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -20456,6 +21581,28 @@
     },
     {
       "acts": [],
+      "date": "2027-01-29",
+      "doors": "11:30 PM",
+      "ends": "2027-01-30T01:00:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39955",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-29T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/matt-martinez-quartet-until-2am",
+      "title": "Matt Martinez Quartet",
+      "uid": "39955@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-01-30",
       "doors": "1:00 PM",
       "ends": "2027-01-30T14:30:00-05:00",
@@ -20758,6 +21905,28 @@
       "uid": "3261@nycjazz",
       "venue": "jazz-gallery",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-30",
+      "doors": "7:00 PM",
+      "ends": "2027-01-30T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39967",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-30T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/philip-harper-quinet",
+      "title": "Philip Harper Quinet",
+      "uid": "39967@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -21152,6 +22321,43 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Jihee Heo",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "11:30 PM",
+      "ends": "2027-01-31T01:00:00-05:00",
+      "genres": [
+        "jazz",
+        "piano"
+      ],
+      "id": "show-cellar-dog-39976",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-30T23:30:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/jihee-heo-quartet-until-2am",
+      "title": "Jihee Heo Quartet",
+      "uid": "39976@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-31",
       "doors": "1:30 PM",
@@ -21363,6 +22569,28 @@
       "uid": "3196@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-31",
+      "doors": "7:00 PM",
+      "ends": "2027-01-31T20:30:00-05:00",
+      "genres": [],
+      "id": "show-cellar-dog-39985",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, January 31",
+      "particulars": [
+        "$5"
+      ],
+      "pick": null,
+      "starts": "2027-01-31T19:00:00-05:00",
+      "tickets": "https://www.cellardog.net/calendar-link/z99byek6ppyl633mb9z6ffskyy5zw7",
+      "title": "Harry Allen Trio",
+      "uid": "39985@nycjazz",
+      "venue": "cellar-dog",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -23272,13 +24500,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabrielle Stravelli",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2027-02-06",
       "doors": "5:30 PM",
       "ends": "2027-02-06T19:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "vocals"
+      ],
       "id": "show-birdland-11372",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Saturday, February 6",
       "particulars": [
@@ -23290,7 +24533,7 @@
       "title": "Gabrielle Stravelli Trio",
       "uid": "11372@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -25482,13 +26725,28 @@
       ]
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabrielle Stravelli",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2027-02-13",
       "doors": "5:30 PM",
       "ends": "2027-02-13T19:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "vocals"
+      ],
       "id": "show-birdland-31124",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Saturday, February 13",
       "particulars": [
@@ -25500,7 +26758,7 @@
       "title": "Gabrielle Stravelli Trio",
       "uid": "31124@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -25857,13 +27115,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabrielle Stravelli",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2027-02-14",
       "doors": "5:30 PM",
       "ends": "2027-02-14T19:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "vocals"
+      ],
       "id": "show-birdland-31244",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Sunday, February 14",
       "particulars": [
@@ -25875,7 +27148,7 @@
       "title": "Gabrielle Stravelli Trio",
       "uid": "31244@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -27477,13 +28750,28 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "vocals",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Gabrielle Stravelli",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
       "date": "2027-02-20",
       "doors": "5:30 PM",
       "ends": "2027-02-20T19:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "vocals"
+      ],
       "id": "show-birdland-31258",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Saturday, February 20",
       "particulars": [
@@ -27495,7 +28783,7 @@
       "title": "Gabrielle Stravelli Trio",
       "uid": "31258@nycjazz",
       "venue": "birdland",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -31099,7 +32387,7 @@
       "ahead": "71 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -31107,7 +32395,7 @@
       "ahead": "5 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -31115,7 +32403,7 @@
       "ahead": "92 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:38 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -31123,7 +32411,7 @@
       "ahead": "20 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:38 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -31131,7 +32419,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -31139,7 +32427,7 @@
       "ahead": "157 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -31147,15 +32435,15 @@
       "ahead": "52 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
     {
-      "ahead": "3 shows ahead",
+      "ahead": "44 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -31163,7 +32451,7 @@
       "ahead": "4 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -31171,7 +32459,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -31179,7 +32467,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -31187,7 +32475,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -31203,7 +32491,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -31219,7 +32507,7 @@
       "ahead": "15 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -31227,7 +32515,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 29, 1:25 PM",
+      "read": "read Dec 29, 7:38 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -31235,7 +32523,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -31243,7 +32531,7 @@
       "ahead": "18 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -31251,7 +32539,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -31259,7 +32547,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -31267,7 +32555,7 @@
       "ahead": "14 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -31275,7 +32563,7 @@
       "ahead": "58 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -31283,7 +32571,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:38 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -31291,7 +32579,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -31299,7 +32587,7 @@
       "ahead": "67 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -31307,7 +32595,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -31315,7 +32603,7 @@
       "ahead": "63 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 29, 1:23 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -31323,7 +32611,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -31331,7 +32619,7 @@
       "ahead": "48 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 1:24 PM",
+      "read": "read Dec 29, 7:37 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
