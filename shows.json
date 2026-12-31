@@ -1676,6 +1676,41 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "guitar"
+          ],
+          "headliner": true,
+          "name": "Panas Athanatos",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "2:00 PM",
+      "ends": "2027-01-01T15:30:00-05:00",
+      "genres": [
+        "guitar"
+      ],
+      "id": "show-smalls-42777",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "Jazzcultural"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T14:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/35131-jam-in-the-cafe-with-panas-athanatos/",
+      "title": "Jam in the Cafe with Panas Athanatos",
+      "uid": "42777@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-01",
       "doors": "5:30 PM",
@@ -1696,6 +1731,90 @@
       "uid": "3052@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "baritone-sax",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Gary Smulyan",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "baritone-sax",
+            "saxophone"
+          ],
+          "headliner": false,
+          "name": "Frank Basile",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Steve Ash",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Paul Gill",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Aaron Seeber",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "6:00 PM",
+      "ends": "2027-01-01T21:00:00-05:00",
+      "genres": [
+        "jazz",
+        "baritone-sax",
+        "bass",
+        "drums",
+        "piano",
+        "saxophone"
+      ],
+      "id": "show-smalls-42775",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "sets 6:00 PM · 7:30 PM",
+        "Smalls"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T18:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34678-boss-baritones/",
+      "title": "Boss Baritones",
+      "uid": "42775@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -1795,6 +1914,67 @@
       "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
       "uid": "41594@nycjazz",
       "venue": "smoke",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Marcus McLaurine",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "vibraphone"
+          ],
+          "headliner": false,
+          "name": "Steve Nelson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Rick Germanson",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "6:00 PM",
+      "ends": "2027-01-01T21:00:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "piano",
+        "vibraphone"
+      ],
+      "id": "show-smalls-42781",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "sets 6:00 PM · 7:30 PM",
+        "Mezzrow"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T18:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34770-marcus-mclaurine-trio/",
+      "title": "Marcus McLaurine Trio",
+      "uid": "42781@nycjazz",
+      "venue": "smalls",
       "verdict": "jazz",
       "why": []
     },
@@ -1908,6 +2088,77 @@
       "title": "Alexander Claffy and Roxborough",
       "uid": "38162@nycjazz",
       "venue": "pocket",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals"
+          ],
+          "headliner": true,
+          "name": "Ashley Pezzotti",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Caelan Cardello",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Jonathon Muir-Cotton",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Isaiah Bravo",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "7:00 PM",
+      "ends": "2027-01-01T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "drums",
+        "piano",
+        "vocals"
+      ],
+      "id": "show-smalls-42774",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "Jazzcultural"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T19:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34676-ashley-pezzotti-quartet/",
+      "title": "Ashley Pezzotti Quartet",
+      "uid": "42774@nycjazz",
+      "venue": "smalls",
       "verdict": "jazz",
       "why": []
     },
@@ -2192,6 +2443,147 @@
         {
           "filing": "strong",
           "genres": [
+            "alto-sax",
+            "flute",
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Greg Abate",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Bill O'Connell",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Harvie S",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Steve Johns",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "9:00 PM",
+      "ends": "2027-01-02T00:00:00-05:00",
+      "genres": [
+        "jazz",
+        "alto-sax",
+        "bass",
+        "double-bass",
+        "drums",
+        "flute",
+        "piano",
+        "saxophone"
+      ],
+      "id": "show-smalls-42776",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "sets 9:00 PM · 10:30 PM",
+        "Smalls"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T21:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34680-greg-abate-quartet/",
+      "title": "Greg Abate Quartet",
+      "uid": "42776@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "double-bass"
+          ],
+          "headliner": false,
+          "name": "Boris Kozlov",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "John Di Martino",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Anton Kot",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "9:00 PM",
+      "ends": "2027-01-02T00:00:00-05:00",
+      "genres": [
+        "jazz",
+        "bass",
+        "double-bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-42778",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "sets 9:00 PM · 10:30 PM",
+        "Mezzrow"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T21:00:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34772-john-di-martino-trio/",
+      "title": "John Di Martino Trio",
+      "uid": "42778@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "saxophone",
             "jazz"
           ],
@@ -2380,6 +2772,65 @@
       ]
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "blues"
+          ],
+          "headliner": true,
+          "name": "Johnny O'Neal",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Luke Sellick",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Aaron Seeber",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "10:30 PM",
+      "ends": "2027-01-02T00:00:00-05:00",
+      "genres": [
+        "blues",
+        "bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-smalls-42779",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "Jazzcultural"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T22:30:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34896-johnny-oneal-trio/",
+      "title": "Johnny O'Neal Trio",
+      "uid": "42779@nycjazz",
+      "venue": "smalls",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-01",
       "doors": "11:30 PM",
@@ -2398,6 +2849,125 @@
       "title": "Nicolas Quartet",
       "uid": "39957@nycjazz",
       "venue": "cellar-dog",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "tenor-sax",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Ken Fowser",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet"
+          ],
+          "headliner": false,
+          "name": "Mejedi Owusu",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Anthony Wonsey",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Joseph Ranieri",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Michael Camacho",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "11:55 PM",
+      "ends": "2027-01-02T01:25:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "bass",
+        "drums",
+        "piano",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smalls-42780",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "Smalls"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T23:55:00-05:00",
+      "tickets": "https://www.smallslive.com/events/34937-ken-fowser-quintet/",
+      "title": "Ken Fowser Quintet",
+      "uid": "42780@nycjazz",
+      "venue": "smalls",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Raphael D'Lugoff",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "11:55 PM",
+      "ends": "2027-01-02T01:25:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-smalls-42782",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [
+        "Mezzrow"
+      ],
+      "pick": null,
+      "starts": "2027-01-01T23:55:00-05:00",
+      "tickets": "https://www.smallslive.com/events/35045-solo-piano-with-raphael-dlugoff/",
+      "title": "Solo Piano with Raphael D'Lugoff",
+      "uid": "42782@nycjazz",
+      "venue": "smalls",
       "verdict": "unknown",
       "why": []
     },
@@ -33239,7 +33809,7 @@
       "ahead": "68 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -33247,7 +33817,7 @@
       "ahead": "29 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -33255,7 +33825,7 @@
       "ahead": "88 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 31, 1:31 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -33263,7 +33833,7 @@
       "ahead": "25 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 31, 1:31 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -33271,7 +33841,7 @@
       "ahead": "18 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -33279,7 +33849,7 @@
       "ahead": "159 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -33287,7 +33857,7 @@
       "ahead": "48 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -33295,7 +33865,7 @@
       "ahead": "42 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -33303,7 +33873,7 @@
       "ahead": "2 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -33311,7 +33881,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -33319,7 +33889,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -33327,7 +33897,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -33343,7 +33913,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -33359,7 +33929,7 @@
       "ahead": "12 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -33367,7 +33937,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 31, 1:31 AM",
+      "read": "read Dec 31, 7:26 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -33375,15 +33945,15 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
     {
-      "ahead": "8 shows ahead",
+      "ahead": "17 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -33391,7 +33961,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -33399,7 +33969,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -33407,7 +33977,7 @@
       "ahead": "12 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -33415,7 +33985,7 @@
       "ahead": "55 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -33423,7 +33993,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 31, 1:31 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -33431,7 +34001,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -33439,7 +34009,7 @@
       "ahead": "65 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -33447,7 +34017,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -33455,7 +34025,7 @@
       "ahead": "61 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -33463,7 +34033,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -33471,7 +34041,7 @@
       "ahead": "57 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 31, 1:30 AM",
+      "read": "read Dec 31, 7:25 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
