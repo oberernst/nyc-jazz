@@ -348,16 +348,6 @@
         {
           "filing": "strong",
           "genres": [
-            "vocals"
-          ],
-          "headliner": false,
-          "name": "Joie Bianco",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
             "bass"
           ],
           "headliner": false,
@@ -372,8 +362,7 @@
       "genres": [
         "bass",
         "guitar",
-        "vibraphone",
-        "vocals"
+        "vibraphone"
       ],
       "id": "show-smalls-38505",
       "label": "UNFILED",
@@ -412,106 +401,6 @@
       "uid": "3193@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Nicholas Payton",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "alto-sax",
-            "bass-clarinet",
-            "clarinet",
-            "guitar",
-            "saxophone",
-            "soprano-sax",
-            "trumpet",
-            "fusion",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Mark Turner",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "guitar",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Mike Moreno",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Vicente Archer",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Mark Whitfield Jr.",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:00 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [
-        "fusion",
-        "jazz",
-        "post-bop",
-        "alto-sax",
-        "bass",
-        "bass-clarinet",
-        "clarinet",
-        "drums",
-        "guitar",
-        "saxophone",
-        "soprano-sax",
-        "tenor-sax",
-        "trumpet"
-      ],
-      "id": "show-smoke-37976",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 6:00 PM · 8:00 PM · 10:00 PM"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T18:00:00-05:00",
-      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-30",
-      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
-      "uid": "37976@nycjazz",
-      "venue": "smoke",
-      "verdict": "jazz",
       "why": []
     },
     {
@@ -794,7 +683,8 @@
       "liking": null,
       "night": "Wednesday, December 30",
       "particulars": [
-        "sets 7:00 PM · 9:00 PM"
+        "sets 7:00 PM · 9:00 PM",
+        "$40"
       ],
       "pick": null,
       "starts": "2026-12-30T19:00:00-05:00",
@@ -1084,6 +974,106 @@
       "why": [
         "near Vijay Iyer"
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Nicholas Payton",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Mike Moreno",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Vicente Archer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Mark Whitfield Jr.",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2026-12-30",
+      "doors": "8:00 PM",
+      "ends": "2026-12-30T23:30:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smoke-37976",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Wednesday, December 30",
+      "particulars": [
+        "sets 8:00 PM · 10:00 PM"
+      ],
+      "pick": null,
+      "starts": "2026-12-30T20:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-30",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
+      "uid": "37976@nycjazz",
+      "venue": "smoke",
+      "verdict": "jazz",
+      "why": []
     },
     {
       "acts": [
@@ -2964,6 +2954,104 @@
       "uid": "3052@nycjazz",
       "venue": "birdland",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Nicholas Payton",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "alto-sax",
+            "bass-clarinet",
+            "clarinet",
+            "guitar",
+            "saxophone",
+            "soprano-sax",
+            "trumpet",
+            "fusion",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Mark Turner",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Mike Moreno",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Vicente Archer",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Mark Whitfield Jr.",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "6:00 PM",
+      "ends": "2027-01-01T19:30:00-05:00",
+      "genres": [
+        "fusion",
+        "jazz",
+        "post-bop",
+        "alto-sax",
+        "bass",
+        "bass-clarinet",
+        "clarinet",
+        "drums",
+        "guitar",
+        "saxophone",
+        "soprano-sax",
+        "tenor-sax",
+        "trumpet"
+      ],
+      "id": "show-smoke-41594",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Friday, January 1",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-01T18:00:00-05:00",
+      "tickets": "https://tickets.smokejazz.com/shows/13825/2027-01-01",
+      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
+      "uid": "41594@nycjazz",
+      "venue": "smoke",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -8617,11 +8705,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "jazz"
+          ],
+          "headliner": true,
           "name": "Jason Rigby",
-          "note": "Not classified yet",
+          "note": "Looked up and matched to this player",
           "time": null
         },
         {
@@ -8657,6 +8748,7 @@
         "post-bop",
         "drums",
         "piano",
+        "saxophone",
         "trombone"
       ],
       "id": "show-bar-bayeux-41304",
@@ -9507,15 +9599,14 @@
       "acts": [],
       "date": "2027-01-10",
       "doors": "8:30 PM",
-      "ends": "2027-01-11T00:00:00-05:00",
+      "ends": "2027-01-10T22:00:00-05:00",
       "genres": [],
       "id": "show-birdland-3095",
       "label": "UNFILED",
       "liking": null,
       "night": "Sunday, January 10",
       "particulars": [
-        "sets 8:30 PM · 10:30 PM",
-        "Birdland Theater"
+        "Birdland Jazz Club"
       ],
       "pick": null,
       "starts": "2027-01-10T20:30:00-05:00",
@@ -16814,20 +16905,26 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": true,
           "name": "Michael Sarin",
-          "note": "Not classified yet",
+          "note": "Name-only match: an artist of this name is filed this way",
           "time": null
         }
       ],
       "date": "2027-01-21",
       "doors": "8:00 PM",
       "ends": "2027-01-21T23:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "drums"
+      ],
       "id": "show-bar-bayeux-41313",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": null,
       "night": "Thursday, January 21",
       "particulars": [
@@ -16840,7 +16937,7 @@
       "title": "Santiago Liebson, Adam Kolker, Jeremy Stratton, Michael Sarin",
       "uid": "41313@nycjazz",
       "venue": "bar-bayeux",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": []
     },
     {
@@ -17072,28 +17169,6 @@
       "uid": "30576@nycjazz",
       "venue": "django",
       "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-01-22",
-      "doors": "5:30 PM",
-      "ends": "2027-01-22T19:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-3151",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Friday, January 22",
-      "particulars": [
-        "Birdland Theater"
-      ],
-      "pick": null,
-      "starts": "2027-01-22T17:30:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/birdland-big-band-3/",
-      "title": "Birdland Big Band",
-      "uid": "3151@nycjazz",
-      "venue": "birdland",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -20905,28 +20980,6 @@
       ]
     },
     {
-      "acts": [],
-      "date": "2027-01-27",
-      "doors": "8:00 PM",
-      "ends": "2027-01-27T21:30:00-05:00",
-      "genres": [],
-      "id": "show-barbes-2752",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, January 27",
-      "particulars": [
-        "$22.90"
-      ],
-      "pick": null,
-      "starts": "2027-01-27T20:00:00-05:00",
-      "tickets": "https://www.viewcy.com/event/will_holshouser_6",
-      "title": "Will Holshouser",
-      "uid": "2752@nycjazz",
-      "venue": "barbes",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
       "acts": [
         {
           "filing": "strong",
@@ -21220,15 +21273,14 @@
       "acts": [],
       "date": "2027-01-28",
       "doors": "7:00 PM",
-      "ends": "2027-01-28T23:00:00-05:00",
+      "ends": "2027-01-28T20:30:00-05:00",
       "genres": [],
       "id": "show-birdland-3181",
       "label": "UNFILED",
       "liking": null,
       "night": "Thursday, January 28",
       "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Birdland Theater"
+        "Birdland Jazz Club"
       ],
       "pick": null,
       "starts": "2027-01-28T19:00:00-05:00",
@@ -23290,6 +23342,42 @@
         {
           "filing": "weak",
           "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "William Hill III",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-31",
+      "doors": "5:00 PM",
+      "ends": "2027-01-31T20:30:00-05:00",
+      "genres": [
+        "piano"
+      ],
+      "id": "show-pocket-31469",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, January 31",
+      "particulars": [
+        "sets 5:00 PM · 7:00 PM",
+        "$20"
+      ],
+      "pick": null,
+      "starts": "2027-01-31T17:00:00-05:00",
+      "tickets": "https://thepocketnyc.com/event/william-hill-iii/",
+      "title": "William Hill III",
+      "uid": "31469@nycjazz",
+      "venue": "pocket",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
             "trombone",
             "rock"
           ],
@@ -23421,42 +23509,6 @@
       "title": "The Creole Cookin’ Jazz Band",
       "uid": "31559@nycjazz",
       "venue": "arthurs-tavern",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "piano"
-          ],
-          "headliner": true,
-          "name": "William Hill III",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        }
-      ],
-      "date": "2027-01-31",
-      "doors": "7:00 PM",
-      "ends": "2027-01-31T22:30:00-05:00",
-      "genres": [
-        "piano"
-      ],
-      "id": "show-pocket-31469",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Sunday, January 31",
-      "particulars": [
-        "sets 7:00 PM · 9:00 PM",
-        "$20"
-      ],
-      "pick": null,
-      "starts": "2027-01-31T19:00:00-05:00",
-      "tickets": "https://thepocketnyc.com/event/william-hill-iii/",
-      "title": "William Hill III",
-      "uid": "31469@nycjazz",
-      "venue": "pocket",
       "verdict": "unknown",
       "why": []
     },
@@ -26898,46 +26950,6 @@
         {
           "filing": "strong",
           "genres": [
-            "vocals",
-            "blues",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Catherine Russell",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-02-11",
-      "doors": "7:00 PM",
-      "ends": "2027-02-11T23:00:00-05:00",
-      "genres": [
-        "jazz",
-        "blues",
-        "vocals"
-      ],
-      "id": "show-birdland-24644",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Thursday, February 11",
-      "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Birdland Jazz Club"
-      ],
-      "pick": null,
-      "starts": "2027-02-11T19:00:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/catherine-russell-5/",
-      "title": "Catherine Russell",
-      "uid": "24644@nycjazz",
-      "venue": "birdland",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "bass",
             "double-bass",
             "avant-garde",
@@ -27174,6 +27186,45 @@
       "title": "Duo",
       "uid": "3596@nycjazz",
       "venue": "the-stone",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "blues",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Catherine Russell",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "9:30 PM",
+      "ends": "2027-02-11T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "blues",
+        "vocals"
+      ],
+      "id": "show-birdland-24644",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, February 11",
+      "particulars": [
+        "Birdland Jazz Club"
+      ],
+      "pick": null,
+      "starts": "2027-02-11T21:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/catherine-russell-6/",
+      "title": "Catherine Russell",
+      "uid": "24644@nycjazz",
+      "venue": "birdland",
       "verdict": "jazz",
       "why": []
     },
@@ -33789,7 +33840,7 @@
       "ahead": "69 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -33797,15 +33848,15 @@
       "ahead": "30 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
     {
-      "ahead": "91 shows ahead",
+      "ahead": "90 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:37 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -33813,7 +33864,7 @@
       "ahead": "19 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:37 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -33821,15 +33872,15 @@
       "ahead": "18 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
     {
-      "ahead": "158 shows ahead",
+      "ahead": "157 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -33837,7 +33888,7 @@
       "ahead": "50 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -33845,7 +33896,7 @@
       "ahead": "43 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -33853,7 +33904,7 @@
       "ahead": "3 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -33861,7 +33912,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -33869,7 +33920,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:37 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -33877,7 +33928,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:37 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -33893,7 +33944,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -33917,7 +33968,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:37 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -33933,15 +33984,15 @@
       "ahead": "17 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
     {
-      "ahead": "2 shows ahead",
+      "ahead": "3 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -33949,7 +34000,7 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
@@ -33957,7 +34008,7 @@
       "ahead": "13 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -33965,7 +34016,7 @@
       "ahead": "57 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -33973,7 +34024,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:37 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -33981,7 +34032,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -33989,7 +34040,7 @@
       "ahead": "66 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -33997,7 +34048,7 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -34005,7 +34056,7 @@
       "ahead": "62 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 30, 7:35 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -34013,7 +34064,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 30, 7:36 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
