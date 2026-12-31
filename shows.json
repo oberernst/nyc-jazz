@@ -88,6 +88,10 @@
     },
     {
       "family": "jazz",
+      "slug": "soul-jazz"
+    },
+    {
+      "family": "jazz",
       "slug": "spiritual-jazz"
     },
     {
@@ -268,6 +272,10 @@
     },
     {
       "family": "instrument",
+      "slug": "tuba"
+    },
+    {
+      "family": "instrument",
       "slug": "vibraphone"
     },
     {
@@ -310,1272 +318,6 @@
     ]
   },
   "shows": [
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "1:30 PM",
-      "ends": "2026-12-30T15:00:00-05:00",
-      "genres": [],
-      "id": "show-blue-note-3032",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "Blue Note Jazz Club"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
-      "title": "The World Famous Harlem Gospel Choir",
-      "uid": "3032@nycjazz",
-      "venue": "blue-note",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "guitar",
-            "vibraphone"
-          ],
-          "headliner": true,
-          "name": "Steve Nelson",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "Tony Lannen",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "4:00 PM",
-      "ends": "2026-12-30T17:30:00-05:00",
-      "genres": [
-        "bass",
-        "guitar",
-        "vibraphone"
-      ],
-      "id": "show-smalls-38505",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "Jazzcultural"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T16:00:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34796-in-the-cafe-with-steve-nelson/",
-      "title": "In the Cafe with Steve Nelson",
-      "uid": "38505@nycjazz",
-      "venue": "smalls",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "5:30 PM",
-      "ends": "2026-12-31T00:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-3193",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 5:30 PM · 8:30 PM · 10:30 PM",
-        "Birdland Jazz Club"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T17:30:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/birdland-big-band-feat-emma-smith-4/",
-      "title": "Birdland Big Band feat. Emma Smith",
-      "uid": "3193@nycjazz",
-      "venue": "birdland",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "bass"
-          ],
-          "headliner": true,
-          "name": "Jim Whitney",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano"
-          ],
-          "headliner": false,
-          "name": "Bennett Paster",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Rob Garcia",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:00 PM",
-      "ends": "2026-12-30T21:00:00-05:00",
-      "genres": [
-        "bass",
-        "drums",
-        "piano"
-      ],
-      "id": "show-smalls-38509",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 6:00 PM · 7:30 PM",
-        "Mezzrow"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T18:00:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34594-jim-whitney-trio/",
-      "title": "Jim Whitney Trio",
-      "uid": "38509@nycjazz",
-      "venue": "smalls",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [
-            "trombone"
-          ],
-          "headliner": false,
-          "name": "Robert Edwards",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "vocals",
-            "jazz",
-            "vocal-jazz"
-          ],
-          "headliner": false,
-          "name": "Vanessa Perea",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Jeb Patton",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "Vince Dupont",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Aaron Kimmel",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:00 PM",
-      "ends": "2026-12-30T21:00:00-05:00",
-      "genres": [
-        "jazz",
-        "vocal-jazz",
-        "bass",
-        "drums",
-        "piano",
-        "trombone",
-        "vocals"
-      ],
-      "id": "show-smalls-38510",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 6:00 PM · 7:30 PM",
-        "Smalls"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T18:00:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34636-robert-edwards-quintet/",
-      "title": "Robert Edwards Quintet",
-      "uid": "38510@nycjazz",
-      "venue": "smalls",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Theo Hill",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "double-bass",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Dezron Douglas",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "drums",
-            "fusion",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Damion Reid",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:30 PM",
-      "ends": "2026-12-30T20:00:00-05:00",
-      "genres": [
-        "fusion",
-        "jazz",
-        "bass",
-        "double-bass",
-        "drums"
-      ],
-      "id": "show-ornithology-3535",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T18:30:00-05:00",
-      "tickets": null,
-      "title": "Theo Hill Trio",
-      "uid": "3535@nycjazz",
-      "venue": "ornithology",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T20:30:00-05:00",
-      "genres": [],
-      "id": "show-cellar-dog-3453",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "$5"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.cellardog.net/calendar-link/wletw35spcr3w7szr9h35dfrh86bxk",
-      "title": "Brazilian Grooves",
-      "uid": "3453@nycjazz",
-      "venue": "cellar-dog",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T22:30:00-05:00",
-      "genres": [],
-      "id": "show-dizzys-3236",
-      "label": "UNFILED",
-      "liking": "maybe",
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:00 PM · 9:00 PM"
-      ],
-      "pick": "MAYBE",
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://ticketing.jazz.org/21967/21976",
-      "title": "Carlos Henriquez Nonet",
-      "uid": "3236@nycjazz",
-      "venue": "dizzys",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [],
-      "id": "show-blue-note-3014",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Blue Note Jazz Club"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-97/",
-      "title": "Chris Botti",
-      "uid": "3014@nycjazz",
-      "venue": "blue-note",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T22:30:00-05:00",
-      "genres": [],
-      "id": "show-pocket-3391",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:00 PM · 9:00 PM",
-        "$40"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://thepocketnyc.com/event/emily-king/",
-      "title": "Emily King",
-      "uid": "3391@nycjazz",
-      "venue": "pocket",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T22:15:00-05:00",
-      "genres": [],
-      "id": "show-django-7430",
-      "label": "UNFILED",
-      "liking": "maybe",
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:00 PM · 8:45 PM"
-      ],
-      "pick": "MAYBE",
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.thedjangonyc.com/events/fima-ephron-19/?selected_date=2026-12-30",
-      "title": "Fima Ephron Band",
-      "uid": "7430@nycjazz",
-      "venue": "django",
-      "verdict": "unknown",
-      "why": [
-        "near Wayne Krantz"
-      ]
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [],
-      "id": "show-birdland-3194",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:00 PM · 9:30 PM",
-        "Birdland Theater"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/marilyn-maye/",
-      "title": "Marilyn Maye",
-      "uid": "3194@nycjazz",
-      "venue": "birdland",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet"
-          ],
-          "headliner": true,
-          "name": "Mejedi Owusu",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T22:00:00-05:00",
-      "genres": [
-        "trumpet"
-      ],
-      "id": "show-zinc-bar-3363",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:00 PM · 8:30 PM",
-        "$40"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.zincbar.com/event/mejedi-owusu-quartet-2/",
-      "title": "Mejedi Owusu Quartet",
-      "uid": "3363@nycjazz",
-      "venue": "zinc-bar",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "7:30 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [],
-      "id": "show-terraza-7-10929",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:30 PM · 9:30 PM",
-        "$20.50"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:30:00-05:00",
-      "tickets": "https://www.terraza7.com/detalles-y-registro/transoceanic-music-radio-live-set-first-set-4",
-      "title": "",
-      "uid": "10929@nycjazz",
-      "venue": "terraza-7",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "saxophone",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": true,
-          "name": "Jerry Weldon",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Joe Magnarelli",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "organ"
-          ],
-          "headliner": false,
-          "name": "Kyle Koehler",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "guitar"
-          ],
-          "headliner": false,
-          "name": "Charlie Sigler",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Winard Harper",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:30 PM",
-      "ends": "2026-12-30T22:30:00-05:00",
-      "genres": [
-        "jazz",
-        "post-bop",
-        "drums",
-        "guitar",
-        "organ",
-        "saxophone",
-        "tenor-sax",
-        "trumpet"
-      ],
-      "id": "show-smalls-38508",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 7:30 PM · 9:00 PM",
-        "Jazzcultural"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:30:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34653-jerry-weldon-quintet/",
-      "title": "Jerry Weldon Quintet",
-      "uid": "38508@nycjazz",
-      "venue": "smalls",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "saxophone",
-            "tenor-sax",
-            "post-bop"
-          ],
-          "headliner": true,
-          "name": "Chris Potter",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "piano",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Craig Taborn",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass",
-            "double-bass",
-            "hard-bop",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Scott Colley",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Marcus Gilmore",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "8:00 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [
-        "hard-bop",
-        "jazz",
-        "post-bop",
-        "bass",
-        "double-bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "tenor-sax"
-      ],
-      "id": "show-village-vanguard-2848",
-      "label": "JAZZ",
-      "liking": "yes",
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "pick": "PICK",
-      "starts": "2026-12-30T20:00:00-05:00",
-      "tickets": "https://vv.squadup.com/artists/chris-potter-quartet",
-      "title": "Chris Potter Quartet",
-      "uid": "2848@nycjazz",
-      "venue": "village-vanguard",
-      "verdict": "jazz",
-      "why": [
-        "near Vijay Iyer"
-      ]
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "trumpet",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Nicholas Payton",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "alto-sax",
-            "bass-clarinet",
-            "clarinet",
-            "guitar",
-            "saxophone",
-            "soprano-sax",
-            "trumpet",
-            "fusion",
-            "jazz",
-            "post-bop"
-          ],
-          "headliner": false,
-          "name": "Mark Turner",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "guitar",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Mike Moreno",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Vicente Archer",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Mark Whitfield Jr.",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "8:00 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [
-        "fusion",
-        "jazz",
-        "post-bop",
-        "alto-sax",
-        "bass",
-        "bass-clarinet",
-        "clarinet",
-        "drums",
-        "guitar",
-        "saxophone",
-        "soprano-sax",
-        "tenor-sax",
-        "trumpet"
-      ],
-      "id": "show-smoke-37976",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 8:00 PM · 10:00 PM"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T20:00:00-05:00",
-      "tickets": "https://tickets.smokejazz.com/shows/13825/2026-12-30",
-      "title": "COUNTDOWN 2027 COLTRANE FESTIVAL: A Supreme Blue: Inspired by “A Love Supreme” and “Kind of Blue”",
-      "uid": "37976@nycjazz",
-      "venue": "smoke",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jerome Sabbagh Quartet",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "guitar",
-            "avant-garde",
-            "experimental",
-            "free-improv",
-            "fusion",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Ben Monder",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Joe Martin",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Otis Brown III",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "8:00 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [
-        "avant-garde",
-        "experimental",
-        "free-improv",
-        "fusion",
-        "jazz",
-        "bass",
-        "guitar"
-      ],
-      "id": "show-bar-bayeux-26660",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 8:00 PM · 9:30 PM",
-        "Free"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T20:00:00-05:00",
-      "tickets": "https://www.barbayeux.com/jazz/79nfpj9l9e24mza-k6heb-3h78w-ss9kd-kmb8s-6h6k5-2cyhn-plhmn-zc27k-rgbnm-6335n-5nfat-c6494-n4jkz-nz7h2-fyk3y-bjrxr",
-      "title": "Jerome Sabbagh Quartet w/Ben Monder, Joe Martin, Otis Brown III",
-      "uid": "26660@nycjazz",
-      "venue": "bar-bayeux",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "8:00 PM",
-      "ends": "2026-12-30T21:30:00-05:00",
-      "genres": [],
-      "id": "show-barbes-2748",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "$22.90"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T20:00:00-05:00",
-      "tickets": "https://www.viewcy.com/event/leo_sidran_12",
-      "title": "Leo Sidran",
-      "uid": "2748@nycjazz",
-      "venue": "barbes",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "saxophone",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Stacy Dillard",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Diallo House",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ismail Lawal",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "9:00 PM",
-      "ends": "2026-12-30T22:30:00-05:00",
-      "genres": [
-        "jazz",
-        "saxophone"
-      ],
-      "id": "show-ornithology-31618",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T21:00:00-05:00",
-      "tickets": null,
-      "title": "Brooklyn Circle",
-      "uid": "31618@nycjazz",
-      "venue": "ornithology",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "guitar"
-          ],
-          "headliner": true,
-          "name": "Chris Bergson",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax"
-          ],
-          "headliner": false,
-          "name": "Jay Collins",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "bass",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Dan Loomis",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Matt Wilson",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "9:00 PM",
-      "ends": "2026-12-31T00:00:00-05:00",
-      "genres": [
-        "jazz",
-        "bass",
-        "drums",
-        "guitar",
-        "tenor-sax"
-      ],
-      "id": "show-smalls-38504",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 9:00 PM · 10:30 PM",
-        "Smalls"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T21:00:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34637-chris-bergson-quartet/",
-      "title": "Chris Bergson Quartet",
-      "uid": "38504@nycjazz",
-      "venue": "smalls",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "piano"
-          ],
-          "headliner": true,
-          "name": "Steve Sandberg",
-          "note": "Name-only match: an artist of this name is filed this way",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "Tony DePaolis",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Quinton Cain",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "9:00 PM",
-      "ends": "2026-12-31T00:00:00-05:00",
-      "genres": [
-        "bass",
-        "drums",
-        "piano"
-      ],
-      "id": "show-smalls-38511",
-      "label": "UNFILED",
-      "liking": "maybe",
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 9:00 PM · 10:30 PM",
-        "Mezzrow"
-      ],
-      "pick": "MAYBE",
-      "starts": "2026-12-30T21:00:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34595-steve-sandberg-trio/",
-      "title": "Steve Sandberg Trio",
-      "uid": "38511@nycjazz",
-      "venue": "smalls",
-      "verdict": "unknown",
-      "why": [
-        "near Chick Corea"
-      ]
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "10:00 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [],
-      "id": "show-barbes-2749",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "$22.90"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T22:00:00-05:00",
-      "tickets": "https://www.viewcy.com/event/mamady_kouyates_mand_297",
-      "title": "Mamady Kouyate's MANDINGO AMBASSADORS",
-      "uid": "2749@nycjazz",
-      "venue": "barbes",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "10:00 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [],
-      "id": "show-arthurs-tavern-3521",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T22:00:00-05:00",
-      "tickets": "https://arthurstavern.nyc/events/rich-townsend-the-magnificent-nightrain/?id=9348&date=2026-12-30&begin=22:00:00&endtime=00:30:00",
-      "title": "Rich Townsend & the Magnificent NighTrain",
-      "uid": "3521@nycjazz",
-      "venue": "arthurs-tavern",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "10:15 PM",
-      "ends": "2026-12-31T01:00:00-05:00",
-      "genres": [],
-      "id": "show-django-16530",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "sets 10:15 PM · 11:30 PM"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T22:15:00-05:00",
-      "tickets": "https://www.thedjangonyc.com/events/david-zheng-12/?selected_date=2026-12-30",
-      "title": "David Zheng Band",
-      "uid": "16530@nycjazz",
-      "venue": "django",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "John Webber",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "10:15 PM",
-      "ends": "2026-12-30T23:45:00-05:00",
-      "genres": [
-        "bass"
-      ],
-      "id": "show-smalls-38507",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "Jazzcultural"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T22:15:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34826-jam-in-the-cafe-with-john-webber/",
-      "title": "Jam in the Cafe with John Webber",
-      "uid": "38507@nycjazz",
-      "venue": "smalls",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "11:30 PM",
-      "ends": "2026-12-31T01:00:00-05:00",
-      "genres": [],
-      "id": "show-smalls-38512",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "Mezzrow"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T23:30:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34480-vinyl-after-hours/",
-      "title": "VINYL AFTER HOURS",
-      "uid": "38512@nycjazz",
-      "venue": "smalls",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [
-            "trumpet"
-          ],
-          "headliner": false,
-          "name": "Carlos Abadie",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "tenor-sax",
-            "saxophone"
-          ],
-          "headliner": false,
-          "name": "Matt Knoegel",
-          "note": "Looked up and matched to this player",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [
-            "piano"
-          ],
-          "headliner": false,
-          "name": "Maki Nientao",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [
-            "bass"
-          ],
-          "headliner": false,
-          "name": "Ahmed McLemore",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "drums"
-          ],
-          "headliner": false,
-          "name": "Jacob Smith",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "11:55 PM",
-      "ends": "2026-12-31T01:25:00-05:00",
-      "genres": [
-        "bass",
-        "drums",
-        "piano",
-        "saxophone",
-        "tenor-sax",
-        "trumpet"
-      ],
-      "id": "show-smalls-38506",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "Smalls"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T23:55:00-05:00",
-      "tickets": "https://www.smallslive.com/events/34517-jam-session-hosted-by-carlos-abadie/",
-      "title": "Jam Session Hosted By Carlos Abadie",
-      "uid": "38506@nycjazz",
-      "venue": "smalls",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "TBA",
-      "ends": "2026-12-31T00:00:00-05:00",
-      "genres": [],
-      "id": "show-zinc-bar-3364",
-      "label": "UNFILED",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": null,
-      "tickets": "https://www.zincbar.com/event/bryan-eng-trio-5/",
-      "title": "Bryan Eng Trio",
-      "uid": "3364@nycjazz",
-      "venue": "zinc-bar",
-      "verdict": "unknown",
-      "why": []
-    },
     {
       "acts": [
         {
@@ -1648,7 +390,7 @@
       ],
       "pick": null,
       "starts": "2026-12-31T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3033@nycjazz",
       "venue": "blue-note",
@@ -1814,7 +556,7 @@
       ],
       "pick": null,
       "starts": "2026-12-31T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-97/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-99/",
       "title": "Chris Botti",
       "uid": "3015@nycjazz",
       "venue": "blue-note",
@@ -2926,7 +1668,7 @@
       ],
       "pick": null,
       "starts": "2027-01-01T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3034@nycjazz",
       "venue": "blue-note",
@@ -3024,7 +1766,7 @@
       ],
       "date": "2027-01-01",
       "doors": "6:00 PM",
-      "ends": "2027-01-01T19:30:00-05:00",
+      "ends": "2027-01-01T23:30:00-05:00",
       "genres": [
         "fusion",
         "jazz",
@@ -3044,7 +1786,9 @@
       "label": "JAZZ",
       "liking": null,
       "night": "Friday, January 1",
-      "particulars": [],
+      "particulars": [
+        "sets 6:00 PM · 8:00 PM · 10:00 PM"
+      ],
       "pick": null,
       "starts": "2027-01-01T18:00:00-05:00",
       "tickets": "https://tickets.smokejazz.com/shows/13825/2027-01-01",
@@ -3222,7 +1966,7 @@
       ],
       "pick": null,
       "starts": "2027-01-01T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-97/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-99/",
       "title": "Chris Botti",
       "uid": "3016@nycjazz",
       "venue": "blue-note",
@@ -3818,6 +2562,53 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Yuval Amihai",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "piano",
+            "hard-bop",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "David Kikoski",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "6:30 PM",
+      "ends": "2027-01-02T20:00:00-05:00",
+      "genres": [
+        "hard-bop",
+        "jazz",
+        "post-bop",
+        "piano"
+      ],
+      "id": "show-ornithology-42220",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-02T18:30:00-05:00",
+      "tickets": null,
+      "title": "Yuval Amihai Duo",
+      "uid": "42220@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "tenor-sax",
@@ -3870,7 +2661,7 @@
       ],
       "pick": null,
       "starts": "2027-01-02T19:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-97/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-99/",
       "title": "Chris Botti",
       "uid": "3017@nycjazz",
       "venue": "blue-note",
@@ -4379,7 +3170,7 @@
       ],
       "pick": null,
       "starts": "2027-01-03T13:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3035@nycjazz",
       "venue": "blue-note",
@@ -4402,7 +3193,7 @@
       ],
       "pick": null,
       "starts": "2027-01-03T17:00:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-97/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-99/",
       "title": "Chris Botti",
       "uid": "3018@nycjazz",
       "venue": "blue-note",
@@ -9199,7 +7990,7 @@
       ],
       "pick": null,
       "starts": "2027-01-10T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3042@nycjazz",
       "venue": "blue-note",
@@ -9599,13 +8390,14 @@
       "acts": [],
       "date": "2027-01-10",
       "doors": "8:30 PM",
-      "ends": "2027-01-10T22:00:00-05:00",
+      "ends": "2027-01-11T00:00:00-05:00",
       "genres": [],
       "id": "show-birdland-3095",
       "label": "UNFILED",
       "liking": null,
       "night": "Sunday, January 10",
       "particulars": [
+        "sets 8:30 PM · 10:30 PM",
         "Birdland Jazz Club"
       ],
       "pick": null,
@@ -13811,6 +12603,77 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Hermon Mehari",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "guitar",
+            "contemporary",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Billy Mohler",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "guitar",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Nate Wood",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "9:00 PM",
+      "ends": "2027-01-16T23:45:00-05:00",
+      "genres": [
+        "contemporary",
+        "jazz",
+        "post-bop",
+        "bass",
+        "drums",
+        "guitar",
+        "trumpet"
+      ],
+      "id": "show-bar-lunatico-42459",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Saturday, January 16",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-16T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2022/6/15/billy-mohler-quartet-c63g8",
+      "title": "Billy Mohler Quartet",
+      "uid": "42459@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": [
+        "near Nate Wood"
+      ]
+    },
+    {
       "acts": [],
       "date": "2027-01-16",
       "doors": "10:00 PM",
@@ -13992,7 +12855,7 @@
       ],
       "pick": null,
       "starts": "2027-01-17T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "3046@nycjazz",
       "venue": "blue-note",
@@ -14939,6 +13802,119 @@
       "title": "Vanguard Jazz Orchestra",
       "uid": "31010@nycjazz",
       "venue": "village-vanguard",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "vocals",
+            "trombone",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Siya Makuzeni",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tenor-sax",
+            "flute",
+            "saxophone",
+            "nujazz",
+            "spiritual-jazz"
+          ],
+          "headliner": false,
+          "name": "Shabaka Hutchings",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "post-bop",
+            "soul-jazz"
+          ],
+          "headliner": false,
+          "name": "Marquis Hill",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano",
+            "jazz",
+            "rock"
+          ],
+          "headliner": true,
+          "name": "George Burton",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "bass",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Junius Paul",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Joe Dyson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-18",
+      "doors": "9:00 PM",
+      "ends": "2027-01-18T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "nujazz",
+        "post-bop",
+        "soul-jazz",
+        "spiritual-jazz",
+        "rock",
+        "bass",
+        "drums",
+        "flute",
+        "piano",
+        "saxophone",
+        "tenor-sax",
+        "trombone",
+        "trumpet",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-42460",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Monday, January 18",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-18T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2026/6/7/george-burton-workshop-ffk62",
+      "title": "George Burton Sextet",
+      "uid": "42460@nycjazz",
+      "venue": "bar-lunatico",
       "verdict": "jazz",
       "why": []
     },
@@ -17172,6 +16148,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-22",
+      "doors": "5:30 PM",
+      "ends": "2027-01-22T19:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-41810",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [
+        "Birdland Jazz Club"
+      ],
+      "pick": null,
+      "starts": "2027-01-22T17:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/birdland-big-band-3/",
+      "title": "Birdland Big Band",
+      "uid": "41810@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "unfiled",
@@ -19102,7 +18100,7 @@
       ],
       "pick": null,
       "starts": "2027-01-24T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "4651@nycjazz",
       "venue": "blue-note",
@@ -19534,6 +18532,66 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "piano"
+          ],
+          "headliner": true,
+          "name": "Camila Cortina",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass"
+          ],
+          "headliner": false,
+          "name": "Gerson Lazo_Quiroga",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums"
+          ],
+          "headliner": false,
+          "name": "Julian Miltenberger",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-24",
+      "doors": "9:00 PM",
+      "ends": "2027-01-24T23:45:00-05:00",
+      "genres": [
+        "bass",
+        "drums",
+        "piano"
+      ],
+      "id": "show-bar-lunatico-42465",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Sunday, January 24",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-24T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2025/6/4/camila-cortina-quartet-5adkd-r348n",
+      "title": "Camila Cortina Trio",
+      "uid": "42465@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "unknown",
+      "why": [
+        "near Chick Corea"
+      ]
     },
     {
       "acts": [],
@@ -20514,6 +19572,90 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "klezmer"
+          ],
+          "headliner": true,
+          "name": "Frank London",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "trombone",
+            "vocals",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": false,
+          "name": "Josh Roseman",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "tuba",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Marcus Rojas",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "drums",
+            "avant-garde",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Reggie Nicholson",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        }
+      ],
+      "date": "2027-01-26",
+      "doors": "9:00 PM",
+      "ends": "2027-01-26T23:45:00-05:00",
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "post-bop",
+        "klezmer",
+        "drums",
+        "trombone",
+        "trumpet",
+        "tuba",
+        "vocals"
+      ],
+      "id": "show-bar-lunatico-42467",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Tuesday, January 26",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-26T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2024/2/10/frank-londons-klezmer-brass-allstars-special-lunatico-edition-cty5a",
+      "title": "Frank London Conspiracy Brass",
+      "uid": "42467@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-26",
       "doors": "10:15 PM",
@@ -21273,13 +20415,14 @@
       "acts": [],
       "date": "2027-01-28",
       "doors": "7:00 PM",
-      "ends": "2027-01-28T20:30:00-05:00",
+      "ends": "2027-01-28T23:00:00-05:00",
       "genres": [],
       "id": "show-birdland-3181",
       "label": "UNFILED",
       "liking": null,
       "night": "Thursday, January 28",
       "particulars": [
+        "sets 7:00 PM · 9:30 PM",
         "Birdland Jazz Club"
       ],
       "pick": null,
@@ -21587,6 +20730,94 @@
       "venue": "bar-bayeux",
       "verdict": "jazz",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "avant-garde",
+            "new-orleans"
+          ],
+          "headliner": false,
+          "name": "Steven Bernstein",
+          "note": "Classified by hand",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "saxophone",
+            "free-jazz",
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Briggan Krauss",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "bass",
+            "double-bass",
+            "guitar",
+            "jazz",
+            "pop",
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Tony Scherr",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "avant-garde"
+          ],
+          "headliner": false,
+          "name": "Kenny Wollesen",
+          "note": "Classified by hand",
+          "time": null
+        }
+      ],
+      "date": "2027-01-28",
+      "doors": "8:00 PM",
+      "ends": "2027-01-28T21:30:00-05:00",
+      "genres": [
+        "avant-garde",
+        "free-jazz",
+        "jazz",
+        "new-orleans",
+        "pop",
+        "rock",
+        "bass",
+        "double-bass",
+        "drums",
+        "guitar",
+        "saxophone",
+        "trumpet"
+      ],
+      "id": "show-bar-lunatico-42469",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Thursday, January 28",
+      "particulars": [
+        "$20"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-28T20:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2027/1/28/sexmob",
+      "title": "SEXMOB",
+      "uid": "42469@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": [
+        "near The Bad Plus"
+      ]
     },
     {
       "acts": [],
@@ -23235,7 +22466,7 @@
       ],
       "pick": null,
       "starts": "2027-01-31T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "14499@nycjazz",
       "venue": "blue-note",
@@ -23693,6 +22924,48 @@
       "venue": "birdland",
       "verdict": "unknown",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "drums",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Ari Hoenig",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-01-31",
+      "doors": "9:00 PM",
+      "ends": "2027-01-31T23:45:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "drums"
+      ],
+      "id": "show-bar-lunatico-42471",
+      "label": "JAZZ",
+      "liking": "maybe",
+      "night": "Sunday, January 31",
+      "particulars": [
+        "sets 9:00 PM · 10:15 PM",
+        "$10"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-31T21:00:00-05:00",
+      "tickets": "https://www.barlunatico.com/calendar/2024/1/21/ari-hoenig-trio-g5tsj-4khsd-2k2w4-wak7l-brmek-d7xts-wdjrx",
+      "title": "Ari Hoenig Trio",
+      "uid": "42471@nycjazz",
+      "venue": "bar-lunatico",
+      "verdict": "jazz",
+      "why": [
+        "near Brad Mehldau Trio"
+      ]
     },
     {
       "acts": [],
@@ -25751,7 +25024,7 @@
       ],
       "pick": null,
       "starts": "2027-02-07T13:30:00-05:00",
-      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-76/",
+      "tickets": "https://www.bluenotejazz.com/nyc/tm-event/the-world-famous-harlem-gospel-choir-77/",
       "title": "The World Famous Harlem Gospel Choir",
       "uid": "17099@nycjazz",
       "venue": "blue-note",
@@ -26950,6 +26223,46 @@
         {
           "filing": "strong",
           "genres": [
+            "vocals",
+            "blues",
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Catherine Russell",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "7:00 PM",
+      "ends": "2027-02-11T23:00:00-05:00",
+      "genres": [
+        "jazz",
+        "blues",
+        "vocals"
+      ],
+      "id": "show-birdland-24644",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Thursday, February 11",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Jazz Club"
+      ],
+      "pick": null,
+      "starts": "2027-02-11T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/catherine-russell-5/",
+      "title": "Catherine Russell",
+      "uid": "24644@nycjazz",
+      "venue": "birdland",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "bass",
             "double-bass",
             "avant-garde",
@@ -27186,45 +26499,6 @@
       "title": "Duo",
       "uid": "3596@nycjazz",
       "venue": "the-stone",
-      "verdict": "jazz",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "vocals",
-            "blues",
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Catherine Russell",
-          "note": "Looked up and matched to this player",
-          "time": null
-        }
-      ],
-      "date": "2027-02-11",
-      "doors": "9:30 PM",
-      "ends": "2027-02-11T23:00:00-05:00",
-      "genres": [
-        "jazz",
-        "blues",
-        "vocals"
-      ],
-      "id": "show-birdland-24644",
-      "label": "JAZZ",
-      "liking": null,
-      "night": "Thursday, February 11",
-      "particulars": [
-        "Birdland Jazz Club"
-      ],
-      "pick": null,
-      "starts": "2027-02-11T21:30:00-05:00",
-      "tickets": "https://www.birdlandjazz.com/tm-event/catherine-russell-6/",
-      "title": "Catherine Russell",
-      "uid": "24644@nycjazz",
-      "venue": "birdland",
       "verdict": "jazz",
       "why": []
     },
@@ -32230,6 +31504,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-02-28",
+      "doors": "5:30 PM",
+      "ends": "2027-02-28T19:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-41787",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 28",
+      "particulars": [
+        "Birdland Jazz Club"
+      ],
+      "pick": null,
+      "starts": "2027-02-28T17:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/anais-reno-quartet/",
+      "title": "Anais Reno Quartet",
+      "uid": "41787@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -32268,6 +31564,29 @@
       "why": [
         "near Vijay Iyer"
       ]
+    },
+    {
+      "acts": [],
+      "date": "2027-02-28",
+      "doors": "7:00 PM",
+      "ends": "2027-02-28T23:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-41746",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 28",
+      "particulars": [
+        "sets 7:00 PM · 9:30 PM",
+        "Birdland Theater"
+      ],
+      "pick": null,
+      "starts": "2027-02-28T19:00:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/gunhild-carling-family-band-5/",
+      "title": "Gunhild Carling Family Band",
+      "uid": "41746@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [],
@@ -32408,6 +31727,29 @@
     },
     {
       "acts": [],
+      "date": "2027-02-28",
+      "doors": "8:30 PM",
+      "ends": "2027-03-01T00:00:00-05:00",
+      "genres": [],
+      "id": "show-birdland-41792",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Sunday, February 28",
+      "particulars": [
+        "sets 8:30 PM · 10:30 PM",
+        "Birdland Jazz Club"
+      ],
+      "pick": null,
+      "starts": "2027-02-28T20:30:00-05:00",
+      "tickets": "https://www.birdlandjazz.com/tm-event/the-birdland-latin-jazz-orchestra-32/",
+      "title": "The Birdland Latin Jazz Orchestra",
+      "uid": "41792@nycjazz",
+      "venue": "birdland",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
       "date": "2027-03-02",
       "doors": "7:00 PM",
       "ends": "2027-03-02T20:30:00-05:00",
@@ -32512,13 +31854,32 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "post-bop",
+            "soul-jazz"
+          ],
+          "headliner": true,
+          "name": "Marquis Hill",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-03-05",
       "doors": "7:00 PM",
       "ends": "2027-03-05T22:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "post-bop",
+        "soul-jazz",
+        "trumpet"
+      ],
       "id": "show-pocket-3413",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": "maybe",
       "night": "Friday, March 5",
       "particulars": [
@@ -32531,7 +31892,7 @@
       "title": "Marquis Hill",
       "uid": "3413@nycjazz",
       "venue": "pocket",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": [
         "near Robert Glasper"
       ]
@@ -32601,13 +31962,32 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "post-bop",
+            "soul-jazz"
+          ],
+          "headliner": true,
+          "name": "Marquis Hill",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-03-06",
       "doors": "7:00 PM",
       "ends": "2027-03-06T22:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "post-bop",
+        "soul-jazz",
+        "trumpet"
+      ],
       "id": "show-pocket-3414",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": "maybe",
       "night": "Saturday, March 6",
       "particulars": [
@@ -32620,19 +32000,38 @@
       "title": "Marquis Hill",
       "uid": "3414@nycjazz",
       "venue": "pocket",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": [
         "near Robert Glasper"
       ]
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "post-bop",
+            "soul-jazz"
+          ],
+          "headliner": true,
+          "name": "Marquis Hill",
+          "note": "Looked up and matched to this player",
+          "time": null
+        }
+      ],
       "date": "2027-03-07",
       "doors": "7:00 PM",
       "ends": "2027-03-07T22:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "post-bop",
+        "soul-jazz",
+        "trumpet"
+      ],
       "id": "show-pocket-3415",
-      "label": "UNFILED",
+      "label": "JAZZ",
       "liking": "maybe",
       "night": "Sunday, March 7",
       "particulars": [
@@ -32645,7 +32044,7 @@
       "title": "Marquis Hill",
       "uid": "3415@nycjazz",
       "venue": "pocket",
-      "verdict": "unknown",
+      "verdict": "jazz",
       "why": [
         "near Robert Glasper"
       ]
@@ -33837,34 +33236,34 @@
   ],
   "venues": [
     {
-      "ahead": "69 shows ahead",
+      "ahead": "68 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
     {
-      "ahead": "90 shows ahead",
+      "ahead": "88 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Dec 30, 7:37 PM",
+      "read": "read Dec 31, 1:31 AM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
     {
-      "ahead": "19 shows ahead",
+      "ahead": "25 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 30, 7:37 PM",
+      "read": "read Dec 31, 1:31 AM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -33872,39 +33271,39 @@
       "ahead": "18 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
     {
-      "ahead": "157 shows ahead",
+      "ahead": "159 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
     {
-      "ahead": "50 shows ahead",
+      "ahead": "48 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
     {
-      "ahead": "43 shows ahead",
+      "ahead": "42 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
     {
-      "ahead": "3 shows ahead",
+      "ahead": "2 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -33912,7 +33311,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -33920,7 +33319,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Dec 30, 7:37 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -33928,7 +33327,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 7:37 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -33944,7 +33343,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -33957,10 +33356,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "12 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -33968,7 +33367,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Dec 30, 7:37 PM",
+      "read": "read Dec 31, 1:31 AM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -33976,23 +33375,23 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Dec 30, 1:23 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
     {
-      "ahead": "17 shows ahead",
+      "ahead": "8 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
     {
-      "ahead": "3 shows ahead",
+      "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -34000,23 +33399,23 @@
       "ahead": "3 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "12 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
     {
-      "ahead": "57 shows ahead",
+      "ahead": "55 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -34024,7 +33423,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 7:37 PM",
+      "read": "read Dec 31, 1:31 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -34032,15 +33431,15 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
     {
-      "ahead": "66 shows ahead",
+      "ahead": "65 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -34048,15 +33447,15 @@
       "ahead": "34 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
     {
-      "ahead": "62 shows ahead",
+      "ahead": "61 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Dec 30, 7:35 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -34064,15 +33463,15 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 7:36 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
     {
-      "ahead": "59 shows ahead",
+      "ahead": "57 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 1:22 PM",
+      "read": "read Dec 31, 1:30 AM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
