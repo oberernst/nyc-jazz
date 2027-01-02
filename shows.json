@@ -3055,6 +3055,70 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "trumpet",
+            "jazz",
+            "post-bop"
+          ],
+          "headliner": true,
+          "name": "Joe Magnarelli",
+          "note": "Looked up and matched to this player",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "piano"
+          ],
+          "headliner": false,
+          "name": "Richard Clements",
+          "note": "Name-only match: an artist of this name is filed this way",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Clovis Nicolas",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Joe Strasser",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-03",
+      "doors": "9:00 PM",
+      "ends": "2027-01-03T22:30:00-05:00",
+      "genres": [
+        "jazz",
+        "post-bop",
+        "piano",
+        "trumpet"
+      ],
+      "id": "show-ornithology-48316",
+      "label": "JAZZ",
+      "liking": null,
+      "night": "Sunday, January 3",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-03T21:00:00-05:00",
+      "tickets": null,
+      "title": "Joe Magnarelli Quartet",
+      "uid": "48316@nycjazz",
+      "venue": "ornithology",
+      "verdict": "jazz",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-03",
       "doors": "9:00 PM",
@@ -14175,6 +14239,28 @@
       "acts": [],
       "date": "2027-01-18",
       "doors": "8:00 PM",
+      "ends": "2027-01-18T21:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-48392",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 18",
+      "particulars": [
+        "$20.50"
+      ],
+      "pick": null,
+      "starts": "2027-01-18T20:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-6",
+      "title": "Maestro Román Díaz & La Rumba de los Lunes",
+      "uid": "48392@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-18",
+      "doors": "8:00 PM",
       "ends": "2027-01-18T23:30:00-05:00",
       "genres": [],
       "id": "show-pocket-3399",
@@ -16325,6 +16411,29 @@
       "uid": "3148@nycjazz",
       "venue": "birdland",
       "verdict": "jazz",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-21",
+      "doors": "7:00 PM",
+      "ends": "2027-01-21T22:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-48394",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Thursday, January 21",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$20.50"
+      ],
+      "pick": null,
+      "starts": "2027-01-21T19:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/peter-brainin-quintet-jazz-first-set",
+      "title": "Peter Brainin Quintet",
+      "uid": "48394@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -19925,6 +20034,28 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-25",
+      "doors": "8:00 PM",
+      "ends": "2027-01-25T21:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-48396",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Monday, January 25",
+      "particulars": [
+        "$20.50"
+      ],
+      "pick": null,
+      "starts": "2027-01-25T20:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/maestro-roman-diaz-la-rumba-de-los-lunes-7",
+      "title": "Maestro Román Díaz & La Rumba de los Lunes",
+      "uid": "48396@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "unfiled",
@@ -20517,6 +20648,31 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-26",
+      "doors": "7:30 PM",
+      "ends": "2027-01-26T23:00:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-48397",
+      "label": "UNFILED",
+      "liking": "maybe",
+      "night": "Tuesday, January 26",
+      "particulars": [
+        "sets 7:30 PM · 9:30 PM",
+        "$20.50"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-01-26T19:30:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/baden-goyo-trio-venezuelan-jazz-first-set-3",
+      "title": "Baden Goyo Trio",
+      "uid": "48397@nycjazz",
+      "venue": "terraza-7",
+      "verdict": "unknown",
+      "why": [
+        "near Michel Camilo & Tomatito"
+      ]
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -20827,6 +20983,29 @@
       "title": "Brent Canter Quartet",
       "uid": "37234@nycjazz",
       "venue": "django",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-27",
+      "doors": "7:00 PM",
+      "ends": "2027-01-27T22:30:00-05:00",
+      "genres": [],
+      "id": "show-terraza-7-48398",
+      "label": "UNFILED",
+      "liking": null,
+      "night": "Wednesday, January 27",
+      "particulars": [
+        "sets 7:00 PM · 9:00 PM",
+        "$20.50"
+      ],
+      "pick": null,
+      "starts": "2027-01-27T19:00:00-05:00",
+      "tickets": "https://www.terraza7.com/detalles-y-registro/diaspora-alex-apolo-ayala-the-bambula-project-afro-puerto-rican-jazz-first-set-2",
+      "title": "Diáspora",
+      "uid": "48398@nycjazz",
+      "venue": "terraza-7",
       "verdict": "unknown",
       "why": []
     },
@@ -35861,7 +36040,7 @@
       "ahead": "65 shows ahead",
       "name": "Arthur's Tavern",
       "neighborhood": "West Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "arthurs-tavern",
       "url": "https://arthurstavern.nyc/"
     },
@@ -35869,7 +36048,7 @@
       "ahead": "28 shows ahead",
       "name": "Bar Bayeux",
       "neighborhood": "Prospect Lefferts Gardens",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "bar-bayeux",
       "url": "https://www.barbayeux.com/"
     },
@@ -35877,7 +36056,7 @@
       "ahead": "86 shows ahead",
       "name": "Barbès",
       "neighborhood": "Park Slope",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "barbes",
       "url": "https://www.barbesbrooklyn.com/"
     },
@@ -35885,7 +36064,7 @@
       "ahead": "24 shows ahead",
       "name": "Bar LunÀtico",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "bar-lunatico",
       "url": "https://www.barlunatico.com/"
     },
@@ -35893,7 +36072,7 @@
       "ahead": "17 shows ahead",
       "name": "Bill's Place",
       "neighborhood": "Harlem",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "bills-place",
       "url": "https://billsplaceharlem.com/"
     },
@@ -35901,7 +36080,7 @@
       "ahead": "159 shows ahead",
       "name": "Birdland",
       "neighborhood": "Theater District",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "birdland",
       "url": "https://www.birdlandjazz.com/"
     },
@@ -35909,7 +36088,7 @@
       "ahead": "44 shows ahead",
       "name": "Blue Note",
       "neighborhood": "Greenwich Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "blue-note",
       "url": "https://www.bluenotejazz.com/nyc/"
     },
@@ -35917,7 +36096,7 @@
       "ahead": "39 shows ahead",
       "name": "Cellar Dog",
       "neighborhood": "West Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "cellar-dog",
       "url": "https://www.cellardog.net/"
     },
@@ -35925,7 +36104,7 @@
       "ahead": "44 shows ahead",
       "name": "Dizzy's Club",
       "neighborhood": "Columbus Circle",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "dizzys",
       "url": "https://jazz.org/dizzys/"
     },
@@ -35933,7 +36112,7 @@
       "ahead": "6 shows ahead",
       "name": "IBeam Brooklyn",
       "neighborhood": "Gowanus",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "ibeam",
       "url": "https://www.ibeambrooklyn.com/"
     },
@@ -35941,7 +36120,7 @@
       "ahead": "11 shows ahead",
       "name": "Jazz at Saint Peter's",
       "neighborhood": "Midtown East",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "saint-peters",
       "url": "https://www.saintpeters.org/jazz60"
     },
@@ -35949,7 +36128,7 @@
       "ahead": "9 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "lpr",
       "url": "https://lpr.com/"
     },
@@ -35957,7 +36136,7 @@
       "ahead": "13 shows ahead",
       "name": "Lincoln Center",
       "neighborhood": "Upper West Side",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "lincoln-center",
       "url": "https://www.lincolncenter.org/"
     },
@@ -35965,7 +36144,7 @@
       "ahead": "1 show ahead",
       "name": "Lowlands",
       "neighborhood": "Gowanus",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "lowlands",
       "url": "https://www.lowlandsbar.com/"
     },
@@ -35978,10 +36157,10 @@
       "url": "https://nublu.net/"
     },
     {
-      "ahead": "12 shows ahead",
+      "ahead": "13 shows ahead",
       "name": "Ornithology Jazz Club",
       "neighborhood": "Bushwick",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "ornithology",
       "url": "https://ornithologyjazzclub.com/"
     },
@@ -35989,7 +36168,7 @@
       "ahead": "13 shows ahead",
       "name": "Roulette",
       "neighborhood": "Boerum Hill",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "roulette",
       "url": "https://roulette.org/"
     },
@@ -35997,7 +36176,7 @@
       "ahead": "8 shows ahead",
       "name": "Sistas' Place",
       "neighborhood": "Bedford-Stuyvesant",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "sistas-place",
       "url": "https://sistasplace.org/"
     },
@@ -36005,7 +36184,7 @@
       "ahead": "20 shows ahead",
       "name": "Smalls Jazz Club",
       "neighborhood": "West Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "smalls",
       "url": "https://www.smallslive.com/"
     },
@@ -36013,7 +36192,7 @@
       "ahead": "2 shows ahead",
       "name": "Smoke Jazz Club",
       "neighborhood": "Upper West Side",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "smoke",
       "url": "https://smokejazz.com/"
     },
@@ -36021,15 +36200,15 @@
       "ahead": "4 shows ahead",
       "name": "Soapbox Gallery",
       "neighborhood": "Prospect Heights",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "soapbox",
       "url": "https://www.soapboxgallery.org/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "19 shows ahead",
       "name": "Terraza 7",
       "neighborhood": "Elmhurst",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "terraza-7",
       "url": "https://www.terraza7.com/"
     },
@@ -36037,7 +36216,7 @@
       "ahead": "54 shows ahead",
       "name": "The Django",
       "neighborhood": "Tribeca",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "django",
       "url": "https://www.thedjangonyc.com/"
     },
@@ -36045,7 +36224,7 @@
       "ahead": "10 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -36053,7 +36232,7 @@
       "ahead": "28 shows ahead",
       "name": "The Jazz Gallery",
       "neighborhood": "Flatiron",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "jazz-gallery",
       "url": "https://jazzgallery.org/"
     },
@@ -36061,7 +36240,7 @@
       "ahead": "62 shows ahead",
       "name": "The Pocket",
       "neighborhood": "Midtown",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "pocket",
       "url": "https://thepocketnyc.com/"
     },
@@ -36069,7 +36248,7 @@
       "ahead": "48 shows ahead",
       "name": "The Stone",
       "neighborhood": "Greenwich Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "the-stone",
       "url": "http://thestonenyc.com/"
     },
@@ -36077,7 +36256,7 @@
       "ahead": "59 shows ahead",
       "name": "Village Vanguard",
       "neighborhood": "West Village",
-      "read": "read Jan 2, 7:22 AM",
+      "read": "read Jan 2, 1:20 PM",
       "slug": "village-vanguard",
       "url": "https://villagevanguard.com/"
     },
@@ -36085,7 +36264,7 @@
       "ahead": "6 shows ahead",
       "name": "Williamsburg Music Center",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "williamsburg-music-center",
       "url": "https://wmcjazz.com/"
     },
@@ -36093,7 +36272,7 @@
       "ahead": "55 shows ahead",
       "name": "Zinc Bar",
       "neighborhood": "Greenwich Village",
-      "read": "read Jan 2, 7:23 AM",
+      "read": "read Jan 2, 1:21 PM",
       "slug": "zinc-bar",
       "url": "https://www.zincbar.com/"
     }
